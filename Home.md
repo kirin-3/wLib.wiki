@@ -19,6 +19,10 @@ This wiki explains how to use wLib. To see how the code works, read the [develop
 - [[Sync and Backup]]: backup files, sync between computers and import from other apps.
 - [[Troubleshooting]]: common problems, logs and bug reports.
 
+## Comparisons
+
+How wLib compares with other game managers: [[Overview|Comparison]], [[wLib vs XLibrary]], [[wLib vs Atlas]], [[wLib vs f69]].
+
 ## Links
 
 - [Download wLib](https://github.com/kirin-3/wLib/releases)

@@ -13,6 +13,12 @@
 - [[Sync and Backup]]
 - [[Troubleshooting]]
 
+**Comparisons**
+- [[Overview|Comparison]]
+- [[wLib vs XLibrary]]
+- [[wLib vs Atlas]]
+- [[wLib vs f69]]
+
 **Links**
 - [Download](https://github.com/kirin-3/wLib/releases)
 - [Report a bug](https://github.com/kirin-3/wLib/issues/new?template=bug_report.yml)
