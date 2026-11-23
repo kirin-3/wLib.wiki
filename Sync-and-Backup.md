@@ -1,0 +1,135 @@
+# Sync and Backup
+
+wLib has three ways to move or keep your library:
+
+| Way | Use it to |
+|---|---|
+| **Backup file** | Save the library to one JSON file, or move it to a new computer. |
+| **Sync** | Keep one library on more than one computer, all the time. |
+| **Import** | Get your games from a different game manager, or from your F95Zone lists. |
+
+## Backup file
+
+Go to **Import / Export**.
+
+### Export
+
+1. Open **Export**.
+2. Choose what to include. Game data (title, developer, engine, tags, F95 URL, versions and cover link) is always included.
+3. Choose the **Destination folder or JSON file**.
+4. Optional: turn on **Encrypt with passphrase**.
+5. Click **Create Export**.
+
+![Import / Export, Export](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/export.png)
+
+*1: Encrypt with passphrase.*
+
+A backup file never contains browser sessions, cookies, downloaded runtimes, caches or logs.
+
+> **Warning:** If you forget the passphrase, nobody can open the file. wLib cannot recover the passphrase.
+
+### Import
+
+1. Open **Import**.
+2. Choose the **Backup JSON file**. If the file is encrypted, enter the passphrase.
+3. Choose the sections to import.
+
+For the sections that you choose, the values in the backup replace your values. For the other sections, your values stay.
+
+A backup file works between Linux and Windows.
+
+## Sync
+
+Go to **Sync**. Choose a **Sync location**:
+
+| Location | How it works |
+|---|---|
+| **Folder** | wLib writes `wlib-library.json` to a folder. A different program (for example Syncthing or MEGA) copies the folder to your other computers. |
+| **Dropbox** | wLib uses only its own app folder, `/Apps/wLib`. It cannot see your other files. |
+| **Google Drive** | wLib uses only its own hidden app folder. It cannot see your other files, and the file does not show in My Drive. |
+
+Do the same on each computer.
+
+![The Sync page](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/sync.png)
+
+*1: Sync location. 2: Restore an earlier library.*
+
+### What syncs
+
+Sync includes:
+
+- game data, versions, play status, favorites, ratings and notes
+- collections, playtime and journal sessions
+- general settings
+
+Sync does not include:
+
+- file paths and launch options (they stay on each computer)
+- save backups, local covers and attached files
+- logins, passwords and file host accounts
+
+The [privacy policy](https://github.com/kirin-3/wLib/blob/master/PRIVACY.md) lists all of it.
+
+### Use one computer at a time
+
+The newer library replaces the older library. This includes deletions. If both computers changed the library, wLib asks you what to do:
+
+| Choice | What it does |
+|---|---|
+| **Use sync file** | This computer gets the library from the sync file. Games that are not in the sync file are removed from this computer. Your local launch options stay. |
+| **Use this machine** | The sync file gets this computer's library. Changes from other computers are lost. |
+| **Merge once** | Combines both libraries and uploads the result. Nothing is deleted. For games in both, the sync file values win. |
+
+![The Choose which library to use window](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/sync-choice.png)
+
+### Go back to an earlier library
+
+wLib saves this computer's library before each sync changes it. It keeps the last five copies. Click **Restore an earlier library** to use one of them.
+
+### Pause sync
+
+Click **Pause sync** to stop sync for a time. Changes on this computer do not sync until you click **Resume**.
+
+### Encryption
+
+Turn on **Encrypt the sync file with a passphrase**. wLib encrypts the file on your computer before it writes it. Use the same passphrase on each computer.
+
+> **Warning:** If you forget the passphrase, nobody can read the file. wLib cannot recover the passphrase.
+
+### Disconnect
+
+Click **Disconnect**. wLib removes its sign-in from your computer and asks Dropbox or Google to cancel it. The sync file stays where it is.
+
+## Import from another app
+
+Go to **Import / Export > From another app**. wLib can import from:
+
+- F95Checker
+- Atlas
+- XLibrary
+- f69
+- Game-List
+- Playnite
+
+![Import / Export, From another app](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/import-other-apps.png)
+
+For games that are already in wLib, choose one:
+
+- **Only fill missing**: keeps your values and fills in empty fields.
+- **Overwrite**: the values from the other app replace your values.
+
+Titles, F95 links and versions are always imported.
+
+## Import your F95Zone lists
+
+Go to **Import / Export > F95 account** and click **Read my F95 lists**. Then choose the games and click **Import**.
+
+![Import / Export, F95 account](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/f95-account.png)
+
+*1: Read my F95 lists.*
+
+wLib reads the **Watched games** and **Bookmarked games** lists of the F95Zone account that is signed in to your browser. This needs the [[Browser Extension]]. wLib never asks for your F95 password.
+
+- New games go to your wishlist.
+- Each game gets the tag **Watched on F95** or **Bookmarked on F95**.
+- wLib never removes games or tags.

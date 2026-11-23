@@ -1,0 +1,47 @@
+# Steam and Steam Deck
+
+## Add games to Steam (Linux)
+
+wLib can add itself and your games to Steam as non-Steam shortcuts. Go to **Settings > Steam**.
+
+- **Account**: the Steam user that gets the shortcuts.
+- **Games in Steam**:
+  - **Off**
+  - **All installed games**
+  - **Only marked games**: mark a game with **Show in Steam** on its **Launch** tab.
+- **Add wLib to Steam**: adds wLib itself.
+
+wLib applies the changes after Steam closes.
+
+![Settings, Steam](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/settings-steam.png)
+
+A game that you start from Steam still goes through wLib. So wLib still uses your launch options and records your playtime.
+
+## Steam Deck
+
+On the Steam Deck, use the **Flatpak** or the **AppImage** in desktop mode. See [[Installing]]. Install Wine or Proton on the system, not in the Flatpak.
+
+After the install, add wLib to Steam (see above). You can then start wLib in Gaming Mode.
+
+## Controller
+
+You can use a gamepad in all of wLib, also in dialogs, menus and **Settings**. Button hints show on the screen.
+
+## TV mode
+
+TV mode makes the controls larger and collapses the sidebar. It is for a TV or the Steam Deck. Go to **Settings > Appearance > TV mode**:
+
+- **Auto**: TV mode turns on by itself in Steam Gaming Mode.
+- **On** or **Off**.
+
+TV mode uses 150% interface scale. This setting stays on this device only.
+
+![Settings, Appearance](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/settings-appearance.png)
+
+*1: TV mode.*
+
+In Gaming Mode, text fields open the Steam on-screen keyboard.
+
+![The library in TV mode](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/tv-mode.png)
+
+*TV mode with controller button hints at the bottom.*

@@ -1,0 +1,19 @@
+**[[Home]]**
+
+**Start here**
+- [[Installing]]
+- [[Getting Started]]
+- [[Browser Extension]]
+
+**Guides**
+- [[Updates and Downloads]]
+- [[Launching Games]]
+- [[Saves and Game Tools]]
+- [[Steam and Steam Deck]]
+- [[Sync and Backup]]
+- [[Troubleshooting]]
+
+**Links**
+- [Download](https://github.com/kirin-3/wLib/releases)
+- [Report a bug](https://github.com/kirin-3/wLib/issues/new?template=bug_report.yml)
+- [Discord](https://thekirin.net/discord)

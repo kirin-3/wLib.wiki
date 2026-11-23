@@ -1,0 +1,71 @@
+# Troubleshooting
+
+## wLib
+
+**Windows says "Windows protected your PC".**
+The builds are not signed yet. Click **More info**, then **Run anyway**.
+
+**The AppImage does not start on Ubuntu.**
+Ubuntu 22.04 and newer need `libfuse2`. Install it with `sudo apt install libfuse2`. Or use the `.deb` or the Flatpak.
+
+**The window is blank, or wLib crashes at start (Linux).**
+wLib checks your GPU at start. If wLib crashes with hardware acceleration, it uses software rendering at the next start. The details are in `renderer-diagnostics.log` in the data folder.
+
+## Browser extension
+
+**The buttons do not show on F95Zone.**
+1. Make sure that wLib is running.
+2. In wLib, go to **Extension** and look at **Local Service Status**.
+3. Make sure that you allowed the extension. See [Allow the extension](Browser-Extension#allow-the-extension).
+
+**The extension says that wLib is out of date.**
+Update wLib. See [[Installing]].
+
+**An F95Zone challenge blocks update checks.**
+Keep the extension installed and sign in to F95Zone in that browser. The extension retries the request with your browser's sign-in.
+
+## Games
+
+**A Windows game shows a black screen on Linux.**
+- Try Proton instead of Wine.
+- Install the game's runtimes. Go to **Settings > Tools**, or use **Winetricks** on the **Launch** tab.
+- For RPG Maker and Unity games, install **RPGMaker / Unity Fix (Winetricks)**.
+
+**A game crashes or freezes at start on Wayland.**
+Turn on **Run in Wayland compatibility mode** on the **Launch** tab.
+
+**A game with the sandbox on does not start.**
+The sandbox tool is missing. Go to **Settings > Sandbox** and install it, then click **Recheck**.
+
+**A Japanese game shows broken text.**
+Turn on **Run with Japanese locale** on the **Launch** tab. On Windows, set up Locale Emulator in **Settings > Windows tools**.
+
+**An HTML game does not play its videos.**
+The built-in player cannot play H.264, H.265 or AAC. Install `ffmpeg` and let wLib convert the videos, or open the game in your browser.
+
+## Logs
+
+![The Diagnostics page](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/diagnostics.png)
+
+- **Diagnostics**: open it from the bottom of **Settings**. You can copy a report for a bug report, or open the log folder. The report replaces your home folder and user name in the paths.
+- **App log**: `logs/wlib.log` in the data folder.
+- **Game launch output**: turn on **Enable Debug Logging** in **Settings > General**. wLib then saves the output of a game next to its executable.
+
+Data folder:
+
+| System | Folder |
+|---|---|
+| Linux | `~/.local/share/wLib` |
+| Windows | `%LOCALAPPDATA%\wLib` |
+
+## Report a bug
+
+[Open an issue](https://github.com/kirin-3/wLib/issues/new?template=bug_report.yml). Include:
+
+- what you did, what you expected, and what happened
+- your OS: the Windows version, or your Linux distro and X11 or Wayland
+- how you installed wLib (AppImage, Flatpak, `.deb` and so on)
+- your Wine or Proton version, if the game uses one
+- the Diagnostics report and the logs, if you have them
+
+You can also ask on [Discord](https://thekirin.net/discord).
