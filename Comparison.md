@@ -8,7 +8,7 @@ How wLib compares with other game managers for F95Zone games. Each page has a sh
 
 ## Overview
 
-Checked on 2026-11-16. The XLibrary column was checked again on 2026-11-23, with XLibrary 3.16.2.
+Checked on 2026-11-16. The XLibrary and f69 columns were checked again on 2026-11-23, with XLibrary 3.16.2 and f69 0.15.24.
 
 | | wLib | XLibrary | Atlas | f69 |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ Checked on 2026-11-16. The XLibrary column was checked again on 2026-11-23, with
 | In-app update downloads | Yes | Yes | Yes | Yes |
 | Torrents (RPDL) | Yes | Yes | No | Yes |
 | Proton / umu-launcher | Yes | Yes | Manual | No |
-| Sandbox and per-game internet block | Yes | Yes (sandbox Windows only) | No | Yes (internet block Linux only) |
+| Sandbox and per-game internet block | Yes | Yes (sandbox Windows only) | No | Sandbox only |
 | Controller / Steam Deck UI | Yes | Yes | No | No |
 | Add games to Steam | Yes (Linux) | Yes | No | No |
 | Ren'Py and RPG Maker tools | Yes | No | No | Yes |

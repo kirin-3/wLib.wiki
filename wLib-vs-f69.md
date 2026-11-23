@@ -1,8 +1,8 @@
 # wLib vs f69
 
-f69 is an open-source (MIT) native app (Zig, SDL3) for Linux and Windows.
+f69 is an open-source (MIT) native app (Zig, SDL3) for Linux and Windows. It is in alpha.
 
-Snapshot from 2026-11-16: wLib 0.4.8 and f69 0.15.24, read from each app's source. The wLib column was updated on 2026-11-23. The f69 column was not checked again. If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).
+Checked on 2026-11-23: wLib 0.4.9 and f69 0.15.24, read from each app's source. If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).
 
 ✅ supported · ⚠️ partial or limited · ❌ not found in the source
 
@@ -12,11 +12,14 @@ Snapshot from 2026-11-16: wLib 0.4.8 and f69 0.15.24, read from each app's sourc
 
 - Less RAM when idle (about 69 MB against 137 MB)
 - Kanban view
-- Sign in to F95Zone in the app (password, TOTP or cookie)
+- Sign in to F95Zone in the app (password, 2FA code or browser cookie)
+- Install updates automatically, and keep each version in its own folder
 - Pin a version
-- Mod recipes and universal mods
-- Native Linux runs with mkxp-z, the Ren'Py SDK and NW.js conversion
+- Mod recipes and universal mods, with uninstall
+- Native Linux runs with mkxp-z, the Ren'Py SDK and NW.js conversion, plus Ren'Py and Unity fixes
 - Import saves, and let chapters share one save folder
+- A Guides tab for walkthrough files
+- Portable mode: all data in a folder next to the app
 - F95Checker database export and automatic database backups
 
 **wLib has, f69 does not:**
@@ -26,8 +29,9 @@ Snapshot from 2026-11-16: wLib 0.4.8 and f69 0.15.24, read from each app's sourc
 - More than one executable per game
 - Wine and Proton (umu-launcher), with Japanese locale
 - Java, a built-in HTML player and Flash (Ruffle)
-- Winecfg, Winetricks, GameMode and MangoHud
-- Per-game internet block on Windows too
+- Winecfg, Winetricks, GameMode, MangoHud and gamescope
+- Per-game internet block
+- Ren'Py URM toggle, RPG Maker save editor and plugin switches, Cheat Engine (Lunar Engine)
 - Controller navigation, TV mode, and games in Steam
 - Cloud sync and a browser extension
 - Import from more apps (6 against 2)
@@ -41,28 +45,30 @@ Snapshot from 2026-11-16: wLib 0.4.8 and f69 0.15.24, read from each app's sourc
 | Has ads? | ❌ | ❌ |
 | RAM usage (idle, Windows)* | ~137 MB | ~69 MB |
 | Platforms | Linux, Windows | Linux, Windows |
-| Packaging | Linux (x86_64): AppImage, deb, rpm, AUR (`wlib-bin`), tar.gz, Flatpak, Nix flake. Windows (x64): .msi installer, portable .zip | deb, rpm, AUR, Nix, portable, Windows zip |
+| Packaging | Linux (x86_64): AppImage, deb, rpm, AUR (`wlib-bin`), tar.gz, Flatpak, Nix flake. Windows (x64): .msi installer, portable .zip | Linux (x86_64): Arch package, deb, rpm, portable tar.gz (full or slim), Nix flake. Windows (x64): portable .zip |
+| Portable mode (data next to the app) | ❌ | ✅ |
+| App self-update | ⚠️ checks GitHub | ❌ |
 
 ## Library
 
 | Feature | wLib | f69 |
 |---|---|---|
-| Library views | Grid, list, compact, banner | Grid, list table, Kanban |
+| Library views | Grid, list, compact, banner | Grid, list table, Kanban; grid cover shape and crop |
 | Collections | ✅ | ⚠️ labels |
 | Saved filters | ✅ | ❌ |
 | Wishlist | ✅ (alerts when completed) | ❌ |
-| Personal ratings | ✅ | ✅ |
+| Personal ratings | ✅ | ✅ (+ filter by your rating) |
 | Tag colors | ✅ | ✅ |
-| Custom play statuses | ✅ | ❌ |
-| Notes | ✅ Markdown, PDF/TXT/MD attachments, links | ✅ |
+| Custom play statuses | ✅ | ❌ (7 fixed statuses) |
+| Notes | ✅ Markdown, PDF/TXT/MD attachments, links | ✅ (+ Guides tab for walkthrough files) |
 | Playtime tracking | ✅ | ✅ |
 | Per-version play journal | ✅ | ✅ |
 | Multiple executables per game | ✅ | ❌ |
-| Bulk folder import | ✅ | ✅ |
+| Bulk folder import | ✅ | ✅ (finds games of the same series; Linux fixes per game) |
 | Thread screenshots | ✅ | ✅ |
 | Browse full catalog (not just library) | ❌ | ❌ |
 | Gamepad / Steam Deck UI | ✅ controller navigation, TV mode | ❌ |
-| Themes | Light/dark, accent, 80–150% scale | Presets, accent |
+| Themes | Light/dark, accent, 80–150% scale | Light/dark, presets (Midnight, Paper, Obsidian and more), accent, UI scale |
 
 ## Sources and metadata
 
@@ -72,32 +78,35 @@ Snapshot from 2026-11-16: wLib 0.4.8 and f69 0.15.24, read from each app's sourc
 | LewdCorner | ✅ (Plus detection, update checks, downloads) | ❌ |
 | DLsite / VNDB | ✅ (+ Ryuugames) | ❌ |
 | Steam / GOG / itch library | ❌ | ❌ |
-| Shared metadata catalog | ✅ catalog.db | ✅ F95Indexer |
-| In-app F95 login | ❌ (uses extension's session) | ✅ (password, TOTP, cookie) |
-| Import F95 bookmarks | ✅ Watched and Bookmarked, through the extension | ✅ |
+| Shared metadata catalog | ✅ catalog.db | ✅ F95Checker indexer |
+| In-app F95 login | ❌ (uses extension's session) | ✅ (password, 2FA code, browser cookie) |
+| Import F95 bookmarks | ✅ Watched and Bookmarked, through the extension | ✅ Bookmarked, after you sign in |
 
 ## Updates and downloads
 
 | Feature | wLib | f69 |
 |---|---|---|
-| Library update check | ✅ | ✅ |
+| Library update check | ✅ | ✅ indexer, RSS feed or your watched-threads feed; on a schedule |
 | Skip / pin a version | ✅ skip | ✅ pin |
-| Desktop notifications | ✅ (Linux) | ✅ |
-| In-app downloads | ✅ via extension: MEGA, Pixeldrain, Gofile, Buzzheavier, Mediafire, Mixdrop +4; F95 and LewdCorner links; Downloads page with one queue (reorder, pause/resume, shared speed limit) | ✅ aria2: donor DDL, masked links, MEGAcmd |
-| Torrents / RPDL | ✅ RPDL, with seeding, in the same Downloads queue; export .torrent/magnet or send to a client's watch folder | ✅ |
+| Install updates automatically | ❌ | ✅ after "Sync all" or a scheduled check; on or off per game |
+| Keep older versions | ❌ | ✅ each version in its own folder; delete old ones yourself |
+| Desktop notifications | ✅ (Linux) | ✅ (Linux) |
+| In-app downloads | ✅ via extension: MEGA, Pixeldrain, Gofile, Buzzheavier, Mediafire, Mixdrop +4; F95 and LewdCorner links | ✅ aria2: Pixeldrain, Google Drive, Mediafire, F95 attachments and masked links, donor DDL; MEGA with MEGAcmd. Other hosts open in the browser, and f69 takes the file from your Downloads folder |
+| Downloads queue | ✅ one queue: reorder, start now, pause/resume, shared speed limit, pause while playing or on battery | ✅ download slots, speed and upload limits, pause/resume all, automatic retry |
+| File host accounts | ✅ MEGA, Pixeldrain | ⚠️ MEGA (through MEGAcmd) |
+| Torrents / RPDL | ✅ RPDL, with seeding, in the same Downloads queue; export .torrent/magnet or send to a client's watch folder | ✅ RPDL, with seed ratio and seed time limits |
 | Install from archive, keep saves | ✅ (+ archive password read from the thread) | ✅ |
-| App self-update | ⚠️ checks GitHub | ❌ |
 
 ## Saves, mods and tools
 
 | Feature | wLib | f69 |
 |---|---|---|
-| Save backup / restore | ✅ | ✅ (+ import saves, chapters can share one save folder) |
-| Apply patches, with rollback | ❌ | ❌ |
+| Save backup / restore | ✅ | ✅ (+ import saves, chapters can share one save folder, set the saves folder per game) |
+| Apply patches, with rollback | ❌ | ✅ through mod recipes: file conflict check, backup copy, uninstall |
+| Mod recipes / universal mods | ❌ | ✅ presets for Ren'Py, RPG Maker MV/MZ and Unity; one mod for many games |
 | Ren'Py `.rpa` extract, dev console | ✅ (+ URM toggle) | ✅ |
 | RPG Maker MV/MZ decryption | ✅ (+ XP/VX/VX Ace archive extraction, MV/MZ plugin on/off, save editor for MV/MZ and XP/VX/VX Ace) | ✅ |
 | Unity BepInEx | ✅ installer | ✅ recipe preset |
-| Mod recipes / universal mods | ❌ | ✅ |
 | Machine translation | ❌ | ❌ |
 | Cheat Engine | ✅ Lunar Engine | ❌ |
 
@@ -106,15 +115,15 @@ Snapshot from 2026-11-16: wLib 0.4.8 and f69 0.15.24, read from each app's sourc
 | Feature | wLib | f69 |
 |---|---|---|
 | Engine detection | ✅ | ✅ |
-| Wine | ✅ | ❌ |
+| Wine | ✅ | ❌ (custom launch command only) |
 | Proton / umu-launcher | ✅ umu, Proton-GE download | ❌ |
-| Native Linux runs of Windows builds | ✅ RPGM runner (Auto Detect for XP to MZ, one-click install with mkxp-z), NW.js fixes | ✅ mkxp-z, Ren'Py SDK, NW.js conversion |
+| Native Linux runs of Windows builds | ✅ RPGM runner (Auto Detect for XP to MZ, one-click install with mkxp-z), NW.js fixes | ✅ mkxp-z (XP/VX/VX Ace), Ren'Py SDK and NW.js conversion, Ren'Py and Unity library fixes; checks for missing libraries before a launch |
 | Other runtimes | Java, built-in HTML player, Flash/Ruffle | ❌ |
 | Japanese locale | ✅ Wine/Proton locale on Linux, Locale Emulator on Windows | ❌ |
 | Winecfg / Winetricks / runtime installs | ✅ | ❌ |
 | GameMode / MangoHud | ✅ (+ gamescope) | ❌ |
-| Sandbox | ✅ bubblewrap, Sandboxie-Plus | ✅ bubblewrap, Sandboxie |
-| Per-game internet block | ✅ Linux + Windows | ⚠️ Linux only |
+| Sandbox | ✅ bubblewrap, Sandboxie-Plus | ✅ bubblewrap, Sandboxie; on or off per game |
+| Per-game internet block | ✅ Linux + Windows | ❌ |
 | Add to Steam as shortcut | ✅ Linux; changes apply after Steam exits | ❌ |
 | Custom launch command | ✅ | ✅ |
 
@@ -122,12 +131,12 @@ Snapshot from 2026-11-16: wLib 0.4.8 and f69 0.15.24, read from each app's sourc
 
 | Feature | wLib | f69 |
 |---|---|---|
-| Import from other apps | F95Checker, Atlas, XLibrary, f69, Game-List, Playnite | F95Checker, XLibrary |
-| Export / backup | ✅ JSON, optional passphrase | ✅ F95Checker DB export, auto DB backups |
+| Import from other apps | F95Checker, Atlas, XLibrary, f69, Game-List, Playnite | F95Checker (move, copy or link in place), XLibrary |
+| Export / backup | ✅ JSON, optional passphrase | ✅ F95Checker database export, automatic database backups |
 | Cloud sync | ✅ folder, Dropbox, Google Drive (encrypted) | ❌ |
-| Browser extension | ✅ Chrome, Firefox (F95, LewdCorner, DLsite, VNDB, Ryuugames) | ❌ (stub only) |
-| Diagnostics page / logs | ✅ | ✅ |
+| Browser extension | ✅ Chrome, Firefox (F95, LewdCorner, DLsite, VNDB, Ryuugames) | ❌ (planned) |
+| Diagnostics page / logs | ✅ | ✅ (+ crash logs) |
 
-\* Tested on 2026-11-16 on a Windows 11 VM (2 CPU cores, 12 GB RAM) with empty libraries, using wLib 0.4.7, XLibrary 3.13.0, Atlas 0.9.14 and f69 0.14.1. Each app ran for a 90-second warm-up, then 4 minutes of samples every 5 seconds. RAM is the median private bytes of the app and all its child processes.
+\* Tested on 2026-11-16 on a Windows 11 VM (2 CPU cores, 12 GB RAM) with empty libraries, using wLib 0.4.7, XLibrary 3.13.0, Atlas 0.9.14 and f69 0.14.1. Each app ran for a 90-second warm-up, then 4 minutes of samples every 5 seconds. RAM is the median private bytes of the app and all its child processes. f69 0.15.24 was not measured again.
 
 Other apps: [[Comparison]].
