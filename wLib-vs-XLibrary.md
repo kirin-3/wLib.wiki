@@ -18,7 +18,7 @@ Checked on 2026-11-23: wLib 0.4.9 and XLibrary 3.16.2. If something here is out 
 - Install game updates automatically, keep older versions, and roll back to an older version
 - Game parts (seasons, books, patched builds), each with its own versions
 - About 20 file hosts, itch.io purchases and a JDownloader hand-off
-- Privacy mode: one shortcut hides the app and the running game, a PIN lock, hidden games and blurred 18+ covers
+- Quick hide: one shortcut hides the app and the running game. Also a PIN lock, hidden games and blurred 18+ covers
 - Plugins and a plugin catalog
 - A local MCP server, so that AI agents can read and change your library
 - Background music
@@ -48,7 +48,7 @@ Checked on 2026-11-23: wLib 0.4.9 and XLibrary 3.16.2. If something here is out 
 | Has ads? | ❌ | ✅ CharTale (the developer's paid AI roleplay service) |
 | RAM usage (idle, Windows)* | ~137 MB | ~294 MB |
 | Platforms | Linux, Windows | Windows, Linux, macOS |
-| Packaging | AppImage, deb, rpm, AUR, tar.gz, Flatpak, Nix, Windows | AppImage, Windows (installer and portable), macOS |
+| Packaging | Linux (x86_64): AppImage, deb, rpm, AUR (`wlib-bin`), tar.gz, Flatpak, Nix flake. Windows (x64): .msi installer, portable .zip | Linux (x64, arm64): AppImage, deb, rpm, pacman, tar.gz. Windows: setup .exe, portable .exe. macOS (Intel, Apple silicon): .dmg |
 | Interface languages | English | English, German, Spanish, French, Japanese, Korean, Russian, Chinese |
 | Plugins | ❌ | ✅ plugin catalog; downloads, RPDL and mirrors come as plugins |
 | AI agent access (MCP) | ❌ | ✅ local MCP server with access levels |
@@ -76,7 +76,7 @@ Checked on 2026-11-23: wLib 0.4.9 and XLibrary 3.16.2. If something here is out 
 | Browse full catalog (not just library) | ❌ | ✅ Showcase, similar games, community reviews |
 | Search by other-language title or typo | ❌ | ✅ local semantic search |
 | Hide games | ⚠️ tag filters | ✅ hidden games, "Always hidden" tags |
-| Privacy | ❌ | ✅ hide-everything shortcut, PIN lock, blurred 18+ covers |
+| Quick hide and PIN lock | ❌ | ✅ one shortcut hides the app and the game; PIN lock; blurred 18+ covers |
 | Gamepad / Steam Deck UI | ✅ controller navigation, TV mode | ✅ controller mode, Deck mode, button glyphs, haptics |
 | Themes | Light/dark, accent, 80–150% scale | Light/dark |
 
