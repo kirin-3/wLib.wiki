@@ -2,7 +2,7 @@
 
 Atlas is an open-source (GPLv3) Electron and React app for Windows and Linux.
 
-Snapshot from 2026-11-16: wLib 0.4.8 and Atlas 0.9.15 (nightly), read from each app's source. The wLib column was updated on 2026-11-23. The Atlas column was not checked again. If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).
+Checked on 2026-11-23: wLib 0.4.9 and Atlas 0.9.15 (nightly build of 2026-11-20), read from each app's source. If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).
 
 ✅ supported · ⚠️ partial or limited · ❌ not found in the source
 
@@ -10,19 +10,22 @@ Snapshot from 2026-11-16: wLib 0.4.8 and Atlas 0.9.15 (nightly), read from each 
 
 **Atlas has, wLib does not:**
 
-- Browse the full game catalog (Browse mode), not only your library
-- Import your Steam and GOG libraries
-- Sign in to F95Zone in the app
+- Browse the full game catalog (Browse mode), not only your library, with a "new releases" filter and a blacklist
+- Import your Steam games (owned and installed) and your GOG Galaxy games
+- Sign in to F95Zone and LewdCorner in the app
+- Keep more than one version of a game: a new download can replace a version or go next to it
 - Updates itself, with stable and nightly channels
+- Portable mode on Windows
 - Theme builder, banner editor and a tree view
-- Ratings per category
-- Folder import with your own folder-name pattern (regex)
+- Ratings per category (story, graphics, fappability and more)
+- Folder import with your own folder-name pattern
 
 **wLib has, Atlas does not:**
 
 - Less RAM when idle (about 137 MB against 246 MB)
 - DLsite, VNDB and Ryuugames
-- Torrents (RPDL) with seeding
+- More download hosts (10 against 4), and torrents (RPDL) with seeding
+- A shared download speed limit, and downloads that pause while you play or run on battery
 - Proton and umu-launcher, with Proton-GE download
 - Japanese locale, Winecfg, Winetricks, GameMode and MangoHud
 - Sandbox and per-game internet block
@@ -30,8 +33,8 @@ Snapshot from 2026-11-16: wLib 0.4.8 and Atlas 0.9.15 (nightly), read from each 
 - Save backup and restore at any time (Atlas backs up saves only during updates)
 - Ren'Py and RPG Maker tools
 - Export, backup and cloud sync
-- Desktop notifications and skip a version
-- Import from more apps (6 against 2)
+- Desktop notifications, custom play statuses and skip a version
+- Import F95 bookmarks, and import from more apps (6 against 2)
 
 ## General
 
@@ -42,52 +45,58 @@ Snapshot from 2026-11-16: wLib 0.4.8 and Atlas 0.9.15 (nightly), read from each 
 | Has ads? | ❌ | ❌ |
 | RAM usage (idle, Windows)* | ~137 MB | ~246 MB |
 | Platforms | Linux, Windows | Windows, Linux |
-| Packaging | Linux (x86_64): AppImage, deb, rpm, AUR (`wlib-bin`), tar.gz, Flatpak, Nix flake. Windows (x64): .msi installer, portable .zip | deb, pacman, AppImage, Windows |
+| Packaging | Linux (x86_64): AppImage, deb, rpm, AUR (`wlib-bin`), tar.gz, Flatpak, Nix flake. Windows (x64): .msi installer, portable .zip | Linux (x64): AppImage, deb, pacman. Windows (x64): setup .exe |
+| Portable mode (data next to the app) | ❌ | ✅ Windows: data is next to the app; a `portable.txt` file sets it |
+| App self-update | ⚠️ checks GitHub | ✅ download and install; stable or nightly channel |
 
 ## Library
 
 | Feature | wLib | Atlas |
 |---|---|---|
-| Library views | Grid, list, compact, banner | Banner/thumbnail grid, tree |
-| Collections | ✅ | ✅ |
+| Library views | Grid, list, compact, banner | Banner grid with layouts you can edit, tree |
+| Collections | ✅ | ✅ (+ tag a whole collection at once) |
 | Saved filters | ✅ | ✅ |
-| Wishlist | ✅ (alerts when completed) | ✅ |
-| Personal ratings | ✅ | ✅ per-category |
-| Tag colors | ✅ | ❌ |
-| Custom play statuses | ✅ | ❌ |
-| Notes | ✅ Markdown, PDF/TXT/MD attachments, links | ⚠️ imported journal notes |
+| Wishlist | ✅ (alerts when completed) | ✅ (+ add from Browse) |
+| Personal ratings | ✅ | ✅ per category: story, writing, characters, graphics, sound, gameplay, polish, replayability, fappability |
+| Tag colors | ✅ | ❌ (tag highlights in the browser extension only) |
+| Custom play statuses | ✅ | ❌ (5 fixed statuses, set per version) |
+| Notes | ✅ Markdown, PDF/TXT/MD attachments, links | ✅ plain text |
 | Playtime tracking | ✅ | ✅ |
 | Per-version play journal | ✅ | ❌ |
 | Multiple executables per game | ✅ | ✅ |
-| Bulk folder import | ✅ | ✅ (folder-scheme regex) |
-| Thread screenshots | ✅ | ✅ (+ custom previews) |
-| Browse full catalog (not just library) | ❌ | ✅ Browse mode |
+| Bulk folder import | ✅ | ✅ (folder-name pattern you set; can move folders into the library) |
+| Thread screenshots | ✅ | ✅ (+ your own previews from a file or URL; Steam trailers) |
+| Browse full catalog (not just library) | ❌ | ✅ Browse mode: "new releases" sort, "only new titles" filter |
+| Hide games | ⚠️ tag filters | ⚠️ blacklist, in Browse only |
 | Gamepad / Steam Deck UI | ✅ controller navigation, TV mode | ❌ |
-| Themes | Light/dark, accent, 80–150% scale | Theme builder, banner editor |
+| Themes | Light/dark, accent, 80–150% scale | Theme builder, banner editor, sidebar or top layout |
 
 ## Sources and metadata
 
 | Feature | wLib | Atlas |
 |---|---|---|
 | F95Zone | ✅ | ✅ |
-| LewdCorner | ✅ (Plus detection, update checks, downloads) | ✅ (tier detection) |
+| LewdCorner | ✅ (Plus detection, update checks, downloads) | ✅ (Plus detection, downloads) |
 | DLsite / VNDB | ✅ (+ Ryuugames) | ❌ |
-| Steam / GOG / itch library | ❌ | ✅ Steam, GOG |
+| Steam / GOG / itch library | ❌ | ✅ Steam: owned games (with your Steam Web API key) and installed games, install and start through Steam. GOG: games from GOG Galaxy |
 | Shared metadata catalog | ✅ catalog.db | ✅ AtlasDB |
-| In-app F95 login | ❌ (uses extension's session) | ✅ |
+| In-app F95 login | ❌ (uses extension's session) | ✅ F95Zone and LewdCorner: login window (password, captcha, 2FA) |
 | Import F95 bookmarks | ✅ Watched and Bookmarked, through the extension | ❌ |
 
 ## Updates and downloads
 
 | Feature | wLib | Atlas |
 |---|---|---|
-| Library update check | ✅ | ✅ |
+| Library update check | ✅ | ✅ (+ "Update all games" goes through each game in turn) |
 | Skip / pin a version | ✅ skip | ❌ |
+| Install updates automatically | ❌ | ⚠️ optional install dialog when a download ends; you confirm each install |
+| Keep older versions | ❌ | ✅ a new download replaces the version you pick, or goes next to it |
 | Desktop notifications | ✅ (Linux) | ❌ |
-| In-app downloads | ✅ via extension: MEGA, Pixeldrain, Gofile, Buzzheavier, Mediafire, Mixdrop +4; F95 and LewdCorner links; Downloads page with one queue (reorder, pause/resume, shared speed limit) | ✅ MEGA, Pixeldrain, Gofile, Buzzheavier; F95 and LewdCorner links |
+| In-app downloads | ✅ via extension: MEGA, Pixeldrain, Gofile, Buzzheavier, Mediafire, Mixdrop +4; F95 and LewdCorner links | ✅ MEGA, Pixeldrain, Gofile, Buzzheavier; F95 and LewdCorner links (masked links open in a window when a captcha shows) |
+| Downloads queue | ✅ one queue: reorder, start now, pause/resume, shared speed limit, pause while playing or on battery | ✅ reorder, pause/resume, 2 at a time, one automatic retry |
+| File host accounts | ✅ MEGA, Pixeldrain | ✅ MEGA (+ 2FA), Pixeldrain; quota shown |
 | Torrents / RPDL | ✅ RPDL, with seeding, in the same Downloads queue; export .torrent/magnet or send to a client's watch folder | ❌ |
 | Install from archive, keep saves | ✅ (+ archive password read from the thread) | ✅ |
-| App self-update | ⚠️ checks GitHub | ✅ stable/nightly |
 
 ## Saves, mods and tools
 
@@ -107,10 +116,10 @@ Snapshot from 2026-11-16: wLib 0.4.8 and Atlas 0.9.15 (nightly), read from each 
 | Feature | wLib | Atlas |
 |---|---|---|
 | Engine detection | ✅ | ✅ |
-| Wine | ✅ | ✅ (auto on PATH) |
-| Proton / umu-launcher | ✅ umu, Proton-GE download | ⚠️ manual wrapper |
+| Wine | ✅ | ✅ (Wine from PATH) |
+| Proton / umu-launcher | ✅ umu, Proton-GE download | ⚠️ only as a launcher you set yourself |
 | Native Linux runs of Windows builds | ✅ RPGM runner (Auto Detect for XP to MZ, one-click install with mkxp-z), NW.js fixes | ❌ |
-| Other runtimes | Java, built-in HTML player, Flash/Ruffle | Per-extension emulator mapping |
+| Other runtimes | Java, built-in HTML player, Flash/Ruffle | A launcher per file type, set by you |
 | Japanese locale | ✅ Wine/Proton locale on Linux, Locale Emulator on Windows | ❌ |
 | Winecfg / Winetricks / runtime installs | ✅ | ❌ |
 | GameMode / MangoHud | ✅ (+ gamescope) | ❌ |
@@ -127,8 +136,8 @@ Snapshot from 2026-11-16: wLib 0.4.8 and Atlas 0.9.15 (nightly), read from each 
 | Export / backup | ✅ JSON, optional passphrase | ❌ |
 | Cloud sync | ✅ folder, Dropbox, Google Drive (encrypted) | ❌ |
 | Browser extension | ✅ Chrome, Firefox (F95, LewdCorner, DLsite, VNDB, Ryuugames) | ✅ Chrome, Firefox, Edge (F95, LewdCorner) |
-| Diagnostics page / logs | ✅ | ✅ |
+| Diagnostics page / logs | ✅ | ✅ (+ full client check, merge duplicate games) |
 
-\* Tested on 2026-11-16 on a Windows 11 VM (2 CPU cores, 12 GB RAM) with empty libraries, using wLib 0.4.7, XLibrary 3.13.0, Atlas 0.9.14 and f69 0.14.1. Each app ran for a 90-second warm-up, then 4 minutes of samples every 5 seconds. RAM is the median private bytes of the app and all its child processes.
+\* Tested on 2026-11-16 on a Windows 11 VM (2 CPU cores, 12 GB RAM) with empty libraries, using wLib 0.4.7, XLibrary 3.13.0, Atlas 0.9.14 and f69 0.14.1. Each app ran for a 90-second warm-up, then 4 minutes of samples every 5 seconds. RAM is the median private bytes of the app and all its child processes. The newer Atlas build was not measured again.
 
 Other apps: [[Comparison]].

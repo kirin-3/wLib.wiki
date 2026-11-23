@@ -8,7 +8,7 @@ How wLib compares with other game managers for F95Zone games. Each page has a sh
 
 ## Overview
 
-Checked on 2026-11-16. The XLibrary and f69 columns were checked again on 2026-11-23, with XLibrary 3.16.2 and f69 0.15.24.
+Checked on 2026-11-23: wLib 0.4.9, XLibrary 3.16.2, Atlas 0.9.15 (nightly) and f69 0.15.24.
 
 | | wLib | XLibrary | Atlas | f69 |
 |---|---|---|---|---|
