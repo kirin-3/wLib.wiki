@@ -8,12 +8,12 @@ How wLib compares with other game managers for F95Zone games. Each page has a sh
 
 ## Overview
 
-Checked on 2026-11-16.
+Checked on 2026-11-16. The XLibrary column was checked again on 2026-11-23, with XLibrary 3.16.2.
 
 | | wLib | XLibrary | Atlas | f69 |
 |---|---|---|---|---|
 | Source | Open, GPLv3+ | Closed | Open, GPLv3 | Open, MIT |
-| Ads | No | Yes | No | No |
+| Ads | No | Yes (CharTale) | No | No |
 | RAM when idle (Windows)\* | ~137 MB | ~294 MB | ~246 MB | ~69 MB |
 | Platforms | Linux, Windows | Windows, Linux, macOS | Windows, Linux | Linux, Windows |
 | In-app update downloads | Yes | Yes | Yes | Yes |
