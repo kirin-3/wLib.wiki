@@ -15,10 +15,10 @@ Checked on 2026-11-23: wLib 0.4.9 and Atlas 0.9.15 (nightly build of 2026-11-20)
 - Sign in to F95Zone and LewdCorner in the app
 - Keep more than one version of a game: a new download can replace a version or go next to it
 - Updates itself, with stable and nightly channels
-- Portable mode on Windows
+- Portable mode on Windows: data next to the app (the wLib .zip keeps its data in your user folder)
 - Theme builder, banner editor and a tree view
 - Ratings per category (story, graphics, fappability and more)
-- Folder import with your own folder-name pattern
+- Folder import that reads title, creator and version with a folder pattern you set (wLib guesses them from the folder name)
 
 **wLib has, Atlas does not:**
 
@@ -31,7 +31,8 @@ Checked on 2026-11-23: wLib 0.4.9 and Atlas 0.9.15 (nightly build of 2026-11-20)
 - Sandbox and per-game internet block
 - Controller navigation, TV mode, and games in Steam
 - Save backup and restore at any time (Atlas backs up saves only during updates)
-- Ren'Py and RPG Maker tools
+- Save editors for RPG Maker MV/MZ and XP/VX/VX Ace, and an MV/MZ plugin manager
+- Ren'Py `.rpa` extract and RPG Maker decryption
 - Export, backup and cloud sync
 - Desktop notifications, custom play statuses and skip a version
 - Import F95 bookmarks, and import from more apps (6 against 2)
@@ -46,7 +47,7 @@ Checked on 2026-11-23: wLib 0.4.9 and Atlas 0.9.15 (nightly build of 2026-11-20)
 | RAM usage (idle, Windows)* | ~137 MB | ~246 MB |
 | Platforms | Linux, Windows | Windows, Linux |
 | Packaging | Linux (x86_64): AppImage, deb, rpm, AUR (`wlib-bin`), tar.gz, Flatpak, Nix flake. Windows (x64): .msi installer, portable .zip | Linux (x64): AppImage, deb, pacman. Windows (x64): setup .exe |
-| Portable mode (data next to the app) | ❌ | ✅ Windows: data is next to the app; a `portable.txt` file sets it |
+| Portable mode (data next to the app) | ⚠️ portable .zip, but the data stays in your user folder (`%LOCALAPPDATA%\wLib`) | ✅ Windows: data is next to the app; a `portable.txt` file sets it |
 | App self-update | ⚠️ checks GitHub | ✅ download and install; stable or nightly channel |
 
 ## Library
@@ -64,7 +65,7 @@ Checked on 2026-11-23: wLib 0.4.9 and Atlas 0.9.15 (nightly build of 2026-11-20)
 | Playtime tracking | ✅ | ✅ |
 | Per-version play journal | ✅ | ❌ |
 | Multiple executables per game | ✅ | ✅ |
-| Bulk folder import | ✅ | ✅ (folder-name pattern you set; can move folders into the library) |
+| Bulk folder import | ✅ guesses title, version and engine from the folder names | ✅ reads the names with a folder pattern you set; can move folders into the library |
 | Thread screenshots | ✅ | ✅ (+ your own previews from a file or URL; Steam trailers) |
 | Browse full catalog (not just library) | ❌ | ✅ Browse mode: "new releases" sort, "only new titles" filter |
 | Hide games | ⚠️ tag filters | ⚠️ blacklist, in Browse only |
@@ -89,7 +90,8 @@ Checked on 2026-11-23: wLib 0.4.9 and Atlas 0.9.15 (nightly build of 2026-11-20)
 |---|---|---|
 | Library update check | ✅ | ✅ (+ "Update all games" goes through each game in turn) |
 | Skip / pin a version | ✅ skip | ❌ |
-| Install updates automatically | ❌ | ⚠️ optional install dialog when a download ends; you confirm each install |
+| Install updates | ✅ one click downloads the update and installs it over the old version; saves move to it. You start it | ✅ download, then confirm the install in a dialog (the dialog can open by itself) |
+| Library folder layout for installs | ✅ pattern you set, for example `{creator}/{title}/{version}` | ✅ pattern you set, for example `{creator}/{title}/{version}` |
 | Keep older versions | ❌ | ✅ a new download replaces the version you pick, or goes next to it |
 | Desktop notifications | ✅ (Linux) | ❌ |
 | In-app downloads | ✅ via extension: MEGA, Pixeldrain, Gofile, Buzzheavier, Mediafire, Mixdrop +4; F95 and LewdCorner links | ✅ MEGA, Pixeldrain, Gofile, Buzzheavier; F95 and LewdCorner links (masked links open in a window when a captcha shows) |
@@ -105,7 +107,9 @@ Checked on 2026-11-23: wLib 0.4.9 and Atlas 0.9.15 (nightly build of 2026-11-20)
 | Save backup / restore | ✅ | ⚠️ during updates only |
 | Apply patches, with rollback | ❌ | ❌ |
 | Ren'Py `.rpa` extract, dev console | ✅ (+ URM toggle) | ❌ |
-| RPG Maker MV/MZ decryption | ✅ (+ XP/VX/VX Ace archive extraction, MV/MZ plugin on/off, save editor for MV/MZ and XP/VX/VX Ace) | ❌ |
+| RPG Maker decryption | ✅ MV/MZ (+ XP/VX/VX Ace archive extraction) | ❌ |
+| RPG Maker plugin manager | ✅ MV/MZ: plugins on or off, backup and one-click restore, checks for missing files and duplicates; MZ dependency and load-order checks | ❌ |
+| Save editor | ✅ RPG Maker MV/MZ and XP/VX/VX Ace: gold, items, actors, switches, variables, raw save data; backup before each change | ❌ |
 | Unity BepInEx | ✅ installer | ❌ |
 | Mod recipes / universal mods | ❌ | ❌ |
 | Machine translation | ❌ | ❌ |
@@ -123,7 +127,7 @@ Checked on 2026-11-23: wLib 0.4.9 and Atlas 0.9.15 (nightly build of 2026-11-20)
 | Japanese locale | ✅ Wine/Proton locale on Linux, Locale Emulator on Windows | ❌ |
 | Winecfg / Winetricks / runtime installs | ✅ | ❌ |
 | GameMode / MangoHud | ✅ (+ gamescope) | ❌ |
-| Sandbox | ✅ bubblewrap, Sandboxie-Plus | ❌ |
+| Sandbox | ✅ bubblewrap, Sandboxie-Plus; on or off per game (+ on for new games, if you choose) | ❌ |
 | Per-game internet block | ✅ Linux + Windows | ❌ |
 | Add to Steam as shortcut | ✅ Linux; changes apply after Steam exits | ❌ |
 | Custom launch command | ✅ | ✅ |

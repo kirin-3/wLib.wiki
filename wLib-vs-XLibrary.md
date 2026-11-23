@@ -15,7 +15,7 @@ Checked on 2026-11-23: wLib 0.4.9 and XLibrary 3.16.2. If something here is out 
 - A Steam page: install, update and start the games of your Steam account
 - Machine translation of Ren'Py, RPG Maker and Twine games, and translations that other players share
 - Apply patches (xdelta files or patch programs), with one-click undo
-- Install game updates automatically, keep older versions, and roll back to an older version
+- Install game updates with no click, keep older versions, and roll back to an older version
 - Game parts (seasons, books, patched builds), each with its own versions
 - About 20 file hosts, itch.io purchases and a JDownloader hand-off
 - Quick hide: one shortcut hides the app and the running game. Also a PIN lock, hidden games and blurred 18+ covers
@@ -30,7 +30,8 @@ Checked on 2026-11-23: wLib 0.4.9 and XLibrary 3.16.2. If something here is out 
 
 - Open source (GPLv3+), no ads
 - Less RAM when idle (about 137 MB against 294 MB)
-- Ren'Py and RPG Maker tools: `.rpa` extract, decryption, save editor, plugin switches
+- Save editors for RPG Maker MV/MZ and XP/VX/VX Ace, and an MV/MZ plugin manager
+- Ren'Py `.rpa` extract and RPG Maker decryption
 - Winecfg, Winetricks, GameMode, MangoHud and gamescope
 - Collections, custom play statuses, tag colors, and a wishlist that alerts you when a game is completed
 - Sync to a folder or Dropbox, not only Google Drive
@@ -100,7 +101,7 @@ Checked on 2026-11-23: wLib 0.4.9 and XLibrary 3.16.2. If something here is out 
 |---|---|---|
 | Library update check | ✅ | ✅ (with change notes) |
 | Skip / pin a version | ✅ skip | ✅ skip |
-| Install updates automatically | ❌ | ✅ next to the old version, with saves copied |
+| Install updates | ✅ one click downloads the update and installs it over the old version; saves move to it. You start it | ✅ automatic, next to the old version, with saves copied |
 | Keep or roll back to older versions | ❌ | ✅ keep a number of old versions; roll back and restore saves |
 | Desktop notifications | ✅ (Linux) | ✅ |
 | In-app downloads | ✅ via extension: MEGA, Pixeldrain, Gofile, Buzzheavier, Mediafire, Mixdrop +4; F95 and LewdCorner links | ✅ through plugins: ~20 hosts, itch.io purchases, JDownloader hand-off; host order you set |
@@ -117,7 +118,9 @@ Checked on 2026-11-23: wLib 0.4.9 and XLibrary 3.16.2. If something here is out 
 | Save backup / restore | ✅ | ✅ finds saves by engine; backup after you exit a game |
 | Apply patches, with rollback | ❌ | ✅ xdelta patches and patch programs, file snapshots |
 | Ren'Py `.rpa` extract, dev console | ✅ (+ URM toggle) | ❌ |
-| RPG Maker MV/MZ decryption | ✅ (+ XP/VX/VX Ace archive extraction, MV/MZ plugin on/off, save editor for MV/MZ and XP/VX/VX Ace) | ❌ |
+| RPG Maker decryption | ✅ MV/MZ (+ XP/VX/VX Ace archive extraction) | ❌ |
+| RPG Maker plugin manager | ✅ MV/MZ: plugins on or off, backup and one-click restore, checks for missing files and duplicates; MZ dependency and load-order checks | ❌ |
+| Save editor | ✅ RPG Maker MV/MZ and XP/VX/VX Ace: gold, items, actors, switches, variables, raw save data; backup before each change | ❌ |
 | Unity BepInEx | ✅ installer | ❌ |
 | Mod recipes / universal mods | ❌ | ❌ |
 | Machine translation | ❌ | ✅ Ren'Py, RPG Maker, Twine; DeepL, Google, OpenRouter, Venice, Ollama, LM Studio, OpenAI-compatible; share translations; MTool |
@@ -137,7 +140,7 @@ Checked on 2026-11-23: wLib 0.4.9 and XLibrary 3.16.2. If something here is out 
 | Japanese locale | ✅ Wine/Proton locale on Linux, Locale Emulator on Windows | ✅ Locale Emulator |
 | Winecfg / Winetricks / runtime installs | ✅ | ❌ |
 | GameMode / MangoHud | ✅ (+ gamescope) | ❌ |
-| Sandbox | ✅ bubblewrap, Sandboxie-Plus | ⚠️ Sandboxie (Windows) |
+| Sandbox | ✅ bubblewrap, Sandboxie-Plus; on or off per game (+ on for new games, if you choose) | ⚠️ Sandboxie (Windows) |
 | Per-game internet block | ✅ Linux + Windows | ✅ Linux (bubblewrap, unshare), Windows firewall, macOS |
 | Add to Steam as shortcut | ✅ Linux; artwork; changes apply after Steam exits | ✅ artwork, Proton choice; added at once with Decky Loader, or Steam restarts |
 | Custom launch command | ✅ | ✅ |

@@ -23,6 +23,7 @@ Checked on 2026-11-23: wLib 0.4.9, XLibrary 3.16.2, Atlas 0.9.15 (nightly) and f
 | Controller / Steam Deck UI | Yes | Yes | No | No |
 | Add games to Steam | Yes (Linux) | Yes | No | No |
 | Ren'Py and RPG Maker tools | Yes | No | No | Yes |
+| Save editor, RPG Maker plugin manager | Yes | No | No | No |
 | GameMode, MangoHud, Winetricks | Yes | No | No | No |
 | Cloud sync | Folder, Dropbox, Google Drive | Google Drive | No | No |
 | LewdCorner | Yes | Yes | Yes | No |

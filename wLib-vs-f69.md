@@ -13,13 +13,12 @@ Checked on 2026-11-23: wLib 0.4.9 and f69 0.15.24, read from each app's source. 
 - Less RAM when idle (about 69 MB against 137 MB)
 - Kanban view
 - Sign in to F95Zone in the app (password, 2FA code or browser cookie)
-- Install updates automatically, and keep each version in its own folder
+- Install updates with no click after a scheduled check, and keep each version in its own folder
 - Pin a version
 - Mod recipes and universal mods, with uninstall
 - Native Linux runs with mkxp-z, the Ren'Py SDK and NW.js conversion, plus Ren'Py and Unity fixes
 - Import saves, and let chapters share one save folder
-- A Guides tab for walkthrough files
-- Portable mode: all data in a folder next to the app
+- Portable mode: all data in a folder next to the app (the wLib .zip keeps its data in your user folder)
 - F95Checker database export and automatic database backups
 
 **wLib has, f69 does not:**
@@ -31,7 +30,8 @@ Checked on 2026-11-23: wLib 0.4.9 and f69 0.15.24, read from each app's source. 
 - Java, a built-in HTML player and Flash (Ruffle)
 - Winecfg, Winetricks, GameMode, MangoHud and gamescope
 - Per-game internet block
-- Ren'Py URM toggle, RPG Maker save editor and plugin switches, Cheat Engine (Lunar Engine)
+- Save editors for RPG Maker MV/MZ and XP/VX/VX Ace, and an MV/MZ plugin manager
+- Ren'Py URM toggle and Cheat Engine (Lunar Engine)
 - Controller navigation, TV mode, and games in Steam
 - Cloud sync and a browser extension
 - Import from more apps (6 against 2)
@@ -46,7 +46,7 @@ Checked on 2026-11-23: wLib 0.4.9 and f69 0.15.24, read from each app's source. 
 | RAM usage (idle, Windows)* | ~137 MB | ~69 MB |
 | Platforms | Linux, Windows | Linux, Windows |
 | Packaging | Linux (x86_64): AppImage, deb, rpm, AUR (`wlib-bin`), tar.gz, Flatpak, Nix flake. Windows (x64): .msi installer, portable .zip | Linux (x86_64): Arch package, deb, rpm, portable tar.gz (full or slim), Nix flake. Windows (x64): portable .zip |
-| Portable mode (data next to the app) | ❌ | ✅ |
+| Portable mode (data next to the app) | ⚠️ portable .zip, but the data stays in your user folder (`%LOCALAPPDATA%\wLib`) | ✅ |
 | App self-update | ⚠️ checks GitHub | ❌ |
 
 ## Library
@@ -88,7 +88,7 @@ Checked on 2026-11-23: wLib 0.4.9 and f69 0.15.24, read from each app's source. 
 |---|---|---|
 | Library update check | ✅ | ✅ indexer, RSS feed or your watched-threads feed; on a schedule |
 | Skip / pin a version | ✅ skip | ✅ pin |
-| Install updates automatically | ❌ | ✅ after "Sync all" or a scheduled check; on or off per game |
+| Install updates | ✅ one click downloads the update and installs it over the old version; saves move to it. You start it | ✅ automatic after "Sync all" or a scheduled check; on or off per game |
 | Keep older versions | ❌ | ✅ each version in its own folder; delete old ones yourself |
 | Desktop notifications | ✅ (Linux) | ✅ (Linux) |
 | In-app downloads | ✅ via extension: MEGA, Pixeldrain, Gofile, Buzzheavier, Mediafire, Mixdrop +4; F95 and LewdCorner links | ✅ aria2: Pixeldrain, Google Drive, Mediafire, F95 attachments and masked links, donor DDL; MEGA with MEGAcmd. Other hosts open in the browser, and f69 takes the file from your Downloads folder |
@@ -105,7 +105,9 @@ Checked on 2026-11-23: wLib 0.4.9 and f69 0.15.24, read from each app's source. 
 | Apply patches, with rollback | ❌ | ✅ through mod recipes: file conflict check, backup copy, uninstall |
 | Mod recipes / universal mods | ❌ | ✅ presets for Ren'Py, RPG Maker MV/MZ and Unity; one mod for many games |
 | Ren'Py `.rpa` extract, dev console | ✅ (+ URM toggle) | ✅ |
-| RPG Maker MV/MZ decryption | ✅ (+ XP/VX/VX Ace archive extraction, MV/MZ plugin on/off, save editor for MV/MZ and XP/VX/VX Ace) | ✅ |
+| RPG Maker decryption | ✅ MV/MZ (+ XP/VX/VX Ace archive extraction) | ✅ MV/MZ |
+| RPG Maker plugin manager | ✅ MV/MZ: plugins on or off, backup and one-click restore, checks for missing files and duplicates; MZ dependency and load-order checks | ❌ |
+| Save editor | ✅ RPG Maker MV/MZ and XP/VX/VX Ace: gold, items, actors, switches, variables, raw save data; backup before each change | ❌ |
 | Unity BepInEx | ✅ installer | ✅ recipe preset |
 | Machine translation | ❌ | ❌ |
 | Cheat Engine | ✅ Lunar Engine | ❌ |
@@ -122,7 +124,7 @@ Checked on 2026-11-23: wLib 0.4.9 and f69 0.15.24, read from each app's source. 
 | Japanese locale | ✅ Wine/Proton locale on Linux, Locale Emulator on Windows | ❌ |
 | Winecfg / Winetricks / runtime installs | ✅ | ❌ |
 | GameMode / MangoHud | ✅ (+ gamescope) | ❌ |
-| Sandbox | ✅ bubblewrap, Sandboxie-Plus | ✅ bubblewrap, Sandboxie; on or off per game |
+| Sandbox | ✅ bubblewrap, Sandboxie-Plus; on or off per game (+ on for new games, if you choose) | ✅ bubblewrap, Sandboxie; on or off per game |
 | Per-game internet block | ✅ Linux + Windows | ❌ |
 | Add to Steam as shortcut | ✅ Linux; changes apply after Steam exits | ❌ |
 | Custom launch command | ✅ | ✅ |
