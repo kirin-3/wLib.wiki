@@ -19,6 +19,7 @@
 - [[wLib vs Atlas]]
 - [[wLib vs f69]]
 - [[wLib vs F95Checker]]
+- [[wLib vs XDir]]
 
 **Links**
 - [Download](https://github.com/kirin-3/wLib/releases)

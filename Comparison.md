@@ -6,32 +6,33 @@ How wLib compares with other game managers for F95Zone games. Each page has a sh
 - [[wLib vs Atlas]]
 - [[wLib vs f69]]
 - [[wLib vs F95Checker]]
+- [[wLib vs XDir]]
 
 ## Overview
 
-Checked on 2026-11-23: wLib 0.4.9, XLibrary 3.16.2, Atlas 0.9.15 (nightly), f69 0.15.24 and F95Checker 11.2.2 (beta).
+Checked on 2026-11-23: wLib 0.4.9, XLibrary 3.16.2, Atlas 0.9.15 (nightly), f69 0.15.24, F95Checker 11.2.2 (beta) and XDir 0.4.6.
 
-| | wLib | XLibrary | Atlas | f69 | F95Checker |
-|---|---|---|---|---|---|
-| Source | Open, GPLv3+ | Closed | Open, GPLv3 | Open, MIT | Open, GPLv3 |
-| Ads | No | Yes (CharTale) | No | No | No |
-| RAM when idle (Windows)\* | ~137 MB | ~294 MB | ~246 MB | ~69 MB | Not measured |
-| Platforms | Linux, Windows | Windows, Linux, macOS | Windows, Linux | Linux, Windows | Windows, Linux, macOS |
-| In-app update downloads | Yes | Yes | Yes | Yes | F95 Donor DDL only |
-| Torrents (RPDL) | Yes | Yes | No | Yes | Opens in your torrent client |
-| Proton / umu-launcher | Yes | Yes | Manual | No | Manual |
-| Sandbox and per-game internet block | Yes | Yes (sandbox Windows only) | No | Sandbox only | No |
-| Controller / Steam Deck UI | Yes | Yes | No | No | No |
-| Add games to Steam | Yes (Linux) | Yes | No | No | No |
-| Ren'Py and RPG Maker tools | Yes | No | No | Yes | No |
-| Save editor, RPG Maker plugin manager | Yes | No | No | No | No |
-| GameMode, MangoHud, Winetricks | Yes | No | No | No | No |
-| Cloud sync | Folder, Dropbox, Google Drive | Google Drive | No | No | No |
-| LewdCorner | Yes | Yes | Yes | No | No |
-| Browse the full catalog | No | Yes | Yes | No | No |
-| Machine translation | No | Yes | No | No | No |
-| Import from other apps | 6 apps | 4 apps | 2 apps | 2 apps | None |
+| | wLib | XLibrary | Atlas | f69 | F95Checker | XDir |
+|---|---|---|---|---|---|---|
+| Source | Open, GPLv3+ | Closed | Open, GPLv3 | Open, MIT | Open, GPLv3 | Public, no license |
+| Ads | No | Yes (CharTale) | No | No | No | No |
+| RAM when idle (Windows)\* | ~137 MB | ~294 MB | ~246 MB | ~69 MB | Not measured | Not measured |
+| Platforms | Linux, Windows | Windows, Linux, macOS | Windows, Linux | Linux, Windows | Windows, Linux, macOS | Windows |
+| In-app update downloads | Yes | Yes | Yes | Yes | F95 Donor DDL only | No |
+| Torrents (RPDL) | Yes | Yes | No | Yes | Opens in your torrent client | No |
+| Proton / umu-launcher | Yes | Yes | Manual | No | Manual | No |
+| Sandbox and per-game internet block | Yes | Yes (sandbox Windows only) | No | Sandbox only | No | No |
+| Controller / Steam Deck UI | Yes | Yes | No | No | No | No |
+| Add games to Steam | Yes (Linux) | Yes | No | No | No | No |
+| Ren'Py and RPG Maker tools | Yes | No | No | Yes | No | No |
+| Save editor, RPG Maker plugin manager | Yes | No | No | No | No | No |
+| GameMode, MangoHud, Winetricks | Yes | No | No | No | No | No |
+| Cloud sync | Folder, Dropbox, Google Drive | Google Drive | No | No | No | No |
+| LewdCorner | Yes | Yes | Yes | No | No | No |
+| Browse the full catalog | No | Yes | Yes | No | No | No |
+| Machine translation | No | Yes | No | No | No | Partial (Google Translate) |
+| Import from other apps | 6 apps | 4 apps | 2 apps | 2 apps | None | None |
 
-\* Tested on 2026-11-16 on a Windows 11 VM with empty libraries, using wLib 0.4.7, XLibrary 3.13.0, Atlas 0.9.14 and f69 0.14.1. F95Checker was not part of this test. The number is the median RAM that the app and its child processes hold over 4 minutes. The app pages give the full test method.
+\* Tested on 2026-11-16 on a Windows 11 VM with empty libraries, using wLib 0.4.7, XLibrary 3.13.0, Atlas 0.9.14 and f69 0.14.1. F95Checker and XDir were not part of this test. The number is the median RAM that the app and its child processes hold over 4 minutes. The app pages give the full test method.
 
 If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).
