@@ -41,7 +41,7 @@ Snapshot from 2026-11-16: wLib 0.4.8 and f69 0.15.24, read from each app's sourc
 | Has ads? | ❌ | ❌ |
 | RAM usage (idle, Windows)* | ~137 MB | ~69 MB |
 | Platforms | Linux, Windows | Linux, Windows |
-| Packaging | AppImage, deb, rpm, AUR, tar.gz, Flatpak, Nix, Windows | deb, rpm, AUR, Nix, portable, Windows zip |
+| Packaging | Linux (x86_64): AppImage, deb, rpm, AUR (`wlib-bin`), tar.gz, Flatpak, Nix flake. Windows (x64): .msi installer, portable .zip | deb, rpm, AUR, Nix, portable, Windows zip |
 
 ## Library
 

@@ -42,7 +42,7 @@ Snapshot from 2026-11-16: wLib 0.4.8 and Atlas 0.9.15 (nightly), read from each 
 | Has ads? | ❌ | ❌ |
 | RAM usage (idle, Windows)* | ~137 MB | ~246 MB |
 | Platforms | Linux, Windows | Windows, Linux |
-| Packaging | AppImage, deb, rpm, AUR, tar.gz, Flatpak, Nix, Windows | deb, pacman, AppImage, Windows |
+| Packaging | Linux (x86_64): AppImage, deb, rpm, AUR (`wlib-bin`), tar.gz, Flatpak, Nix flake. Windows (x64): .msi installer, portable .zip | deb, pacman, AppImage, Windows |
 
 ## Library
 
