@@ -8,7 +8,7 @@ How wLib compares with other game managers for F95Zone games. Each page has a sh
 
 ## Overview
 
-Read from each app's source on 2026-11-16.
+Checked on 2026-11-16.
 
 | | wLib | XLibrary | Atlas | f69 |
 |---|---|---|---|---|

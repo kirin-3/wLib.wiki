@@ -2,9 +2,9 @@
 
 XLibrary is a closed-source Electron app for Windows, Linux and macOS. It shows ads.
 
-Snapshot from 2026-11-16: wLib 0.4.8 and XLibrary 3.13.0, read from each app's source. The wLib column was updated on 2026-11-23. The XLibrary column was not checked again. If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).
+Snapshot from 2026-11-16: wLib 0.4.8 and XLibrary 3.13.0. The wLib column was updated on 2026-11-23. The XLibrary column was not checked again. If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).
 
-✅ supported · ⚠️ partial or limited · ❌ not found in the source
+✅ supported · ⚠️ partial or limited · ❌ not found
 
 ## In short
 
