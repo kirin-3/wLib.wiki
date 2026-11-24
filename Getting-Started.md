@@ -48,12 +48,12 @@ Open the game's thread in your browser and click **Add to wLib**. wLib fills in 
 1. On the **Library** page, click **Add game** (or press **Ctrl+N**).
 2. Enter the **Game title**.
 3. Click **Browse** next to **Path to executable** and choose the file that starts the game (for example `.exe` or `.sh`).
-4. Paste the **F95Zone thread URL**. This is optional, but wLib needs it to check for updates.
+4. Paste the **F95Zone thread URL**. This is optional, but wLib needs it to check for updates. When the thread is in wLib's catalog, wLib fills in the title, developer, cover, tags and rating automatically, even without the browser extension.
 5. Click **Save to library**.
 
 ![The Add game window](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/add-game.png)
 
-If you leave **Path to executable** empty, wLib adds the game to your wishlist.
+You can leave **Path to executable** empty when the game has a store link (wLib often fills one in from its catalog) or a LewdCorner thread. wLib then adds the game to your wishlist. If you also leave the version empty, wLib saves the latest version from its catalog.
 
 ### A folder with many games
 
