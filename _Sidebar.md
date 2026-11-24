@@ -9,6 +9,7 @@
 - [[Updates and Downloads]]
 - [[Launching Games]]
 - [[Saves and Game Tools]]
+- [[Storage]]
 - [[Steam and Steam Deck]]
 - [[Sync and Backup]]
 - [[Troubleshooting]]
