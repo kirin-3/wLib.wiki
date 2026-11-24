@@ -78,8 +78,8 @@ Go to **Updates** and click **Check All Games**. See [[Updates and Downloads]].
 ## Use the library
 
 - **Views**: grid, list, compact or banner. A slider changes the card size.
-- **Sort**: A-Z, Newest, Recent, Playtime, F95 rating or My rating.
-- **Filters**: by tag, engine, source, status and more. A filter can include or exclude a value. Active filters show as chips that you can remove.
+- **Sort**: A-Z, Newest, Recent, Playtime, F95 rating, Weighted rating or My rating. Weighted rating combines the F95 rating with its review count so games with only a few reviews do not jump to the top.
+- **Filters**: by tag, engine, source, status, weighted F95 rating (3.5+, 4.0+, 4.5+) and more. Games without a known review count are hidden while a weighted rating step is selected. A filter can include or exclude a value. Active filters show as chips that you can remove, and you can save them as presets.
 - **Collections**: groups of games that show as tabs. Make them in **Settings > General > Collections**. **Unplayed update** and **New since finished** show games with new content.
 - **Play status**: Not Started, Plan to Play, Playing, Waiting For Update, On Hold, Completed or Archived. You can add your own statuses in **Settings > General > Play Statuses**. Archived games are not part of automatic update checks.
 - **Select many games**: select more than one game to change them all at once, for example their status, tags or launch mode. You can undo most changes for a few seconds, also with **Ctrl+Z**.
