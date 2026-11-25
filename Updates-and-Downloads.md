@@ -13,6 +13,8 @@ wLib checks your games for new versions. It can then download the new version an
 
 wLib compares each game with its F95Zone thread. It also uses the LewdCorner thread, if the game has one. For a game on both sites, the newest post wins. Games from Ryuugames without an F95 thread are checked against the game catalog.
 
+After a check, each game with a new version shows a green **Update** tag with the new version on its cover in the **Library**. To show only these games, click **Updates available** in the **Quick filters** of the filter pane.
+
 A game needs a thread URL for update checks. Games with the play status **Archived** are not part of automatic checks.
 
 ### Automatic checks and notifications

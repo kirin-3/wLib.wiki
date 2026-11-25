@@ -37,7 +37,7 @@ The extension adds **Add to wLib** buttons to F95Zone threads. In-app downloads 
 
 ## 3. Add your games
 
-There are four ways to add games.
+There are four ways to add games. When your library is empty, the **Library** page shows all four, with **Import a folder of games** first.
 
 ### From an F95Zone thread
 
@@ -77,12 +77,29 @@ Go to **Updates** and click **Check All Games**. See [[Updates and Downloads]].
 
 ## Use the library
 
-- **Views**: grid, list, compact or banner. A slider changes the card size.
-- **Sort**: A-Z, Newest, Recent, Playtime, F95 rating, Weighted rating or My rating. Weighted rating combines the F95 rating with its review count so games with only a few reviews do not jump to the top.
-- **Filters**: by tag, engine, source, status, weighted F95 rating (3.5+, 4.0+, 4.5+) and more. Games without a known review count are hidden while a weighted rating step is selected. A filter can include or exclude a value. Active filters show as chips that you can remove, and you can save them as presets.
+- **View menu**: the **View** button holds the layout (grid, list, compact or banner), the sort, the order and the card size. The button shows the current sort, for example "Title, Z to A".
+- **Sort**: **Title**, **Date added**, **Last played**, **Playtime**, **F95 rating**, **Weighted rating** or **My rating**. Weighted rating combines the F95 rating with its review count so games with only a few reviews do not jump to the top. In list view you can also click a column header to sort.
+- **Updates**: a game with a new version shows a green **Update** tag with the new version on its cover. In list view the tag is in the **Version** column. The heading shows how many games and updates you have.
 - **Collections**: groups of games that show as tabs. Make them in **Settings > General > Collections**. **Unplayed update** and **New since finished** show games with new content.
 - **Play status**: Not Started, Plan to Play, Playing, Waiting For Update, On Hold, Completed or Archived. You can add your own statuses in **Settings > General > Play Statuses**. Archived games are not part of automatic update checks.
-- **Select many games**: select more than one game to change them all at once, for example their status, tags or launch mode. You can undo most changes for a few seconds, also with **Ctrl+Z**.
+- **Select many games**: select more than one game to change them all at once, for example their status, tags or launch mode. If an action cannot be used for the selected games, the menu tells you why under the action. You can undo most changes for a few seconds, also with **Ctrl+Z**.
+
+### Filters
+
+Click **Filters** to show the filter pane. In a window narrower than about 1080 pixels, the filters open as a panel over your games. Press **Esc** or click outside the panel to close it.
+
+- Every filter value is a button. Click it to show only games that match. Click it again to remove it.
+- To hide games that match a value, point to the value and click **−**. You can also hold **Alt** and click, or press **-** on a focused value. A hidden (excluded) value is red, with a line through its name. You can exclude sources, engines and tags.
+- Each section tells you how its values combine: **any of**, **all of** or **one of**. Click the **X** next to a section to clear it.
+- A tag with a color shows only a small color dot until you pick it.
+- **Weighted rating** steps (3.5+, 4.0+, 4.5+) hide games without a known review count.
+- Active filters show as chips above your games. Remove one chip with its **X**, remove all with **Clear all**, or keep them with **Save as preset**.
+
+If no game matches, the page tells you why. It then offers **Clear search**, **Clear filters**, or **Look in Discover** to search the game catalog.
+
+### Small windows
+
+The smallest wLib window is 800 × 600 pixels. In a window narrower than 900 pixels, the sidebar shows only icons.
 
 ### Game window
 
