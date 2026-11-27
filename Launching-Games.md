@@ -130,7 +130,7 @@ These tools are optional. Install them with your system's package manager. A too
 
 ![The Launch tab](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/game-launch.png)
 
-*1: Show in Steam. 2: Run in sandbox. 3: No internet.*
+*1: Run in sandbox. 2: No internet. 3: Show in Steam.*
 
 - **Linux:** bubblewrap
 - **Windows:** Sandboxie-Plus
