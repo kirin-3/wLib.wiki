@@ -4,7 +4,7 @@ XDir is a library manager for games and archives that you keep on your computer.
 
 XDir scans your game folders and finds each game's page. It shows metadata, checks for updates and starts your games. It does not download or install games.
 
-Checked on 2026-11-23: wLib 0.4.9 and XDir 0.4.6 (2026-08-12), read from each app's source. If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).
+Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for XDir 0.4.6 (2026-08-12), read from each app's source. If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).
 
 ✅ supported · ⚠️ partial or limited · ❌ not found in the source
 
@@ -29,6 +29,7 @@ Checked on 2026-11-23: wLib 0.4.9 and XDir 0.4.6 (2026-08-12), read from each ap
 - Ren'Py and RPG Maker tools, BepInEx installer and Cheat Engine (Lunar Engine)
 - Japanese locale, sandbox and per-game internet block
 - Controller navigation, TV mode, and games in Steam
+- Browse the full game catalog (Discover), not only your library
 - Collections, saved filters, tag colors and custom play statuses
 - More than one executable per game, engine detection and custom launch commands
 - Desktop notifications and skip a version
@@ -68,7 +69,7 @@ Checked on 2026-11-23: wLib 0.4.9 and XDir 0.4.6 (2026-08-12), read from each ap
 | More than one library folder | ✅ | ✅ |
 | Thread screenshots | ✅ | ✅ |
 | Hide games | ⚠️ tag filters | ✅ hide a game from the library |
-| Browse full catalog (not just library) | ❌ | ❌ |
+| Browse full catalog (not just library) | ✅ Discover: search, filters (site, status, F95 rating, engine, tags), sort; one card per game across sites | ❌ |
 | Gamepad / Steam Deck UI | ✅ controller navigation, TV mode | ❌ |
 | Themes | Light/dark, accent, 80–150% scale | 3 dark themes, 5 accent colors |
 

@@ -2,7 +2,7 @@
 
 Atlas is an open-source (GPLv3) Electron and React app for Windows and Linux.
 
-Checked on 2026-11-23: wLib 0.4.9 and Atlas 0.9.15 (nightly build of 2026-11-20), read from each app's source. If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).
+Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for Atlas 0.9.15 (nightly build of 2026-11-20), read from each app's source. If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).
 
 ✅ supported · ⚠️ partial or limited · ❌ not found in the source
 
@@ -10,7 +10,7 @@ Checked on 2026-11-23: wLib 0.4.9 and Atlas 0.9.15 (nightly build of 2026-11-20)
 
 **Atlas has, wLib does not:**
 
-- Browse the full game catalog (Browse mode), not only your library, with a "new releases" filter and a blacklist
+- A blacklist and an "only new titles" filter when you browse the catalog
 - Import your Steam games (owned and installed) and your GOG Galaxy games
 - Sign in to F95Zone and LewdCorner in the app
 - Keep more than one version of a game: a new download can replace a version or go next to it
@@ -67,7 +67,7 @@ Checked on 2026-11-23: wLib 0.4.9 and Atlas 0.9.15 (nightly build of 2026-11-20)
 | Multiple executables per game | ✅ | ✅ |
 | Bulk folder import | ✅ guesses title, version and engine from the folder names | ✅ reads the names with a folder pattern you set; can move folders into the library |
 | Thread screenshots | ✅ | ✅ (+ your own previews from a file or URL; Steam trailers) |
-| Browse full catalog (not just library) | ❌ | ✅ Browse mode: "new releases" sort, "only new titles" filter |
+| Browse full catalog (not just library) | ✅ Discover: search, filters (site, status, F95 rating, engine, tags), sort; one card per game across sites | ✅ Browse mode: "new releases" sort, "only new titles" filter |
 | Hide games | ⚠️ tag filters | ⚠️ blacklist, in Browse only |
 | Gamepad / Steam Deck UI | ✅ controller navigation, TV mode | ❌ |
 | Themes | Light/dark, accent, 80–150% scale | Theme builder, banner editor, sidebar or top layout |

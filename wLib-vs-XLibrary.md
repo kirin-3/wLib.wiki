@@ -2,7 +2,7 @@
 
 XLibrary is a closed-source Electron app for Windows, Linux and macOS. It shows ads for CharTale, a paid AI roleplay service from the XLibrary developer: CharTale has its own page in the sidebar and in **Settings**.
 
-Checked on 2026-11-23: wLib 0.4.9 and XLibrary 3.16.2. If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).
+Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for XLibrary 3.16.2. If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).
 
 ✅ supported · ⚠️ partial or limited · ❌ not found
 
@@ -10,7 +10,7 @@ Checked on 2026-11-23: wLib 0.4.9 and XLibrary 3.16.2. If something here is out 
 
 **XLibrary has, wLib does not:**
 
-- Browse the full game catalog (Showcase), with community reviews and similar-game picks
+- Community reviews and similar-game picks in the game catalog (Showcase)
 - About 20 game sites, for example Steam, GOG, itch.io, Getchu, Kagura Games and JAST Store
 - A Steam page: install, update and start the games of your Steam account
 - Machine translation of Ren'Py, RPG Maker and Twine games, and translations that other players share
@@ -74,7 +74,7 @@ Checked on 2026-11-23: wLib 0.4.9 and XLibrary 3.16.2. If something here is out 
 | Game parts (seasons, books) | ❌ | ✅ each part has its own versions |
 | Bulk folder import | ✅ | ✅ (with undo) |
 | Thread screenshots | ✅ | ✅ (+ custom screenshots) |
-| Browse full catalog (not just library) | ❌ | ✅ Showcase, similar games, community reviews |
+| Browse full catalog (not just library) | ✅ Discover: search, filters (site, status, F95 rating, engine, tags), sort; one card per game across sites | ✅ Showcase, similar games, community reviews |
 | Search by other-language title or typo | ❌ | ✅ local semantic search |
 | Hide games | ⚠️ tag filters | ✅ hidden games, "Always hidden" tags |
 | Quick hide and PIN lock | ❌ | ✅ one shortcut hides the app and the game; PIN lock; blurred 18+ covers |
@@ -125,7 +125,7 @@ Checked on 2026-11-23: wLib 0.4.9 and XLibrary 3.16.2. If something here is out 
 | Mod recipes / universal mods | ❌ | ❌ |
 | Machine translation | ❌ | ✅ Ren'Py, RPG Maker, Twine; DeepL, Google, OpenRouter, Venice, Ollama, LM Studio, OpenAI-compatible; share translations; MTool |
 | Cheat Engine | ✅ Lunar Engine | ❌ |
-| Disk usage page | ❌ | ✅ size of games, downloads, caches and backups, with cleanup |
+| Disk usage page | ✅ Storage: size on disk of games, save backups, Wine prefixes, downloads, torrents and caches; cleanup with a preview, marked Safe, Review or Risky | ✅ size of games, downloads, caches and backups, with cleanup |
 
 ## Launching
 

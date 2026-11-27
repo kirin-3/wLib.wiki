@@ -2,7 +2,7 @@
 
 f69 is an open-source (MIT) native app (Zig, SDL3) for Linux and Windows. It is in alpha.
 
-Checked on 2026-11-23: wLib 0.4.9 and f69 0.15.24, read from each app's source. If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).
+Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for f69 0.15.24, read from each app's source. If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).
 
 ✅ supported · ⚠️ partial or limited · ❌ not found in the source
 
@@ -24,6 +24,7 @@ Checked on 2026-11-23: wLib 0.4.9 and f69 0.15.24, read from each app's source. 
 **wLib has, f69 does not:**
 
 - LewdCorner, DLsite, VNDB and Ryuugames
+- Browse the full game catalog (Discover), not only your library
 - Saved filters, wishlist and custom play statuses
 - More than one executable per game
 - Wine and Proton (umu-launcher), with Japanese locale
@@ -66,7 +67,7 @@ Checked on 2026-11-23: wLib 0.4.9 and f69 0.15.24, read from each app's source. 
 | Multiple executables per game | ✅ | ❌ |
 | Bulk folder import | ✅ | ✅ (finds games of the same series; Linux fixes per game) |
 | Thread screenshots | ✅ | ✅ |
-| Browse full catalog (not just library) | ❌ | ❌ |
+| Browse full catalog (not just library) | ✅ Discover: search, filters (site, status, F95 rating, engine, tags), sort; one card per game across sites | ❌ |
 | Gamepad / Steam Deck UI | ✅ controller navigation, TV mode | ❌ |
 | Themes | Light/dark, accent, 80–150% scale | Light/dark, presets (Midnight, Paper, Obsidian and more), accent, UI scale |
 

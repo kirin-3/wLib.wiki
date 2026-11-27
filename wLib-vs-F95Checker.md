@@ -4,7 +4,7 @@ F95Checker is an open-source (GPLv3) update checker and library tool for F95Zone
 
 F95Checker does not manage your game files. It tells you about updates and starts your games, and you download and move the files yourself. wLib can also download, install and update your games.
 
-Checked on 2026-11-23: wLib 0.4.9 and F95Checker 11.2.2 (beta, last commit 2026-11-23), read from each app's source. If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).
+Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for F95Checker 11.2.2 (beta, last commit 2026-11-23), read from each app's source. If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).
 
 ✅ supported · ⚠️ partial or limited · ❌ not found in the source
 
@@ -37,6 +37,7 @@ Checked on 2026-11-23: wLib 0.4.9 and F95Checker 11.2.2 (beta, last commit 2026-
 - Native Linux runs of Windows RPG Maker games (RPGM runner, mkxp-z)
 - Java, a built-in HTML player and Flash (Ruffle)
 - Controller navigation, TV mode, and games in Steam
+- Browse the full game catalog (Discover), not only your library
 - Custom play statuses, collections, saved filters and a wishlist
 - Export, backup and cloud sync
 - Import from other apps (6 apps, F95Checker included)
@@ -74,7 +75,7 @@ Checked on 2026-11-23: wLib 0.4.9 and F95Checker 11.2.2 (beta, last commit 2026-
 | Games from other sites | ✅ | ✅ custom games |
 | Bulk folder import | ✅ | ❌ |
 | Thread screenshots | ✅ | ✅ opt-in, downloaded when you open a game |
-| Browse full catalog (not just library) | ❌ | ❌ (you can search F95 latest updates to add a game) |
+| Browse full catalog (not just library) | ✅ Discover: search, filters (site, status, F95 rating, engine, tags), sort; one card per game across sites | ❌ (you can search F95 latest updates to add a game) |
 | Gamepad / Steam Deck UI | ✅ controller navigation, TV mode | ❌ |
 | Themes | Light/dark, accent, 80–150% scale | Your own colors, corner radius, UI scale |
 
