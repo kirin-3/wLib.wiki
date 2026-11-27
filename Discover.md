@@ -1,0 +1,100 @@
+# Discover
+
+**Discover** shows all games in the wLib game catalog, not only the games in your library. Search the catalog, filter it, look at a game, then add it to your wishlist or download it.
+
+## Before you start
+
+Discover uses the game catalog. The catalog is on by default. To check, go to **Settings > Sources > Game catalog** and find **Download the game catalog**.
+
+When the catalog is new or updated, Discover prepares it once. This takes a few seconds.
+
+## Find games
+
+Click **Discover** in the sidebar.
+
+![The Discover page](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/discover.png)
+
+*1: search. 2: the site filter. 3: Hide library games. 4: a game card.*
+
+- **Search** finds titles, original titles (for example Japanese titles) and developers.
+- **Sort** puts the games with the latest update first (**Latest update**). You can also choose **Highest rated**, **Latest release** or **Title A–Z**.
+- **Hide library games** hides the games that are already in your library: installed games and games on your wishlist.
+- **Filters** shows or hides the filter pane. In a narrow window, the filters open over the games instead. Click **×**, click outside the filters, or press **Esc** to close them.
+
+### Filters
+
+| Filter | What it does |
+|---|---|
+| **Sources** | The sites a game is on: F95Zone, LewdCorner, DLsite, VNDB and Ryuugames. Click a site to show only its games. Click it again to clear it. To hide a site's games, exclude it (see below). |
+| **Status** | Ongoing, Completed, On hold or Abandoned. The number next to each status counts the whole catalog, not the games that your other filters show. |
+| **F95 rating** | A minimum rating: **3.5 and up**, **4.0 and up** or **4.5 and up**. It uses the same number as the star on each card: the weighted rating, or the F95 rating when the number of reviews is not known yet. |
+| **Engine** | Ren'Py, RPGM, Unity and others. Click an engine to show only its games. You cannot exclude an engine. |
+| **Tags** | F95Zone and LewdCorner tags. Click a tag to require it. Click it again to clear it. Exclude a tag to hide the games with it. A game must have all required tags and no excluded tag. |
+
+Click a section name, for example **Tags**, to close or open that section. wLib remembers which sections are open. A closed section with filters on shows how many, so you can still see that it filters.
+
+**Tags** shows the 12 tags with the most games. Click **Show all** to see every tag, and **Show fewer** to go back. Tags that you included or excluded always show. **Search all tags** searches every tag, also the ones that show only after **Show all**.
+
+The **Sources** and **Tags** pills work as in the Library filter pane:
+
+- **Click** a pill to include it. A check mark shows. Click it again to clear it.
+- **Exclude** a pill to hide its games. Hover over the pill and click the **−** button on its corner. You can also Alt+click the pill, or select it and press the minus key (**-**). The pill turns red and its name is crossed out. Do it again to clear it.
+
+The active filters show as chips below the number of games. An excluded filter shows a minus sign, for example **−NTR**. Click the **×** on a chip to remove that filter. Click **Clear all** next to the chips, or **Clear all** at the top of the filter pane, to remove all filters.
+
+If no game matches, Discover tells you the search text and the filters that are on. Click **Clear search** to remove the search text, or **Clear filters** to remove the filters.
+
+While Discover loads new results, the games that you see dim and a small spinner shows next to the number of games. If Discover cannot search the catalog, it shows a message instead of the games. Click **Try again**. Your search and filters stay.
+
+### Game cards
+
+One card is one game, also when the game is on more than one site. Under the title, the card shows the developer, the engine and the version.
+
+- The status at the bottom left: **Ongoing**, **Completed**, **On hold** or **Abandoned**.
+- The sites at the bottom right: the first site, and how many other sites have the game. For example, **F95Zone +2** means F95Zone and two other sites. Hover over it to see all the sites. The game window lists them all under **Found on**.
+- **Wishlist** with a bookmark icon on the cover: the game is in your library as a wishlist game. The Library uses the same word.
+- **Installed** on the cover: the game is installed in your library.
+- A star with a number: the weighted F95 rating. When wLib does not know the number of reviews yet, it shows the F95 rating. Hover over the star to see which one it is. The game window says it in words, for example **F95, adjusted for 148 reviews (thread: 2.7)**. Here 2.7 is the rating that the F95Zone thread shows.
+
+The **weighted rating** puts a game with few reviews closer to the average. A game with 3 reviews of 5 stars does not go above a game with 400 reviews of 4.6 stars.
+
+## Look at a game
+
+Click a card to open the game.
+
+![A game in Discover](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/discover-preview.png)
+
+*1: Add to wishlist. 2: Download game.*
+
+The title, the buttons and the close button stay at the top of the window when you scroll. Below them are the cover, the screenshots, the tags (and, for DLsite games, the DLsite genres under their own label), the overview and the details, such as developer, version and status. A long overview shows its first lines only. Click **Show more** to read all of it, and **Show less** to fold it again. **Found on** lists each site with the game. When a site uses a different title, for example the Japanese title on DLsite, that title shows under the site name. Click **Open** to open that page in your browser.
+
+A game without a cover shows its first screenshot at the top instead. A game with no cover and no screenshots shows a thin colored band with its initials.
+
+Click a screenshot to see it large. Press **←** and **→** to go to the previous or next screenshot. Press **Esc** to close the screenshot, then **Esc** again to close the game.
+
+LewdCorner screenshots load through the [[Browser Extension]]. Without the extension, they do not show.
+
+## Add a game
+
+| Button | What it does |
+|---|---|
+| **Add to wishlist** | Adds the game to your library as a wishlist game. wLib fills in the title, cover, tags and rating from the catalog. |
+| **Download game** or **Download update** | Opens the download window for the game. See below. |
+| **Open in library** | Opens the game in your library. This shows when the game is already in your library or on your wishlist. |
+
+After **Add to wishlist**, a message shows with an **Undo** button. Click **Undo** in the next few seconds to remove the game from your library again. wLib keeps the game if you started a download for it in the meantime.
+
+### Download
+
+The download button shows for games with an F95Zone or LewdCorner thread. It needs the [[Browser Extension]]. Its name tells you what it does:
+
+- **Download game**: for a game that is not in your library, or a game on your wishlist.
+- **Download update**: for an installed game. It opens the same window as **Download update** in the Library.
+
+For a game that is not in your library, the text under the buttons says **Adds the game to your library once the download starts.** wLib adds the game to your wishlist and opens the download window. Choose a build and click **Download**. See [[Updates and Downloads]] for the download window. If you close the download window and start no download, wLib removes the game from your library again.
+
+Some LewdCorner threads are for LC Plus members only. LC Plus is the paid LewdCorner membership. For these games, the download button is gray and the text under it explains why, unless wLib knows that you have LC Plus. If you have LC Plus, go to **Settings > Sources > LewdCorner** and set **LC Plus** to **Yes**. In **Found on**, these threads show **LC Plus members only**.
+
+If a game does not load, the window tells you why, for example that the game is no longer in the catalog. Click **Try again**.
+
+DLsite, VNDB and Ryuugames games without an F95Zone or LewdCorner thread have no **Download** button. Add them to your wishlist, then get them from the store.

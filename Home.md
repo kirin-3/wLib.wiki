@@ -12,6 +12,7 @@ This wiki explains how to use wLib. To see how the code works, read the [develop
 
 ## Guides
 
+- [[Discover]]: browse the game catalog and find new games.
 - [[Updates and Downloads]]: find updates, download them and install them.
 - [[Launching Games]]: launch modes, Wine, Proton, sandbox and other options.
 - [[Saves and Game Tools]]: save backups and the Ren'Py, RPG Maker and Unity tools.

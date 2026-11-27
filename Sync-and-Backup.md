@@ -60,7 +60,7 @@ Sync includes:
 
 - game data, versions, play status, favorites, ratings and notes
 - collections, playtime and journal sessions
-- general settings
+- general settings (including whether first-run setup is finished, so other computers skip the setup guide once you finish it; sync and imports never reset a finished setup state)
 
 Sync does not include:
 

@@ -6,31 +6,111 @@ The **Storage** page shows where wLib's disk space goes across your library fold
 
 ## Scanning disk usage
 
-wLib does not scan your drives automatically. Open **Storage** in the sidebar and choose **Scan Now** (or **Scan again** once a report is saved).
+wLib does not scan your drives automatically. Open **Storage** in the sidebar and choose **Scan now**. Once a report is saved, **Scan again** sits at the top right of the page.
 
 - **Size on disk**: all numbers show allocated space on disk (including filesystem block rounding, sparse files, and Windows NTFS/WOF compression), not apparent byte length. Hard links and folders shared by multiple games count once in totals. Symbolic links and junctions are never followed.
-- **Low priority**: the scan runs in the background at the lowest CPU and disk I/O priority your system allows, so other apps stay responsive. You can leave the Storage page and return while it runs.
+- **Low priority**: the scan runs in the background at the lowest CPU and disk I/O priority your system allows, so other apps stay responsive. The percentage shows how many folders are done, so a large game folder can hold it still for a while. You can leave the Storage page and return while it runs.
 - **Stopping**: choose **Stop** at any time to cancel a scan and keep the previous saved report. Starting a game from wLib stops any active scan automatically, and a new scan cannot start while a game is running.
 - **Saved on this device**: the report stays on this computer and shows when it was counted. It is never included in [[Sync and Backup|Sync and Backup]] exports or sync snapshots.
 
-## Where the space goes and Largest games
+## The summary
 
-- **Where the space goes** breaks total usage down by category: games, download archives, torrent data, Proton builds, Wine prefixes, the shared Wine prefix, save backups, built-in player data, sandboxes, data of removed games, the cover cache, other caches, the catalog, and logs/database backups.
-- **Largest games** sorts your games largest first and lists each game's parts (game folder, save backups, built-in player data, sandbox home, and the game's own Wine prefix). Torrent data is shown separately and is not added into the game's total.
-- Each game row offers **Open folder**, **Uninstall** (which opens the normal uninstall dialog), and **Pick folder** / **Clear**. If a game lives outside your library folders or its folder is unclear, you can pick its folder by hand; picked folders stay on this device only and do not change how uninstall or move work.
+The first card tells you how much space you can free:
+
+- The headline shows how much **can be freed safely**. This is the total of the **Safe** group below.
+- The line under it shows how much more there is **to review**, and how much is in files **that can hold saves**.
+- The small line shows the total on disk, the number of files, and when the report was counted. If some files or folders could not be read, it says how many were not counted.
+- **Clean all safe items...** cleans every Safe action in one step (see below).
 
 ## Free up space
 
-Choose any cleanup action to preview the exact item count and size first, then confirm before anything is deleted:
+The cleanup actions are in three groups. Each group shows its total size.
 
-1. **Finished download archives**: removes completed files in wLib's download staging folder while keeping `.part` files, queued or paused downloads, downloads waiting to be installed, open archives, and torrent data.
-2. **Unpack leftovers**: clears wLib's temporary extraction folder (unavailable while an install or RPG Maker runner setup runs).
-3. **Data of removed games**: clears sandboxes and built-in player storage kept for 30 days after a game is removed (the dialog warns that this data can hold saves).
-4. **Old save backups**: removes save backups beyond your **Save backups to keep per game** setting (unavailable when set to **Keep all**).
-5. **Unused Proton builds**: removes Proton builds inside wLib's own Proton folder that no game and not your default runner use (never touches Steam, Lutris, or umu builds; unavailable while a game runs).
-6. **Cover cache**: clears cached remote covers and LewdCorner screenshot copies while keeping user-chosen local covers.
-7. **BepInEx download cache**: clears cached BepInEx downloads (unavailable while a BepInEx install runs).
+- **Safe**: caches and temporary files. wLib makes or downloads them again when it needs them.
+- **Review**: no saves, but to get these files back you must download them again.
+- **Risky**: save backups, and files that can hold game saves. Check them before you delete.
+
+In each group, the action that frees the most space comes first.
+
+| Action | Group | What it deletes | What stays |
+| --- | --- | --- | --- |
+| **Cover cache** | Safe | Cached remote covers and LewdCorner screenshot copies. | Covers you chose yourself. |
+| **BepInEx download cache** | Safe | Cached BepInEx downloads. | BepInEx files installed in game folders. |
+| **Temporary install files** | Safe | wLib's temporary extraction folder. | Installed games and downloads. |
+| **Finished download archives** | Review | Completed files in wLib's download folder. | Partial downloads, queued or paused downloads, downloads waiting to be installed, open archives, and torrent data. |
+| **Unused Proton builds** | Review | Proton builds in wLib's own Proton folder that no game uses. | Builds that a game or your default runner uses, and Steam, Lutris, or umu builds. |
+| **Data of removed games** | Risky | Sandboxes and built-in player storage that wLib keeps for 30 days after you remove a game. | Active games, their sandboxes, and save backups. |
+| **Old save backups** | Risky | Save backups beyond your **Save backups to keep per game** setting. | The newest backups for each game. |
+
+**Unused Proton builds** shows only on systems that use Wine and Proton (Linux), or when there is something to free.
+
+Each row shows:
+
+- the size it can free, or **Nothing to free**.
+- a yellow warning when the files can hold something you may want. For example: "Removed game sandboxes and built-in player storage can hold game saves." The warning goes away when there is nothing to free.
+- what stays. When an action frees only part of a category, the row says so. For example: "Frees 1.1 GB of the 2.4 GB in Proton builds."
+- why it cannot run now, if it cannot. For example: an archive install is running, the RPG Maker runner is being set up, a game started by wLib is running, or a BepInEx install or update is running. **Old save backups** cannot run when the setting is **Keep all**.
+
+### Confirming a cleanup
+
+Choose **Clean...** on a row. wLib checks the files again, then asks you before it deletes anything. The confirmation shows:
+
+- the number of items and the total size.
+- the largest items by name, for example a Proton build, "Sandbox of a game removed 2026-11-02 21:14", or a game's backup. If there are more, the list ends with "and N more items".
+- the warning and what stays.
+
+Deleted files cannot be restored. **Review** and **Risky** actions have a red **Delete** button.
+
+**Clean all safe items...** checks all Safe actions and asks you once. The confirmation lists each action with its size and number of items. Actions that cannot run now are listed under **Skipped**. Actions with nothing to free are not listed.
+
+If you leave the confirmation open for more than 15 minutes, wLib does not delete anything. It shows: "Nothing was deleted. The check is more than 15 minutes old, so the files may have changed. Choose Clean again to check them again." Choose **Clean...** again to start a new check.
+
+After a cleanup, a green message says how much space was freed. If some items were in use or could not be removed, the message says how many.
+
+## Where the space goes
+
+This card shows total usage by category: games, download archives, torrent data, Proton builds, Wine prefixes, the shared Wine prefix, save backups, built-in player data, sandboxes, data of removed games, the cover cache, other caches, the catalog, and logs/database backups. Wine and Proton categories show only on systems that use them, or when they hold data.
+
+- The bar and the list use the same colors. Related categories share one color family:
+  - **Games**: magenta.
+  - **Downloads** (download archives, torrent data): blue.
+  - **Wine and Proton** (Proton builds, Wine prefixes, the shared Wine prefix): orange.
+  - **Game data** (save backups, built-in player data, sandboxes, data of removed games): green.
+  - **wLib's own data** (cover cache, other caches, catalog, logs and database backups): purple.
+  - **Other**: grey.
+- Point at a part of the bar to see its name and size. Point at a row, or move the keyboard focus to it, to light up its part of the bar.
+- Small categories go into one row, **Other (n)**. *n* is the number of categories in it. Choose the row to show or hide them.
+- A category with no data has an empty ring instead of a filled dot.
+- Choose the folder button at the end of a row to open that category's folder.
+
+## Largest games
+
+This card lists your 10 largest games, largest first. Choose **Show all (n)** to see every game. It also says how many games were not counted. Choose **Show the largest** to go back.
+
+Each game row shows the game's parts: game folder, save backups, built-in player data, sandbox, and the game's own Wine prefix. Torrent data has its own line and is not added into the game's total. wLib deletes it when the game is installed and seeding has stopped.
+
+### Row actions
+
+Each row has one button with a menu arrow next to it:
+
+- The button is **Open folder**. For a game that was not counted correctly, the button is **Pick folder**.
+- The arrow opens the other actions: **Open folder** or **Pick folder**, **Reset folder** (only for a folder you picked), and **Uninstall...** (opens the normal uninstall dialog).
+
+**Pick folder** lets you choose a game's folder yourself, for example when a game is outside your library folders. A folder you pick stays on this device only and does not change how uninstall or move work. **Reset folder** goes back to the folder that wLib finds. After either one, choose **Scan again** to update the game's size.
+
+If you removed a game from your library after the scan, **Uninstall...** tells you so. Choose **Scan again** to update the list.
+
+### Flags
+
+A game row can show these flags. The line under the path tells you what to do.
+
+- **folder not counted** (red): wLib did not count this folder because it is not safe to use as the game's folder, for example a library folder that holds other games. Use **Pick folder** to choose the game's own folder.
+- **may be incomplete** (yellow): wLib counted only the folder with the game's executable. If the game folder is higher up, use **Pick folder**.
+- **folder not found** (yellow): the game folder is missing or on a drive that is not connected.
+- **folder you picked**: you chose this game's folder yourself.
+- **changed since the scan**: you installed, updated, or moved the game after the scan.
+- **shared with ...**: other games use the same folder, so it counts once in the totals.
 
 ## Optional recount after game changes
 
-In **Settings → Library & Downloads**, you can turn on **Count a game's size again after install, update or move** (off by default, stored on this device only). When enabled, wLib recounts only that changed game in the background at low priority when on mains power (never on battery or while a game runs).
+In **Settings → Library**, you can turn on **Count a game's size again after install, update or move** (off by default, stored on this device only). When enabled, wLib recounts only that changed game in the background at low priority when on mains power (never on battery or while a game runs).

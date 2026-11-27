@@ -28,17 +28,17 @@ Keep the extension installed and sign in to F95Zone in that browser. The extensi
 
 **A Windows game shows a black screen on Linux.**
 - Try Proton instead of Wine.
-- Install the game's runtimes. Go to **Settings > Tools**, or use **Winetricks** on the **Launch** tab.
+- Install the game's runtimes. Go to **Settings > Running games > Game engine tools**, or use **Winetricks** on the **Launch** tab.
 - For RPG Maker and Unity games, install **RPGMaker / Unity Fix (Winetricks)**.
 
 **A game crashes or freezes at start on Wayland.**
-Turn on **Run in Wayland compatibility mode** on the **Launch** tab.
+Turn on **Run in Wayland compatibility mode** in **Advanced** on the **Launch** tab.
 
 **A game with the sandbox on does not start.**
-The sandbox tool is missing. Go to **Settings > Sandbox** and install it, then click **Recheck**.
+The sandbox tool is missing. Go to **Settings > Running games > Sandbox** and install it, then click **Recheck**.
 
 **A Japanese game shows broken text.**
-Turn on **Run with Japanese locale** on the **Launch** tab. On Windows, set up Locale Emulator in **Settings > Windows tools**.
+Turn on **Run with Japanese locale** in **Advanced** on the **Launch** tab. On Windows, set up Locale Emulator in **Settings > Running games > Japanese locale**.
 
 **An HTML game does not play its videos.**
 The built-in player cannot play H.264, H.265 or AAC. Install `ffmpeg` and let wLib convert the videos, or open the game in your browser.
@@ -47,9 +47,9 @@ The built-in player cannot play H.264, H.265 or AAC. Install `ffmpeg` and let wL
 
 ![The Diagnostics page](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/diagnostics.png)
 
-- **Diagnostics**: open it from the bottom of **Settings**. You can copy a report for a bug report, or open the log folder. The report replaces your home folder and user name in the paths.
+- **Diagnostics**: open it from **Settings > Advanced > Diagnostics**. You can copy a report for a bug report, or open the log folder. The report replaces your home folder and user name in the paths.
 - **App log**: `logs/wlib.log` in the data folder.
-- **Game launch output**: turn on **Enable Debug Logging** in **Settings > General**. wLib then saves the output of a game next to its executable.
+- **Game launch output**: turn on **Enable debug logging** in **Settings > Advanced**. wLib then saves the output of a game next to its executable.
 
 Data folder:
 

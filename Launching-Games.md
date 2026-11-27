@@ -4,9 +4,21 @@ Click **Play** to start a game. wLib records your playtime while the game runs.
 
 You set the launch options for each game on the **Launch** tab of its window. Global defaults are in **Settings**.
 
+The **Launch** tab has these groups, from top to bottom:
+
+1. **Executable and launch targets**: the file that **Play** starts, more executables, and command-line arguments.
+2. **Runtime**: the runtime mode and, for Wine and Proton games, the runner and the Wine prefix.
+3. **Isolation**: **Run in sandbox** and **No internet**.
+4. **Steam** and **Custom tools** (Linux).
+5. **Advanced**: GameMode, MangoHud, gamescope, Japanese locale, Wayland mode and Cheat Engine.
+
+**Advanced** is closed by default. When one of its options is not at the default, **Advanced** opens by itself, and its title shows the changed options (for example "2 changed: MangoHud on, Japanese locale").
+
+Launch targets, **Show in Steam** and **Custom tools** are saved immediately. These groups show "Saved as you change it". All other options are saved when you click **Save changes**.
+
 ## Executables
 
-A game can have more than one executable, for example a 32-bit and a 64-bit version. One executable is the default for **Play**.
+A game can have more than one executable, for example a 32-bit and a 64-bit version. One executable is the default for **Play**. Set it in **Executable path** at the top of the **Launch** tab. To add another executable, click **+ Add launch target**.
 
 wLib detects these engines: Ren'Py, Unity, Unreal, Godot, RPG Maker (XP to MZ), Wolf RPG and native Linux games.
 
@@ -30,41 +42,66 @@ When the RPGMaker Linux runner is installed, **Auto Detect** uses it for RPG Mak
 
 ## Wine and Proton (Linux)
 
+### What you need
+
+**Settings > Running games** starts with a **Setup** list. It tells you what your games need on this computer:
+
+- Linux, Ren'Py and HTML games need nothing more.
+- Windows games: "ready", or the one thing that is missing, with a button that takes you to it.
+- **Optional tools**: how many of GameMode, MangoHud, gamescope, the RPGMaker Linux runner, mkxp-z and the sandbox tool are installed. Games run without them. In **Settings**, a tool that is not installed shows "Optional · not installed".
+
+Windows games run in Wine or in Proton:
+
+- **Wine**: if Wine is installed on your computer, wLib uses it. You do not need anything else.
+- **Proton**: if you choose a Proton build, or if Wine is not installed, wLib uses Proton. Proton needs umu-launcher and the Steam Linux Runtime. See [Proton through umu-launcher](#proton-through-umu-launcher).
+
+Each group in **Settings** has a **Help** link to the matching part of this guide.
+
 ### Global settings
 
-Go to **Settings > Wine / Proton**.
+Go to **Settings > Running games > Wine and Proton**.
 
 - **Proton / Wine Executable Path**: leave empty to use the system Wine. If Wine is not installed, wLib uses UMU-Proton.
-- **Default Wine Prefix Path (WINEPREFIX)**: the folder for game dependencies and saves.
-- **Winecfg** and **Winetricks**: open these tools for the default prefix.
-- **RPGMaker Linux Runner** and **mkxp-z module**: install them with one click. The mkxp-z module is for RPG Maker XP, VX and VX Ace.
+- **Default Wine Prefix Path (WINEPREFIX)**: a Wine prefix is a folder that acts like a small Windows PC, with its own C: drive, fonts and saves. Games share this prefix unless a game has its own. Leave it empty and wLib manages it.
+- **Prefix tools**: **Winecfg** and **Winetricks** open these tools for the default prefix.
 
 ![Settings, Wine / Proton](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/settings-wine.png)
 
 ### Proton through umu-launcher
 
-Go to **Settings > Proton (umu)**. Choose the runner, then click **Prepare runtime**. This downloads the Steam Linux Runtime and the Proton build that you chose (for example GE-Proton). umu-launcher needs Python 3 on your computer.
+Go to **Settings > Running games > Proton (umu)**. Choose the runner, click **Download umu** if umu-launcher is not installed, then click **Prepare runtime**. This downloads the Steam Linux Runtime and the Proton build that you chose (for example GE-Proton). The Steam Linux Runtime is a base system from Valve that Proton runs in. umu-launcher needs Python 3 on your computer.
+
+If you use Wine, umu-launcher is optional. The downloads keep running when you leave **Settings**. You can cancel **Prepare runtime**.
 
 ![Settings, Proton (umu)](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/settings-umu.png)
 
 ### Per-game settings
 
-On the **Launch** tab of a game:
+In the **Runtime** group of the **Launch** tab:
 
 - **Runner (Wine / Proton)**: use a different Wine or Proton for this game.
 - **Use custom Wine prefix**: give this game its own prefix, apart from the default prefix.
-- **Winecfg**, **Winetricks** and **Install RTPs to this prefix**: for this game's prefix.
+- **Winecfg**, **Winetricks** and **Install RTPs to this prefix**: for this game's prefix. They show when **Use custom Wine prefix** is on.
+
+In the **Advanced** group of the **Launch** tab:
+
 - **Run in Wayland compatibility mode**: turn this on if the game crashes or freezes at start on Wayland.
 - **Auto-Launch & Inject Cheat Engine**: starts Cheat Engine (Lunar Engine) with the game.
 - **Run with Japanese locale**: for games that need a Japanese system locale.
 
 ### Runtime installers
 
-Go to **Settings > Tools**. Installs go into the default prefix.
+Go to **Settings > Running games > Game engine tools**. The Wine installs go into the default prefix that you set in **Wine and Proton**.
 
-- **RPGMaker / Unity Fix (Winetricks)**: installs corefonts, d3d, quartz, wmp9 and directshow. This fixes black screens from video playback.
-- **RPGMaker RTP (VX Ace, VX, XP, 2003)**: downloads and checks the official RTP packages.
-- **Cheat Engine (Lunar Engine)**.
+All of these are optional.
+
+- **RPGMaker Linux Runner** and **mkxp-z module** (Linux): install them with one click. The runner plays RPG Maker games natively on Linux, without Wine. The mkxp-z module is for RPG Maker XP, VX and VX Ace. To see what the installer changes on your computer, open **What the installer changes**.
+
+- **RPGMaker / Unity Fix (Winetricks)**: adds the Windows fonts, video parts and runtimes that many RPG Maker and Unity games need. This fixes black screens in videos. It takes 30 minutes or more. Open **What it installs** for the list.
+- **RPGMaker RTP (VX Ace, VX, XP, 2003)**: the RTP (Run Time Package) has the graphics, sounds and fonts that older RPG Maker games expect. wLib downloads and checks the official packages.
+- **Cheat Engine (Lunar Engine)**: changes values in a running game, such as money. wLib can start it with a game.
+
+The Winetricks fix and the RTP install keep running when you leave **Settings**. You cannot cancel them.
 
 ![Settings, Tools](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/settings-tools.png)
 
@@ -72,19 +109,24 @@ wLib also fixes some common black screens in RPG Maker and NW.js games automatic
 
 ## GameMode, MangoHud and gamescope (Linux)
 
-Turn them on in **Settings > Wine / Proton** for all games. On the **Launch** tab of a game, you can set each tool to on, off or the default.
+Turn them on in **Settings > Running games > Performance and scaling** for all games. In the **Advanced** group of the **Launch** tab, you can set each tool to on, off or the default for one game.
 
-**Gamescope** can scale small games to your screen. Scaling needs **Fullscreen** or an **Output resolution**. The **Launch** tab can override the global gamescope options for each game. Empty fields use the values from **Settings**.
+- **GameMode** asks your computer to run at full speed while a game plays.
+- **MangoHud** shows FPS, CPU and GPU use over the game.
+
+These tools are optional. Install them with your system's package manager. A tool that is not installed shows "Optional · not installed", and you cannot turn it on. The gamescope options show after gamescope is installed. Until then, **Settings** shows the install command.
+
+**Gamescope** can scale small games to your screen. Scaling needs **Fullscreen** or an **Output resolution**. When gamescope is on for a game, **Advanced** also shows the gamescope options for that game. Empty fields use the values from **Settings**.
 
 ## Windows
 
 - `.exe`, `.bat` and `.cmd` files run directly.
 - `.jar` games run through Java.
-- **Run with Japanese locale** uses Locale Emulator. Set it up in **Settings > Windows tools**.
+- **Run with Japanese locale** (in **Advanced** on the **Launch** tab) uses Locale Emulator. Set it up in **Settings > Running games > Japanese locale**.
 
 ## Sandbox
 
-**Run in sandbox** (on the **Launch** tab) runs the game in an isolated environment:
+**Run in sandbox** (in the **Isolation** group of the **Launch** tab) runs the game in an isolated environment:
 
 ![The Launch tab](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/game-launch.png)
 
@@ -95,7 +137,7 @@ Turn them on in **Settings > Wine / Proton** for all games. On the **Launch** ta
 
 If the sandbox tool is missing, the game does not start. It never runs without the sandbox by accident.
 
-Go to **Settings > Sandbox** to:
+Go to **Settings > Running games > Sandbox** to:
 
 - install the sandbox tool
 - turn on **Sandbox new games**
@@ -111,20 +153,20 @@ Notes:
 
 ## No internet
 
-**No internet** (on the **Launch** tab) blocks the network for one game. It works on Linux and Windows.
+**No internet** (in the **Isolation** group of the **Launch** tab) blocks the network for one game. It works on Linux and Windows. On Windows, it needs **Run in sandbox**.
 
 ## HTML and Flash games
 
 wLib plays HTML and Flash (`.swf`) games in its own player window. Flash runs through Ruffle. The player gives you playtime, **Stop**, sandbox and **No internet**. Each game keeps its own saves.
 
-- To open HTML games in your browser instead, turn off **Play HTML games in the built-in player** in **Settings > General**. Each game can override this.
-- **F12** opens DevTools. If a game uses F12, turn off **Web player DevTools (F12)** in **Settings > General**.
+- To open HTML games in your browser instead, turn off **Play HTML games in the built-in player** in **Settings > Running games > HTML and Flash games**. Each game can override this with **Opens in** in the **Runtime** group of the **Launch** tab.
+- **F12** opens DevTools. If a game uses F12, turn off **Web player DevTools (F12)** in **Settings > Advanced**.
 - The player cannot play some videos (H.264, H.265, AAC). wLib warns you and can convert the videos with `ffmpeg`.
 
 ## Custom tools
 
-Add your own tools in **Settings > Custom tools**. You can then open them from the menu of a running game.
+Add your own tools in **Settings > Running games > Custom tools**. You can then open them from the menu of a running game. To show or hide a tool for one game, use **Custom tools** on the **Launch** tab of that game.
 
 ## Debug logging
 
-Turn on **Enable Debug Logging** in **Settings > General**. wLib then saves the launch output of a game next to its executable. This helps when a game does not start. See [[Troubleshooting]].
+Turn on **Enable debug logging** in **Settings > Advanced**. wLib then saves the launch output of a game next to its executable. This helps when a game does not start. See [[Troubleshooting]].

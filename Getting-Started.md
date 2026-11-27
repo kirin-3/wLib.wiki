@@ -2,6 +2,26 @@
 
 This page tells you how to set up wLib and add your games.
 
+## First start
+
+The first time you open wLib, a short six-step setup guide opens: **Welcome**, **Game catalog**, **LewdCorner**, **Import from other apps**, **Browser extension**, and **Done**.
+
+![First-run setup, Welcome](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/onboarding-welcome.png)
+
+- **Game catalog**: turn the shared game catalog on or off, with a summary of what it gives and what wLib sends. On a new install, wLib waits to contact the catalog server until you leave this step or finish setup.
+- **LewdCorner**: turn **Use LewdCorner** on or off.
+- **Import from other apps**: import your existing library from F95Checker, Atlas, XLibrary, f69, Playnite or Game-List right inside setup, or press **Next** to skip it. After you click **Inspect Library**, the main button changes to **Import N games**. Click it to import, or click **Skip import** to go on without importing.
+- **Browser extension**: short install steps for Chrome/Chromium/Edge and Firefox, with a live pairing status that updates as soon as you allow the extension. In Steam Gaming Mode there is no desktop browser, so this step only tells you to set up the extension later in Desktop Mode.
+- **Done**: a summary of your choices. If you did not import games or pair the extension, it says **Setup is finished** and how many things are left for later. Click **Import games** or **Pair now** to go back to that step. If your library already has games, the import counts as done.
+
+![First-run setup, Game catalog](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/onboarding-catalog.png)
+
+You can press **Back** on any step after Welcome, or **Skip setup** (bottom left) to keep your current choices and go straight to the Library. If you close wLib mid-way, setup resumes on the same step next time.
+
+![First-run setup, Done](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/onboarding-done.png)
+
+To open the guide again later, go to **Settings > Advanced** and click **Show setup again**.
+
 ## The main pages
 
 The sidebar has these pages:
@@ -22,9 +42,9 @@ The sidebar has these pages:
 
 ## 1. Set your folders
 
-Go to **Settings > Library & Downloads**.
+Go to **Settings > Library** for the library folders, and **Settings > Downloads** for the downloads folder.
 
-![Settings, Library & Downloads](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/settings-library.png)
+![Settings, Library and Downloads](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/settings-library.png)
 
 *1: Library folders. 2: Downloads folder.*
 
@@ -80,8 +100,8 @@ Go to **Updates** and click **Check All Games**. See [[Updates and Downloads]].
 - **View menu**: the **View** button holds the layout (grid, list, compact or banner), the sort, the order and the card size. The button shows the current sort, for example "Title, Z to A".
 - **Sort**: **Title**, **Date added**, **Last played**, **Playtime**, **F95 rating**, **Weighted rating** or **My rating**. Weighted rating combines the F95 rating with its review count so games with only a few reviews do not jump to the top. In list view you can also click a column header to sort.
 - **Updates**: a game with a new version shows a green **Update** tag with the new version on its cover. In list view the tag is in the **Version** column. The heading shows how many games and updates you have.
-- **Collections**: groups of games that show as tabs. Make them in **Settings > General > Collections**. **Unplayed update** and **New since finished** show games with new content.
-- **Play status**: Not Started, Plan to Play, Playing, Waiting For Update, On Hold, Completed or Archived. You can add your own statuses in **Settings > General > Play Statuses**. Archived games are not part of automatic update checks.
+- **Collections**: groups of games that show as tabs. Make them in **Settings > Library > Collections**. **Unplayed update** and **New since finished** show games with new content.
+- **Play status**: Not Started, Plan to Play, Playing, Waiting For Update, On Hold, Completed or Archived. You can add your own statuses in **Settings > Library > Play statuses**. Archived games are not part of automatic update checks.
 - **Select many games**: select more than one game to change them all at once, for example their status, tags or launch mode. If an action cannot be used for the selected games, the menu tells you why under the action. You can undo most changes for a few seconds, also with **Ctrl+Z**.
 
 ### Filters
@@ -113,21 +133,30 @@ Click a game to open its window. It has these tabs:
 |---|---|
 | **Overview** | Cover, screenshots, status, rating and the Play button. |
 | **Journal** | Playtime and your play sessions for each version. |
-| **Launch** | Executable, launch mode, Wine/Proton, sandbox and other options. See [[Launching Games]]. |
+| **Launch** | Executable and launch targets, runtime (Wine/Proton), sandbox, Steam, and **Advanced** options. See [[Launching Games]]. |
 | **Info** | Thread details: overview, developer, aliases, languages and links. |
 | **Notes** | Your notes (Markdown) and attached PDF, TXT or MD files. |
-| **Tools** | Save backups and engine tools. Only for supported engines. See [[Saves and Game Tools]]. |
+| **Saves** | Save backups, for all games. For supported engines, the tab is named **Saves & tools** and also has the save editor and engine tools. See [[Saves and Game Tools]]. |
+
+#### When changes save
+
+- **Save at once**: play status, favorite, your ratings and tags. You see **Saved** next to the ratings or tags after a change.
+- **Save with Save changes**: the fields in **Launch**, **Info** and **Notes** (notes text and links), and collections. A dot on a tab shows that it has unsaved changes. The text next to **Save changes** names those tabs.
+- **Apply at once**: extra launch targets, **Show in Steam** and **Custom tools** in **Launch**, attachments in **Notes**, and everything in **Saves** (or **Saves & tools**).
+
+If you close the window, open another game, or choose **Move**, **Uninstall** or **Remove from library** with unsaved changes, wLib asks before it discards them.
 
 ## Keyboard shortcuts
 
 | Keys | Action |
 |---|---|
-| **/** or **Ctrl+F** | Search the library |
+| **/** or **Ctrl+F** | Search the library. On the Settings page, search settings. |
 | **Ctrl+N** | Add a game |
 | **Enter** | Open the focused game |
 | **Shift+F10** | Game actions menu |
 | **Esc** | Close a window or menu |
+| **Ctrl+S** | Save your changes in the RPG Maker save editor |
 
 ## LewdCorner
 
-wLib can also use LewdCorner threads. Turn on **Use LewdCorner** in **Settings > Library & Downloads**. wLib then fills in the LewdCorner thread for games that are on both sites.
+wLib can also use LewdCorner threads. Turn on **Use LewdCorner** in **Settings > Sources > LewdCorner**. wLib then fills in the LewdCorner thread for games that are on both sites. After you turn it on, the **LC Plus** setting shows under it.

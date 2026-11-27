@@ -6,6 +6,7 @@
 - [[Browser Extension]]
 
 **Guides**
+- [[Discover]]
 - [[Updates and Downloads]]
 - [[Launching Games]]
 - [[Saves and Game Tools]]

@@ -34,7 +34,7 @@ TV mode makes the controls larger and collapses the sidebar. It is for a TV or t
 - **Auto**: TV mode turns on by itself in Steam Gaming Mode.
 - **On** or **Off**.
 
-TV mode uses 150% interface scale. This setting stays on this device only.
+While TV mode is on, it uses 150% interface scale in place of the **Interface scale** setting. **Text size** still applies. In **Auto**, Settings tells you if TV mode is on now. This setting stays on this device only.
 
 ![Settings, Appearance](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/settings-appearance.png)
 

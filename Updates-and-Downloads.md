@@ -47,7 +47,7 @@ Select one or more games in the results, then click one of these:
 
 ### File host accounts
 
-Sign in to your own accounts to use your premium speed and quota. Go to **Settings > File host accounts**.
+Sign in to your own accounts to use your premium speed and quota. Go to **Settings > Downloads > File host accounts**.
 
 - **Pixeldrain**: paste an API key from `pixeldrain.com/user/api_keys`, then click **Connect**.
 - **MEGA**: click **Sign in**. wLib keeps only the session, not your password.
@@ -61,7 +61,7 @@ These accounts stay on this computer. They are never part of backups or sync.
 
 RPDL torrents show next to the thread's links. wLib matches them to the game's title and version.
 
-1. Make an account on RPDL. The link is in **Settings > File host accounts**.
+1. Make an account on RPDL. The link is in **Settings > Downloads > File host accounts**.
 2. Sign in under **RPDL (torrents)**.
 3. Choose the torrent in the download window.
 
@@ -71,12 +71,12 @@ Torrent downloads continue after a restart. You can also save the `.torrent` fil
 
 ### Torrent settings
 
-Go to **Settings > Torrents**.
+Go to **Settings > Downloads > Torrents**.
 
 - **After a torrent finishes**: keep seeding or stop. Seeding stops at the first limit: **Stop at ratio** or **Stop after (hours)**. Leave a field empty for no limit. Seeding runs only while wLib is open.
 - **Watch folder**: to download with your own torrent client, choose its watch folder. wLib then puts the `.torrent` file there, and **Download** changes to **Send to client**.
-- **Upload limit (KiB/s)**: 0 or empty means no limit.
-- **Ask my router to open a port**: uses UPnP or NAT-PMP so more peers can connect. It is off by default.
+- **Upload limit (KiB/s)**: 0 or empty means no limit. The value in MB/s shows under the field (1024 KiB/s is 1 MB/s).
+- **Ask my router to open a port**: lets other people's torrent apps connect to you, which can make torrents faster. It uses UPnP or NAT-PMP, which most home routers support. It is off by default.
 
 ![Settings, Torrents](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/settings-torrents.png)
 
@@ -92,10 +92,10 @@ Go to **Settings > Torrents**.
 
 *1: Pause all. 2: download settings.*
 
-Click **Settings** on the page, or go to **Settings > Library & Downloads**, to set:
+Click **Settings** on the page, or go to **Settings > Downloads**, to set:
 
 - how many downloads run at the same time
-- one speed limit for file hosts and torrents together
+- one speed limit for file hosts and torrents together, in KiB/s (Settings also shows it in MB/s)
 - whether downloads wait while you play a game, or while the computer runs on battery
 
 If a game is running, wLib waits. It tells you to close the game before it installs the update.

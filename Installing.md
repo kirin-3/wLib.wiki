@@ -74,7 +74,7 @@ wLib works without these. Install them only for the features you use.
 | `.7z` and `.rar` archives | Windows: 7-Zip. Linux: `7z`, `bsdtar` or `unrar` (the Flatpak and Nix builds include them) |
 | Password-protected archives | `.7z`: `7z`. `.rar`: `7z` or `unrar` |
 | `.zip` and tar archives | Nothing. wLib extracts them itself |
-| Sandbox | Linux: bubblewrap. Windows: Sandboxie-Plus. wLib can install them from **Settings > Sandbox** |
+| Sandbox | Linux: bubblewrap. Windows: Sandboxie-Plus. wLib can install them from **Settings > Running games > Sandbox** |
 | GameMode, MangoHud, gamescope | `gamemode`, `mangohud`, `gamescope` |
 | Video conversion for HTML games | `ffmpeg` |
 
