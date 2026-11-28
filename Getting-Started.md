@@ -131,12 +131,27 @@ Click a game to open its window. It has these tabs:
 
 | Tab | What it has |
 |---|---|
-| **Overview** | Cover, screenshots, status, rating and the Play button. |
+| **Overview** | Cover, sources, screenshots, status, rating and the Play button. |
 | **Journal** | Playtime and your play sessions for each version. |
 | **Launch** | Executable and launch targets, runtime (Wine/Proton), sandbox, Steam, and **Advanced** options. See [[Launching Games]]. |
-| **Info** | Thread details: overview, developer, aliases, languages and links. |
+| **Info** | Game details: title, developer, overview, original title, aliases, languages, engine and links. |
 | **Notes** | Your notes (Markdown) and attached PDF, TXT or MD files. |
 | **Saves** | Save backups, for all games. For supported engines, the tab is named **Saves & tools** and also has the save editor and engine tools. See [[Saves and Game Tools]]. |
+
+#### Sources and fields
+
+The **Sources** section on the **Overview** tab lists every site that gives the game its details — F95Zone, LewdCorner, DLsite, VNDB and Ryuugames — with each site's link, rating and role. Other store links (such as Steam, itch.io or Patreon) appear below the rows.
+
+![Sources in the game window](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/game-sources.png)
+
+*1: the current primary source. 2: switch the primary source. 3: ignore a catalog-matched source.*
+
+- **Primary source**: by default, wLib picks fields in the order F95Zone, LewdCorner, DLsite, VNDB, Ryuugames. Click **Make primary** on another source to prefer its title, developer, cover, rating, engine, overview, original title and language. Any field the primary source does not have still fills in from the next source in order.
+- **Ignoring a catalog source**: sources matched automatically from the game catalog show **From catalog**. If a catalog match points to the wrong work, click **Ignore** to hide it and stop using its details. Ignored matches stay collapsed under **Ignored from catalog**, where you can click **Stop ignoring** to bring them back.
+- **Resetting a field**: values you type or clear yourself always win over sources. When an edited field differs from its source value, a **Reset** button appears next to that field; point at **Reset** to preview the source value, and click it to restore the source value.
+- **Site rating**: you cannot edit the site rating, so it always comes from the sources: the primary source's rating, or else the next source in order that has one. The rating card on **Overview** names the site, for example **F95 rating** or **LC rating**.
+- **Undo**: changing the primary source, ignoring or restoring a catalog source, and resetting a field can each be undone from the toast or by pressing **Ctrl+Z**.
+- **Upgrading from an older version**: fields you cleared in an older version of wLib may fill in once from their source after you upgrade. If you clear a field again, wLib remembers your choice and keeps it empty.
 
 #### When changes save
 
