@@ -153,6 +153,20 @@ The **Sources** section on the **Overview** tab lists every site that gives the 
 - **Undo**: changing the primary source, ignoring or restoring a catalog source, and resetting a field can each be undone from the toast or by pressing **Ctrl+Z**.
 - **Upgrading from an older version**: fields you cleared in an older version of wLib may fill in once from their source after you upgrade. If you clear a field again, wLib remembers your choice and keeps it empty.
 
+#### Tags
+
+A game gets the tags of all its sources: its F95Zone thread, its LewdCorner thread, its DLsite work and its VNDB entry. Ryuugames gives no tags.
+
+- wLib uses the F95Zone name when a tag of another site has the same meaning. For example, the LewdCorner tag "big-tits" becomes "big tits", and the DLsite genre "Cuckoldry (Netorare)" becomes "netorare".
+- A tag that two sites give shows one time.
+- A DLsite or VNDB tag without an F95Zone name keeps its English name, in lower case, for example "pure love" or "married heroine".
+- wLib reads these tags from the game catalog and from LewdCorner pages that it already reads. It sends no other requests for tags.
+- When a site changes its tags, the game's tags change with it. This occurs in the background, for example after a new catalog download.
+- **Your changes stay**: a tag that you remove stays removed, also when a site gives it again. A tag that you add stays, also when no site gives it.
+- When you ignore a source or remove its link, its tags go away. Tags that another site also gives, or that you added, stay.
+
+To stop these tags, turn off **Settings > Sources > Tags > Add tags from LC, DLsite and VNDB**. Then the game's tags come only from F95Zone and from you. If you turn the switch on again, the LewdCorner, DLsite and VNDB tags come back, also the ones that you removed before. Tags from F95Zone that you removed stay removed. The switch goes with your backups and sync.
+
 #### When changes save
 
 - **Save at once**: play status, favorite, your ratings and tags. You see **Saved** next to the ratings or tags after a change.
