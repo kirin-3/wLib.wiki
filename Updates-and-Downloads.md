@@ -94,6 +94,8 @@ Go to **Settings > Downloads > Torrents**.
 
 Click **Settings** on the page, or go to **Settings > Downloads**, to set:
 
+- **Browser downloads folder**: where wLib looks for archives you downloaded in your browser. It does not change where in-app downloads go.
+- **In-app download folder**: where new in-app file-host downloads and RPDL torrents are written. Leave it empty to use wLib's data folder, or pick another drive to save space on your boot drive. wLib writes only inside a `wLib downloads` subfolder there, and never touches other files in the folder you pick. Changing this setting applies to new downloads only — downloads that already exist (queued, paused, ready to install, or seeding) stay in their old folder until they finish or are removed. If a drive with earlier downloads is unplugged, wLib keeps those downloads safe and shows a notice on the **Downloads** page (with **Forget this folder** if the drive is gone for good). This setting stays on this computer.
 - how many downloads run at the same time
 - one speed limit for file hosts and torrents together, in KiB/s (Settings also shows it in MB/s)
 - whether downloads wait while you play a game, or while the computer runs on battery
@@ -114,7 +116,7 @@ Supported formats:
 
 `.7z` and `.rar` need extra software. See [Optional software](Installing#optional-software).
 
-wLib moves your saves to the new version and removes the old version. It also finds matching archives in your Downloads folder.
+wLib moves your saves to the new version and removes the old version. It also finds matching archives in your **Browser downloads folder**.
 
 ![The Install update window](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/install-archive.png)
 
