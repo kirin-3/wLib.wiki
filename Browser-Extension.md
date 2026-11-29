@@ -7,6 +7,8 @@ The wLib extension works in Chrome, Firefox and other Chromium browsers (Brave, 
 - Retries a request with your browser's sign-in when F95Zone blocks wLib with a challenge.
 - Reads your F95Zone **Watched** and **Bookmarked** lists for an import.
 
+After you click **Wishlist**, **Open in wLib** appears right away. If you use **Add to wLib**, it appears when you return to the page after saving the game in wLib.
+
 The extension talks only to wLib on your own computer (port `8183`). wLib must be running for the extension to work.
 
 ## Install the extension
