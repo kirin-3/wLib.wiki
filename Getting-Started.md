@@ -98,7 +98,8 @@ Go to **Updates** and click **Check All Games**. See [[Updates and Downloads]].
 ## Use the library
 
 - **View menu**: the **View** button holds the layout (grid, list, compact or banner), the sort, the order and the card size. The button shows the current sort, for example "Title, Z to A".
-- **Sort**: **Title**, **Date added**, **Last played**, **Playtime**, **F95 rating**, **Weighted rating** or **My rating**. Weighted rating combines the F95 rating with its review count so games with only a few reviews do not jump to the top. In list view you can also click a column header to sort.
+- **Sort**: **Title**, **Date added**, **Last played**, **Recent activity**, **Playtime**, **F95 rating**, **Weighted rating** or **My rating**. Weighted rating combines the F95 rating with its review count so games with only a few reviews do not jump to the top. In list view you can also click a column header to sort.
+- **Recent activity**: puts the game with the newest activity first. Activity is when you added the game, played it, or installed it or an update, and when its thread got a new version (the release time). Edits such as ratings, tags or play status do not count.
 - **Updates**: a game with a new version shows a green **Update** tag with the new version on its cover. In list view the tag is in the **Version** column. The heading shows how many games and updates you have.
 - **Collections**: groups of games that show as tabs. Make them in **Settings > Library > Collections**. **Unplayed update** and **New since finished** show games with new content.
 - **Play status**: Not Started, Plan to Play, Playing, Waiting For Update, On Hold, Completed or Archived. You can add your own statuses in **Settings > Library > Play statuses**. Archived games are not part of automatic update checks.
