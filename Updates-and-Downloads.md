@@ -39,11 +39,21 @@ Select one or more games in the results, then click one of these:
 
 ## Download an update
 
-**Download update** needs the [[Browser Extension]]. The extension reads the links in the thread, and wLib chooses a build for your system. Then wLib downloads from MEGA, Pixeldrain, Gofile, Buzzheavier, Mediafire or another host.
+**Download update** needs the [[Browser Extension]]. The extension reads the links in the thread, and wLib chooses a build for your system. wLib can download from MEGA, Pixeldrain and Buzzheavier. For mirrors such as Gofile and MediaFire, choose **Open in browser**.
 
 ![The Download update window](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/update-download.png)
 
 *The window shows the archive password, the file hosts for each build and the RPDL torrents.*
+
+### Download a wishlisted game in your browser
+
+1. Open a wishlisted game from your library and click **Download game**.
+2. Choose a mirror and click **Open in browser**. The picker closes and a row appears under **In your browser** on the **Downloads** page.
+3. Download the archive in your browser and return to wLib. If the archive is in your **Browser downloads folder** and matches the game, the row moves to **Ready to install**. Click **Install game** to open the dialog with the file, version and any password from the thread.
+
+If wLib needs to confirm a file, the row moves to **Needs you** and asks whether the file is for your game. Choose **Use this file** or **Not this one**. If you saved it elsewhere or turned off detection, use **Choose file…** to select it.
+
+After seven days without a file, the row says **No file found** under **Needs you**. You can still choose a file, use **Open in browser again** to restart the wait, or use **Choose another** to pick a different build or mirror. Removing the row keeps your archive. See [[Getting Started]] for more ways to add games.
 
 ### File host accounts
 
@@ -82,7 +92,7 @@ Go to **Settings > Downloads > Torrents**.
 
 ## The Downloads page
 
-**Downloads** shows all downloads (file hosts and torrents) in one queue.
+**Downloads** shows file-host downloads, torrents, and browser download rows in one queue. Browser rows wait for the archive without using a download slot.
 
 - Change the order, or start a download now.
 - **Pause all** and **Resume all**.
