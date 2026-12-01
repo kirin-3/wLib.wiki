@@ -13,8 +13,8 @@ Download wLib from the [Releases](https://github.com/kirin-3/wLib/releases) page
 
 ## Windows
 
-- **Installer** (`wLib-<version>-windows-x64.msi`): installs for your user account and adds a Start Menu shortcut. To update, install the new version over the old one.
-- **Portable** (`wLib-<version>-windows-x64-portable.zip`): extract it to any folder and run `wLib.exe`.
+- **Installer** (`wLib-<version>-windows-x64.msi`): installs for your user account and adds a Start Menu shortcut. wLib can update itself (see [Update wLib](#update-wlib)). You can also install a new version over the old one.
+- **Portable** (`wLib-<version>-windows-x64-portable.zip`): extract it to any folder and run `wLib.exe`. Put the folder where your user can write (not in `Program Files`), so wLib can update itself.
 
 You do not need Python, Wine or other software.
 
@@ -66,6 +66,22 @@ To install it, add the flake as an input. Then put `inputs.wlib.packages.x86_64-
 - The package includes Wine, winetricks, 7-Zip, bsdtar and bubblewrap. If you install your own Wine or winetricks, wLib uses yours. To leave them out, use `wlib.override { withWine = false; }`.
 - Proton-GE, native Linux games and the RPG Maker runner need `programs.nix-ld.enable = true;` (or `steam-run`).
 - The Nix build has no signed Firefox add-on. Install `wlib-firefox-<version>.xpi` from the [releases page](https://github.com/kirin-3/wLib/releases).
+
+## Update wLib
+
+When a new wLib version is out, the **Updates** page shows a **wLib update available** card. What its button does depends on how you installed wLib:
+
+| How you installed wLib | Button | What happens |
+|---|---|---|
+| AppImage | **Update now** | wLib downloads the new AppImage and puts it in place of the old file. The file keeps its name and place, so your shortcuts keep working. |
+| Windows portable ZIP | **Update now** | wLib downloads the new version next to your wLib folder. It replaces the folder after wLib closes. |
+| Windows installer (MSI) | **Update now** | wLib downloads the new installer and runs it after wLib closes. |
+| `.deb` or `.rpm` | **Update now** | wLib downloads the package to your Downloads folder and opens it in your software installer. |
+| AUR, `.tar.gz`, Flatpak, Nix | **Latest release** | Opens the release page. Update the same way you installed wLib. |
+
+wLib checks each download against the `SHA256SUMS.txt` file of the release. A damaged download is deleted, and nothing changes. Your library, settings and saves are not in the app folder, so an update never touches them.
+
+More details: [Update wLib itself](Updates-and-Downloads#update-wlib-itself).
 
 ## Optional software
 

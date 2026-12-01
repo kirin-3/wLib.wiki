@@ -37,6 +37,48 @@ Select one or more games in the results, then click one of these:
 | **Skip version** | Hides this version. You can undo a skip at any time. |
 | **Re-check** | Checks the game again. |
 
+## Update wLib itself
+
+When a new wLib version is out, the **Updates** page shows a **wLib update available** card above your games.
+
+![The wLib update card](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/app-update.png)
+
+*1: Update now (or Latest release, see below). 2: See what's new.*
+
+1. Click **Update now**. wLib downloads the new version and shows the progress. Click **Cancel** to stop.
+2. wLib checks the download against the checksum file of the release. A damaged download is deleted and the card shows the error.
+3. When the new version is ready, a message says **Restarting to finish the update…**. After 5 seconds wLib closes and starts the new version. Click **Cancel** in the message to restart later with **Restart now**.
+
+wLib does not restart by itself while a game runs, or while it installs, moves, uninstalls or changes game files. The card says what it waits for. **Restart now** restarts at once. If a game runs, wLib asks first, because the play time of that session is not recorded. **Later** keeps wLib open until you restart it yourself. Downloads in the **Downloads** page continue after the restart.
+
+On Windows, if you close wLib instead of restarting it, the update finishes after wLib closes. If an update fails after wLib closed, the next start shows why on the card. For the installer (MSI), the card also shows the path of the installer log.
+
+### deb and rpm
+
+wLib saves the package in your Downloads folder and opens it in your software installer: GNOME Software, Discover, GDebi, Captain or QApt. Finish the install there. wLib sees the new version, deletes the package and restarts. If you cancel in the installer, click **Check again** after you install the package.
+
+If wLib finds none of these installers, or on openSUSE (its installers refuse unsigned packages), the card shows the downloaded file and an install command:
+
+![The manual install card](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/app-update-manual.png)
+
+*1: the command. 2: Show in folder. 3: Check again.*
+
+Click **Copy command**, paste the command into a terminal and run it. For example, on openSUSE:
+
+```bash
+sudo zypper install --allow-unsigned-rpm /home/you/Downloads/wLib-v1.2.0-linux-x86_64.rpm
+```
+
+On Debian, Ubuntu and Mint the command is `sudo apt install <file>`, on Fedora `sudo dnf install <file>`.
+
+### Latest release instead of Update now
+
+The card shows **Latest release** (it opens the release page) when:
+
+- You installed wLib from the AUR, the `.tar.gz`, the Flatpak or Nix. Update it the same way you installed it.
+- wLib cannot write to its folder (for example, a portable copy in `Program Files`, or an AppImage in a read-only folder). The card says which folder.
+- The release has no file for your system, or no checksum file.
+
 ## Download an update
 
 **Download update** needs the [[Browser Extension]]. The extension reads the links in the thread, and wLib chooses a build for your system. wLib can download from MEGA, Pixeldrain and Buzzheavier. For mirrors such as Gofile and MediaFire, choose **Open in browser**.
