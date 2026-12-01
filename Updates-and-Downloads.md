@@ -41,6 +41,8 @@ Select one or more games in the results, then click one of these:
 
 **Download update** needs the [[Browser Extension]]. The extension reads the links in the thread, and wLib chooses a build for your system. wLib can download from MEGA, Pixeldrain and Buzzheavier. For mirrors such as Gofile and MediaFire, choose **Open in browser**.
 
+For an F95Zone mirror that uses F95's download page, press **Continue** in the browser window that opens and complete any check. For in-app downloads, the extension closes the window after the hand-off and wLib transfers the file.
+
 ![The Download update window](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/update-download.png)
 
 *The window shows the archive password, the file hosts for each build and the RPDL torrents.*
@@ -49,7 +51,9 @@ Select one or more games in the results, then click one of these:
 
 1. Open a wishlisted game from your library and click **Download game**.
 2. Choose a mirror and click **Open in browser**. The picker closes and a row appears under **In your browser** on the **Downloads** page.
-3. Download the archive in your browser and return to wLib. If the archive is in your **Browser downloads folder** and matches the game, the row moves to **Ready to install**. Click **Install game** to open the dialog with the file, version and any password from the thread.
+3. Press **Continue** if F95Zone shows its download page. Download the archive in your browser and return to wLib. If the archive is in your **Browser downloads folder** and matches the game, the row moves to **Ready to install**. Click **Install game** to open the dialog with the file, version and any password from the thread.
+
+When the extension opens the window for a browser download, it closes the window once wLib finds the archive or after 30 minutes. If the extension cannot open it, wLib uses your default browser.
 
 If wLib needs to confirm a file, the row moves to **Needs you** and asks whether the file is for your game. Choose **Use this file** or **Not this one**. If you saved it elsewhere or turned off detection, use **Choose file…** to select it.
 
@@ -97,6 +101,8 @@ Go to **Settings > Downloads > Torrents**.
 - Change the order, or start a download now.
 - **Pause all** and **Resume all**.
 - If a download fails, wLib tells you why and what to do next.
+
+After a restart, Pixeldrain and MEGA downloads can reuse their saved address. If a download needs a new F95Zone link, choose **Continue in browser** on the row, then press **Continue** on the F95Zone page.
 
 ![The Downloads page](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/downloads.png)
 
