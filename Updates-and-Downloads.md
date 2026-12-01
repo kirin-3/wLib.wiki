@@ -75,7 +75,7 @@ On Debian, Ubuntu and Mint the command is `sudo apt install <file>`, on Fedora `
 
 The card shows **Latest release** (it opens the release page) when:
 
-- You installed wLib from the AUR, the `.tar.gz`, the Flatpak or Nix. Update it the same way you installed it.
+- You installed wLib from the AUR, the `.tar.gz`, the Flatpak or Nix. Update it the same way you installed it. The card says how, for example "Update it with your AUR helper, for example paru -Syu."
 - wLib cannot write to its folder (for example, a portable copy in `Program Files`, or an AppImage in a read-only folder). The card says which folder.
 - The release has no file for your system, or no checksum file.
 
