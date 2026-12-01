@@ -34,6 +34,7 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for XDir 0.4.6 (2026-08-
 - More than one executable per game, engine detection and custom launch commands
 - Desktop notifications and skip a version
 - Cloud sync, and import from 6 other apps
+- Updates itself
 - An open-source license (GPLv3+)
 
 ## General
@@ -48,7 +49,7 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for XDir 0.4.6 (2026-08-
 | Packaging | Linux (x86_64): AppImage, deb, rpm, AUR (`wlib-bin`), tar.gz, Flatpak, Nix flake. Windows (x64): .msi installer, portable .zip | Windows (x64): setup .exe (per user), portable .zip |
 | Portable mode (data next to the app) | ⚠️ portable .zip, but the data stays in your user folder (`%LOCALAPPDATA%\wLib`) | ✅ always: data is in a `data` folder next to the app |
 | Manages game files | ✅ downloads, installs, updates, moves and uninstalls games | ❌ scans the folders you choose; you add and update the files yourself |
-| App self-update | ⚠️ checks GitHub | ❌ |
+| App self-update | ✅ download and install (AppImage, Windows, deb, rpm); other installs show how to update | ❌ |
 
 ## Library
 

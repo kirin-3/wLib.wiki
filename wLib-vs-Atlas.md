@@ -14,7 +14,7 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for Atlas 0.9.15 (nightl
 - Import your Steam games (owned and installed) and your GOG Galaxy games
 - Sign in to F95Zone and LewdCorner in the app
 - Keep more than one version of a game: a new download can replace a version or go next to it
-- Updates itself, with stable and nightly channels
+- Stable and nightly update channels for the app
 - Portable mode on Windows: data next to the app (the wLib .zip keeps its data in your user folder)
 - Theme builder, banner editor and a tree view
 - Ratings per category (story, graphics, fappability and more)
@@ -48,7 +48,7 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for Atlas 0.9.15 (nightl
 | Platforms | Linux, Windows | Windows, Linux |
 | Packaging | Linux (x86_64): AppImage, deb, rpm, AUR (`wlib-bin`), tar.gz, Flatpak, Nix flake. Windows (x64): .msi installer, portable .zip | Linux (x64): AppImage, deb, pacman. Windows (x64): setup .exe |
 | Portable mode (data next to the app) | ⚠️ portable .zip, but the data stays in your user folder (`%LOCALAPPDATA%\wLib`) | ✅ Windows: data is next to the app; a `portable.txt` file sets it |
-| App self-update | ⚠️ checks GitHub | ✅ download and install; stable or nightly channel |
+| App self-update | ✅ download and install (AppImage, Windows, deb, rpm); other installs show how to update | ✅ download and install; stable or nightly channel |
 
 ## Library
 

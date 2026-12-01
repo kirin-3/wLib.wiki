@@ -23,7 +23,7 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for XLibrary 3.16.2. If 
 - A local MCP server, so that AI agents can read and change your library
 - Background music
 - DOSBox, ScummVM and EasyRPG runtimes; Bottles on Linux, CrossOver and Whisky on macOS; MTool
-- Updates itself, portable mode, tray icon and start with the system
+- Portable mode, tray icon and start with the system
 - Runs on macOS
 
 **wLib has, XLibrary does not:**
@@ -109,7 +109,7 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for XLibrary 3.16.2. If 
 | File host accounts | ✅ MEGA, Pixeldrain | ✅ MEGA, Pixeldrain |
 | Torrents / RPDL | ✅ RPDL, with seeding, in the same Downloads queue; export .torrent/magnet or send to a client's watch folder | ✅ RPDL plugin |
 | Install from archive, keep saves | ✅ (+ archive password read from the thread) | ✅ (+ unpacks game installers) |
-| App self-update | ⚠️ checks GitHub | ✅ |
+| App self-update | ✅ download and install (AppImage, Windows, deb, rpm); other installs show how to update | ✅ |
 
 ## Saves, mods and tools
 

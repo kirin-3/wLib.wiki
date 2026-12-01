@@ -36,6 +36,7 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for f69 0.15.24, read fr
 - Controller navigation, TV mode, and games in Steam
 - Cloud sync and a browser extension
 - Import from more apps (6 against 2)
+- Updates itself
 
 ## General
 
@@ -48,7 +49,7 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for f69 0.15.24, read fr
 | Platforms | Linux, Windows | Linux, Windows |
 | Packaging | Linux (x86_64): AppImage, deb, rpm, AUR (`wlib-bin`), tar.gz, Flatpak, Nix flake. Windows (x64): .msi installer, portable .zip | Linux (x86_64): Arch package, deb, rpm, portable tar.gz (full or slim), Nix flake. Windows (x64): portable .zip |
 | Portable mode (data next to the app) | ⚠️ portable .zip, but the data stays in your user folder (`%LOCALAPPDATA%\wLib`) | ✅ |
-| App self-update | ⚠️ checks GitHub | ❌ |
+| App self-update | ✅ download and install (AppImage, Windows, deb, rpm); other installs show how to update | ❌ |
 
 ## Library
 

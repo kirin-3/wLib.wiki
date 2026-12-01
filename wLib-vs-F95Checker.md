@@ -21,7 +21,7 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for F95Checker 11.2.2 (b
 - Background mode: a tray icon, checks on a schedule, desktop notifications on all 3 systems
 - Forum reviews (the 20 newest) and a timeline of each game's changes
 - Proxy support (HTTP, SOCKS)
-- Updates itself, with a beta channel
+- A beta update channel for the app
 
 **wLib has, F95Checker does not:**
 
@@ -53,7 +53,7 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for F95Checker 11.2.2 (b
 | Platforms | Linux, Windows | Windows, Linux, macOS |
 | Packaging | Linux (x86_64): AppImage, deb, rpm, AUR (`wlib-bin`), tar.gz, Flatpak, Nix flake. Windows (x64): .msi installer, portable .zip | .zip for Windows, Linux, macOS (Intel and Apple silicon); source .zip |
 | Manages game files | ✅ downloads, installs, updates, moves and uninstalls games | ❌ by design: you download and move the files yourself |
-| App self-update | ⚠️ checks GitHub | ✅ (+ beta channel) |
+| App self-update | ✅ download and install (AppImage, Windows, deb, rpm); other installs show how to update | ✅ (+ beta channel) |
 | Tray icon / background mode | ❌ | ✅ checks on a schedule while the window is closed |
 | Proxy | ❌ | ✅ HTTP, SOCKS4, SOCKS5 |
 
