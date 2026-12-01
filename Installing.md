@@ -7,7 +7,7 @@ Download wLib from the [Releases](https://github.com/kirin-3/wLib/releases) page
 | Windows | `.msi` installer or portable `.zip` |
 | Any Linux distro | AppImage, `.tar.gz` or Flatpak |
 | Debian, Ubuntu, Mint | `.deb` |
-| Fedora and other RPM distros | `.rpm` |
+| Fedora, openSUSE | `.rpm` |
 | Arch | AUR package `wlib-bin` |
 | NixOS and Nix | the repository's flake |
 
@@ -32,12 +32,17 @@ sudo apt install ./wLib-*-linux-x86_64.deb
 # Fedora
 sudo dnf install ./wLib-*-linux-x86_64.rpm
 
+# openSUSE (the package is not signed yet)
+sudo zypper install --allow-unsigned-rpm ./wLib-*-linux-x86_64.rpm
+
 # Arch
 paru -S wlib-bin
 
 # Plain archive
 tar xzf wLib-*-linux-x86_64.tar.gz && ./wLib-*/wlib
 ```
+
+The `.deb` and `.rpm` also install Wine and winetricks when your distro has them. wLib works without them. On Debian, winetricks is in the `contrib` repository. To use it, turn on `contrib`, then run `sudo apt install winetricks`.
 
 ### Flatpak
 
