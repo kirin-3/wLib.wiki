@@ -61,6 +61,30 @@ The backup also shows in the **Backups** list above the save editor. Undo save b
 ## Unity
 
 - **BepInEx**: installs, updates or removes BepInEx 5 or BepInEx 6, with a backup. **Also remove plugins and config** removes your mods too. **Restore** returns the backup.
+- **Decensor (best effort)**: for Windows Unity games. See [Unity decensor](#unity-decensor).
+
+### Unity decensor
+
+Some Unity games put a mosaic over parts of the picture. A community plugin can remove the mosaic while the game runs, if the game makes the mosaic with a shader, a material or an object. If the mosaic is drawn into the images, no plugin can remove it. wLib changes no game file. It only adds plugin files to `BepInEx/plugins/wLib-Decensor/`.
+
+wLib offers two plugin packs. It downloads them from the authors' GitHub releases when you click **Install**. wLib does not include them.
+
+- **SW_Decensor** by trimmerpop ([GitHub](https://github.com/trimmerpop/SW_Decensor)): for BepInEx 5 Mono, BepInEx 6 Mono and BepInEx 6 IL2CPP. It searches many kinds of names, also romaji and Japanese names. It does not log what it changes.
+- **UniversalUnityDemosaics** by ManlyMarco ([GitHub](https://github.com/ManlyMarco/UniversalUnityDemosaics), GPL-3.0): for BepInEx 5 Mono and BepInEx 6 IL2CPP. It is not available when a Mono game has BepInEx 6. Its log shows each object it changed.
+
+How to use it:
+
+1. Open the **Saves & tools** tab of a Windows Unity game. The first time, wLib scans the game files. The scan reads files only and does not change them. You can click **Cancel**, and **Scan again** later.
+2. Read the scan result. wLib marks one pack **Most likely** and shows why, for example "IL2CPP" or "Found `FX/Censor`".
+   - "No mosaic names were found": the mosaic is probably in the images, and a plugin is not likely to help. You can still try.
+   - "N bundles could not be read": the game encrypts some files, so the prediction uses only the files and code that wLib can read.
+3. Click **Install** on a pack. If BepInEx is not installed, wLib installs it first.
+4. Start the game, look at a scene with a mosaic, and close the game.
+5. Open the tab again. The card tells you if the plugin loaded, how many objects UniversalUnityDemosaics changed, and if the plugin logged errors.
+6. If the mosaic is still there, click **Didn't work**. wLib turns on the next option ("Option 2 of 6"), and after the last option it moves to the other pack. Then go back to step 4.
+7. When no options are left, the card tells you. Click **Remove decensor** to delete only the files that wLib installed. BepInEx, your other plugins and the plugin settings in `BepInEx/config` stay.
+
+The tools do not run while the game runs. Close the game first.
 
 ## Other game actions
 
