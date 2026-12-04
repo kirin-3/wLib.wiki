@@ -10,7 +10,7 @@ The **Launch** tab has these groups, from top to bottom:
 2. **Runtime**: the runtime mode and, for Wine and Proton games, the runner and the Wine prefix.
 3. **Isolation**: **Run in sandbox** and **No internet**.
 4. **Steam** and **Custom tools** (Linux).
-5. **Advanced**: GameMode, MangoHud, gamescope, Japanese locale, Wayland mode and Cheat Engine.
+5. **Advanced** has GameMode, MangoHud, gamescope, Japanese locale, Display server, Xwayland fixes, and Cheat Engine.
 
 **Advanced** is closed by default. When one of its options is not at the default, **Advanced** opens by itself, and its title shows the changed options (for example "2 changed: MangoHud on, Japanese locale").
 
@@ -39,6 +39,20 @@ Set the **Runtime mode** on the **Launch** tab.
 | **Custom Command** | Your own command. Use `%command%` for the path of the game file. |
 
 When the RPGMaker Linux runner is installed, **Auto Detect** uses it for RPG Maker XP, VX, VX Ace, MV and MZ games.
+
+## Display server (Linux)
+
+Go to **Settings > Running games > Display** to choose the default for this device. To override it for one game, open **Launch > Advanced > Display server**. **Default** follows Settings and shows the current choice in parentheses.
+
+| Choice | What happens |
+|---|---|
+| **Auto** | The game or its runtime chooses the display server. |
+| **X11** | The game uses X11, through Xwayland on a Wayland desktop. Pick this if your upscaler can only capture X11 windows. |
+| **Wayland** | The game prefers native Wayland and falls back to X11 where the runtime needs it. Without a Wayland session, the runtime makes its usual choice. |
+
+Gamescope and Steam Gaming Mode decide the display for their launches. The Launch tab shows a note under **Display server** in either case. The global setting belongs to this device. Per-game choices travel with library backups and sync.
+
+**Xwayland fixes** can help if a game crashes, freezes, or stutters on Xwayland. The switch keeps the value of the old **Run in Wayland compatibility mode** setting.
 
 ## Wine and Proton (Linux)
 
@@ -85,7 +99,6 @@ In the **Runtime** group of the **Launch** tab:
 
 In the **Advanced** group of the **Launch** tab:
 
-- **Run in Wayland compatibility mode**: turn this on if the game crashes or freezes at start on Wayland.
 - **Auto-Launch & Inject Cheat Engine**: starts Cheat Engine (Lunar Engine) with the game.
 - **Run with Japanese locale**: for games that need a Japanese system locale.
 
