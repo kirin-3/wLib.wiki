@@ -1,0 +1,76 @@
+# Game Mods
+
+Open an installed game and go to the **Mods** tab. Here you add mods, patches and translations, and turn each one on or off. Wishlist games do not have this tab.
+
+![The Mods tab with three mods](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/mods.png)
+
+## Add a mod
+
+1. Click **Add mod from file** (a `.zip`, `.7z`, `.rar` or other archive) or **Add mod from folder**.
+2. wLib reads the mod and shows a preview:
+   - **Name** and **Made for game version**. You can change both.
+   - Where the files go: **Files go into the game folder**, or a folder in the game such as `www/`. Click **Change** to choose a different folder.
+   - How many files are new, how many replace game files, and how many other mods that are on also give.
+3. Click **Add mod** (it stays off) or **Add and turn on**.
+
+If wLib cannot tell which folder of the mod matches the game folder, the preview asks you to choose the **Mod folder**.
+
+If the mod is an installer or patcher (it has a program at the top and no game files), wLib does not add it. Run it yourself as its readme says.
+
+A password-protected archive asks for the password.
+
+![The Add mod preview](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/mod-preview.png)
+
+## Get a mod from the thread
+
+For a game with an F95Zone or LewdCorner thread, click **Get mod from thread** on the **Mods** tab.
+
+- The list shows only the mods, patches, extras and translations of the thread. Nothing is chosen for you.
+- A **Patch** can also be a game update patch. Read the thread before you add it as a mod.
+- Choose a mirror, then click **Download** (wLib downloads it) or **Open in browser** (you download it, wLib finds the file in your browser downloads folder).
+- A mod download can run at the same time as the game's own update download.
+
+When the download is ready, click **Add as mod** on the **Downloads** page or in the message. The **Mods** tab opens with the preview. **Made for** is the thread version.
+
+After you add the mod, the download leaves the **Downloads** page. wLib deletes a file that it downloaded. A file in your browser downloads folder stays. wLib does not offer that file as an update of the game.
+
+## Turn mods on and off
+
+- Click the switch of a mod to turn it on or off. The game must be closed.
+- wLib moves the mod's files into the game folder and keeps the game's own files. When you turn the mod off, the game's own files come back.
+- wLib does not copy files, so a change is fast and uses no extra disk space.
+
+## Order
+
+When two mods that are on give the same file, the mod **lower in the list** wins.
+
+- Drag a mod, or use the up and down arrows, to change the order.
+- **Shares N files with …** under a mod shows which other mods give the same files. Click it to see the files.
+
+## Edit and remove
+
+- Click the name or **Made for** of a mod to change it. It saves when you leave the field.
+- **Made for 0.5, game is 0.6** shows when the mod was made for a different game version.
+- Click the trash icon to remove a mod. wLib deletes the mod's files and puts the game's own files back.
+
+## When the game updates
+
+When wLib installs an update of the game, it turns **all mods off** first. Then:
+
+- The mods move to the new version of the game.
+- The **Mods** tab shows a dot until you open it.
+- Each mod that was on shows **Turned off after the update to …**.
+- **Replaces N files that the update changed** shows when the update changed a game file that the mod replaces. Old versions of these files can break the game.
+- Click **Turn the same mods on** to turn on the mods that were on before. When a mod replaces changed files, wLib asks first.
+
+## If wLib stopped during a change
+
+If wLib or the computer stopped while mods were changing, wLib undoes the unfinished change at the next start. A message tells you which game it was. Click **Review mods** to open its **Mods** tab.
+
+## Good to know
+
+- Mods are stored in the game folder, in a folder named `.wlib-mods` (hidden on Linux, visible on Windows). Do not change files in it by hand. When you move the game, its mods move too. When you uninstall the game, its mods are deleted.
+- Mods stay on this computer. They are never part of backup files or sync.
+- **Before you go back to an older version of wLib, turn all mods off.** Older versions do not know about mods. The mod files stay in the game folder, and the game's own files stay in `.wlib-mods`.
+- For Ren'Py games, wLib also handles the compiled `.rpyc` files beside a mod's `.rpy` files.
+- Letter case does not matter: a mod file named `Pictures/cg.png` replaces the game's `pictures/cg.png`.

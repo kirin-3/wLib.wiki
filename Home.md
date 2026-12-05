@@ -16,6 +16,7 @@ This wiki explains how to use wLib. To see how the code works, read the [develop
 - [[Updates and Downloads]]: find updates, download them and install them.
 - [[Launching Games]]: launch modes, Wine, Proton, sandbox and other options.
 - [[Saves and Game Tools]]: save backups and the Ren'Py, RPG Maker and Unity tools.
+- [[Game Mods]]: add mods, turn them on and off, and keep them across game updates.
 - [[Storage]]: see where disk space goes and free caches and leftovers.
 - [[Steam and Steam Deck]]: Steam shortcuts, controller use and TV mode.
 - [[Sync and Backup]]: backup files, sync between computers and import from other apps.

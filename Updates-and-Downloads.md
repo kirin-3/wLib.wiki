@@ -143,6 +143,7 @@ Go to **Settings > Downloads > Torrents**.
 - Change the order, or start a download now.
 - **Pause all** and **Resume all**.
 - If a download fails, wLib tells you why and what to do next.
+- A mod download shows **Add as mod** when it is ready, not **Install update**. See [[Game Mods]].
 
 After a restart, Pixeldrain and MEGA downloads can reuse their saved address. If a download needs a new F95Zone link, choose **Continue in browser** on the row, then press **Continue** on the F95Zone page.
 

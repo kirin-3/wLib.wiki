@@ -138,6 +138,7 @@ Click a game to open its window. It has these tabs:
 | **Info** | Game details: title, developer, overview, original title, aliases, languages, engine and links. |
 | **Notes** | Your notes (Markdown) and attached PDF, TXT or MD files. |
 | **Saves** | Save backups, for all games. For supported engines, the tab is named **Saves & tools** and also has the save editor and engine tools. See [[Saves and Game Tools]]. |
+| **Mods** | Mods, patches and translations of an installed game. Turn each one on or off. See [[Game Mods]]. |
 
 #### Sources and fields
 

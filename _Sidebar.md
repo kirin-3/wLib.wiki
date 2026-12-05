@@ -11,6 +11,7 @@
 - [[What's new]]
 - [[Launching Games]]
 - [[Saves and Game Tools]]
+- [[Game Mods]]
 - [[Storage]]
 - [[Steam and Steam Deck]]
 - [[Sync and Backup]]
