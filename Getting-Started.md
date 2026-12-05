@@ -101,7 +101,7 @@ Go to **Updates** and click **Check All Games**. See [[Updates and Downloads]].
 - **Sort**: **Title**, **Date added**, **Last played**, **Recent activity**, **Playtime**, **F95 rating**, **Weighted rating** or **My rating**. Weighted rating combines the F95 rating with its review count so games with only a few reviews do not jump to the top. In list view you can also click a column header to sort.
 - **Recent activity**: puts the game with the newest activity first. Activity is when you added the game, played it, or installed it or an update, and when its thread got a new version (the release time). Edits such as ratings, tags or play status do not count.
 - **Updates**: a game with a new version shows a green **Update** tag with the new version on its cover. In list view the tag is in the **Version** column. The heading shows how many games and updates you have.
-- **Collections**: groups of games that show as tabs. Make them in **Settings > Library > Collections**. **Unplayed update** and **New since finished** show games with new content.
+- **Collections**: manual and smart groups of games that show as tabs above the library. Create manual collections from the **+** tab button or **Settings > Library > Collections**, where you can rename, reorder and remove both manual and smart collections. **Unplayed update** and **New since finished** show games with new content.
 - **Play status**: Not Started, Plan to Play, Playing, Waiting For Update, On Hold, Completed or Archived. You can add your own statuses in **Settings > Library > Play statuses**. Archived games are not part of automatic update checks.
 - **Select many games**: select more than one game to change them all at once, for example their status, tags or launch mode. If an action cannot be used for the selected games, the menu tells you why under the action. You can undo most changes for a few seconds, also with **Ctrl+Z**.
 
@@ -114,7 +114,8 @@ Click **Filters** to show the filter pane. In a window narrower than about 1080 
 - Each section tells you how its values combine: **any of**, **all of** or **one of**. Click the **X** next to a section to clear it.
 - A tag with a color shows only a small color dot until you pick it.
 - **Weighted rating** steps (3.5+, 4.0+, 4.5+) hide games without a known review count.
-- Active filters show as chips above your games. Remove one chip with its **X**, remove all with **Clear all**, or keep them with **Save as preset**.
+- Active filters show as chips above your games. Remove one chip with its **X**, remove all with **Clear all**, or save them as a live tab with **Save as smart collection** (also available under the **+** tab button as **New smart collection from current filters**).
+- **Smart collections** appear as tabs after your manual collections, marked with a sparkle and a live game count. Opening one scopes the library to games matching its rules and uses its saved sort while open — leaving the tab restores your normal sort. Search and your own filters still narrow the games inside a smart tab. Right-click a smart tab (or press **Shift+F10**) to **Edit rules** (with **Save**, **Save as new**, and **Cancel**), **Rename**, or **Delete**.
 
 If no game matches, the page tells you why. It then offers **Clear search**, **Clear filters**, or **Look in Discover** to search the game catalog.
 

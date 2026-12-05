@@ -25,7 +25,7 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for f69 0.15.24, read fr
 
 - LewdCorner, DLsite, VNDB and Ryuugames
 - Browse the full game catalog (Discover), not only your library
-- Saved filters, wishlist and custom play statuses
+- Smart collections, wishlist and custom play statuses
 - More than one executable per game
 - Wine and Proton (umu-launcher), with Japanese locale
 - Java, a built-in HTML player and Flash (Ruffle)
@@ -57,7 +57,7 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for f69 0.15.24, read fr
 |---|---|---|
 | Library views | Grid, list, compact, banner | Grid, list table, Kanban; grid cover shape and crop |
 | Collections | ✅ | ⚠️ labels |
-| Saved filters | ✅ | ❌ |
+| Smart collections | ✅ | ❌ |
 | Wishlist | ✅ (alerts when completed) | ❌ |
 | Personal ratings | ✅ | ✅ (+ filter by your rating) |
 | Tag colors | ✅ | ✅ |

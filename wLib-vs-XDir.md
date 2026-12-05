@@ -30,7 +30,7 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for XDir 0.4.6 (2026-08-
 - Japanese locale, sandbox and per-game internet block
 - Controller navigation, TV mode, and games in Steam
 - Browse the full game catalog (Discover), not only your library
-- Collections, saved filters, tag colors and custom play statuses
+- Collections, smart collections, tag colors and custom play statuses
 - More than one executable per game, engine detection and custom launch commands
 - Desktop notifications and skip a version
 - Cloud sync, and import from 6 other apps
@@ -57,7 +57,7 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for XDir 0.4.6 (2026-08-
 |---|---|---|
 | Library views | Grid, list, compact, banner | Grid; 3 to 7 tiles per row |
 | Collections | ✅ | ❌ |
-| Saved filters | ✅ | ❌ |
+| Smart collections | ✅ | ❌ |
 | Wishlist | ✅ (alerts when completed) | ✅ links to the game when it shows up in your folders |
 | Personal ratings | ✅ | ✅ stars |
 | Tags | ✅ (+ tag colors) | ✅ your own tags, no colors |

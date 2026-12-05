@@ -38,7 +38,7 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for F95Checker 11.2.2 (b
 - Java, a built-in HTML player and Flash (Ruffle)
 - Controller navigation, TV mode, and games in Steam
 - Browse the full game catalog (Discover), not only your library
-- Custom play statuses, collections, saved filters and a wishlist
+- Custom play statuses, collections, smart collections and a wishlist
 - Export, backup and cloud sync
 - Import from other apps (6 apps, F95Checker included)
 
@@ -63,7 +63,7 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for F95Checker 11.2.2 (b
 |---|---|---|
 | Library views | Grid, list, compact, banner | List, grid, Kanban; columns you choose |
 | Collections | ✅ | ✅ tabs (own icon and color) and colored labels |
-| Saved filters | ✅ | ❌ (many filters at once, not saved) |
+| Smart collections | ✅ | ❌ (many filters at once, not saved) |
 | Wishlist | ✅ (alerts when completed) | ❌ |
 | Personal ratings | ✅ | ✅ 5 stars, half stars |
 | Tag colors | ✅ | ✅ tag highlights: positive, negative, critical |

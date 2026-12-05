@@ -56,7 +56,7 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for Atlas 0.9.15 (nightl
 |---|---|---|
 | Library views | Grid, list, compact, banner | Banner grid with layouts you can edit, tree |
 | Collections | ✅ | ✅ (+ tag a whole collection at once) |
-| Saved filters | ✅ | ✅ |
+| Smart collections | ✅ | ✅ |
 | Wishlist | ✅ (alerts when completed) | ✅ (+ add from Browse) |
 | Personal ratings | ✅ | ✅ per category: story, writing, characters, graphics, sound, gameplay, polish, replayability, fappability |
 | Tag colors | ✅ | ❌ (tag highlights in the browser extension only) |

@@ -62,7 +62,7 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for XLibrary 3.16.2. If 
 |---|---|---|
 | Library views | Grid, list, compact, banner | Grid, list; group by update date or play status |
 | Collections | ✅ | ⚠️ custom tags only |
-| Saved filters | ✅ | ✅ presets |
+| Smart collections | ✅ | ✅ presets |
 | Wishlist | ✅ (alerts when completed) | ❌ (favorites only) |
 | Personal ratings | ✅ | ✅ story, graphics, gameplay, fappability + community reviews |
 | Tag colors | ✅ | ❌ |
