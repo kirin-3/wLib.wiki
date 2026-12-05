@@ -13,7 +13,7 @@ wLib checks your games for new versions. It can then download the new version an
 
 wLib compares each game with its F95Zone thread. It also uses the LewdCorner thread, if the game has one. For a game on both sites, the newest post wins. Games from Ryuugames without an F95 thread are checked against the game catalog.
 
-After a check, each game with a new version shows a green **Update** tag with the new version on its cover in the **Library**. To show only these games, click **Updates available** in the **Quick filters** of the filter pane.
+After a check, each game with a new version shows a green **Update** tag with the new version on its cover in the **Library** (and in the **Version** column in list view). Click the **Update** tag — or open the game's right-click / **Menu** actions and choose **Download update** — to start the download directly from the Library. To show only games with updates, click **Updates available** in the **Quick filters** of the filter pane.
 
 A game needs a thread URL for update checks. Games with the play status **Archived** are not part of automatic checks.
 
@@ -81,7 +81,7 @@ The card shows **Latest release** (it opens the release page) when:
 
 ## Download an update
 
-**Download update** needs the [[Browser Extension]]. The extension reads the links in the thread, and wLib chooses a build for your system. wLib can download from MEGA, Pixeldrain and Buzzheavier. For mirrors such as Gofile and MediaFire, choose **Open in browser**.
+You can start **Download update** from the green **Update** tag or the right-click / **Menu** actions in the **Library**, from a row on the **Updates** page, or from the game window. **Download update** needs the [[Browser Extension]]. The extension reads the links in the thread, and wLib chooses a build for your system. wLib can download from MEGA, Pixeldrain and Buzzheavier. For mirrors such as Gofile and MediaFire, choose **Open in browser**.
 
 For an F95Zone mirror that uses F95's download page, press **Continue** in the browser window that opens and complete any check. For in-app downloads, the extension closes the window after the hand-off and wLib transfers the file.
 

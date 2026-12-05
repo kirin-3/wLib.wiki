@@ -40,7 +40,7 @@ While TV mode is on, it uses 150% interface scale in place of the **Interface sc
 
 *1: TV mode.*
 
-In Gaming Mode, text fields open the Steam on-screen keyboard.
+In Gaming Mode, text fields open the Steam on-screen keyboard. As you scroll down the Library, a compact bar stays at the top with the current collection tab, active filter count, and game count.
 
 ![The library in TV mode](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/tv-mode.png)
 

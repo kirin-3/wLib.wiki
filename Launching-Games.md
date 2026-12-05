@@ -1,6 +1,6 @@
 # Launching Games
 
-Click **Play** to start a game. wLib records your playtime while the game runs.
+Click **Play** to start a game. wLib records your playtime while the game runs. While running, **Play** changes to a red **Stop** button and asks for confirmation before stopping the game so unsaved progress is not lost by mistake.
 
 You set the launch options for each game on the **Launch** tab of its window. Global defaults are in **Settings**.
 
