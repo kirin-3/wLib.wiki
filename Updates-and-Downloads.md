@@ -28,6 +28,8 @@ Click **Settings** on the **Updates** page.
 
 ### What to do with an update
 
+Each game row has an arrow next to its main button (**More update actions**). It lists the other actions for that game, **Open F95Zone thread** and **Copy F95Zone thread link**. Paste a copied link into a private (incognito) browser window to read the thread there.
+
 Select one or more games in the results, then click one of these:
 
 | Button | What it does |

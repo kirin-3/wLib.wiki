@@ -58,6 +58,20 @@ One card is one game, also when the game is on more than one site. Under the tit
 
 The **weighted rating** puts a game with few reviews closer to the average. A game with 3 reviews of 5 stars does not go above a game with 400 reviews of 4.6 stars.
 
+### Card menu
+
+Right-click a card to see its actions. With the keyboard, select the card and press **Shift+F10** or the **Menu** key. On a controller, press **Menu**.
+
+| Item | What it does |
+|---|---|
+| **Preview** | Opens the game, the same as a click on the card. |
+| **Add to wishlist** | Adds the game to your wishlist, the same as the button in the game window. A message with **Undo** shows. |
+| **Open in library** | Shows for a game that is in your library or on your wishlist, in place of **Add to wishlist**. |
+| **Open F95 thread** / **Open LC thread** | Opens the thread in your browser. Shows only when the game has that thread. |
+| **Copy F95 thread link** / **Copy LC thread link** | Copies the thread link. Shows only when the game has that thread. |
+
+Press **Esc** (or **B** on a controller) to close the menu.
+
 ## Look at a game
 
 Click a card to open the game.
@@ -66,7 +80,9 @@ Click a card to open the game.
 
 *1: Add to wishlist. 2: Download game.*
 
-The title, the buttons and the close button stay at the top of the window when you scroll. Below them are the cover, the screenshots, the tags (and, for DLsite games, the DLsite genres under their own label), the overview and the details, such as developer, version and status. A long overview shows its first lines only. Click **Show more** to read all of it, and **Show less** to fold it again. **Found on** lists each site with the game. When a site uses a different title, for example the Japanese title on DLsite, that title shows under the site name. Click **Open** to open that page in your browser.
+The title, the buttons and the close button stay at the top of the window when you scroll. Below them are the cover, the screenshots, the tags (and, for DLsite games, the DLsite genres under their own label), the overview and the details, such as developer, version and status. A long overview shows its first lines only. Click **Show more** to read all of it, and **Show less** to fold it again. **Found on** lists each site with the game. When a site uses a different title, for example the Japanese title on DLsite, that title shows under the site name. Click **Open** to open that page in your browser. Click the copy button next to **Open** to copy the link of that page.
+
+wLib opens links in a normal browser window. Your browser does not let other apps open a link in a private (incognito) window. To read a thread in a private window, copy its link and paste it into that window.
 
 A game without a cover shows its first screenshot at the top instead. A game with no cover and no screenshots shows a thin colored band with its initials.
 
