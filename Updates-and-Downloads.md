@@ -177,6 +177,8 @@ Supported formats:
 
 wLib moves your saves to the new version and removes the old version. It also finds matching archives in your **Browser downloads folder**.
 
+wLib skips `.DS_Store`, `Thumbs.db`, `desktop.ini`, `__MACOSX` folders, and Mac `._` sidecar files whose original is in the same folder. On Windows, installs to NAS libraries use the faster network install path for mapped drives and UNC paths.
+
 ![The Install update window](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/install-archive.png)
 
 ### Password-protected archives
