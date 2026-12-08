@@ -72,7 +72,7 @@ A game without a cover shows its first screenshot at the top instead. A game wit
 
 Click a screenshot to see it large. Press **←** and **→** to go to the previous or next screenshot. Press **Esc** to close the screenshot, then **Esc** again to close the game.
 
-LewdCorner screenshots load through the [[Browser Extension]]. Without the extension, they do not show.
+LewdCorner screenshots load through the [[Browser Extension]]. Without the extension, they do not show. wLib keeps a copy of each screenshot you open, so it shows again without a new download, also after a restart. Copies of games that are not in your library are deleted after 30 days without use, or the oldest first when they use more than 500 MB. While wLib stays open, a screenshot that LewdCorner no longer has is not asked for again for 24 hours. To delete all copies now, use **Cover cache** on the [[Storage]] page.
 
 ## Add a game
 
