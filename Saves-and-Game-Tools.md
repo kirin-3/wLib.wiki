@@ -88,10 +88,12 @@ The tools do not run while the game runs. Close the game first.
 
 ## Other game actions
 
-These actions are in the menu of the game window:
+These actions are in the menu of the game window. You can also right-click an installed game in the Library and choose **Uninstall…** or **Move…**.
 
 ![The menu of the game window](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/uninstall-menu.png)
 
-- **Uninstall...**: removes the game files. You can keep the game in the library as Wishlist, and make a save backup first.
-- **Move...**: moves the game folder to a different drive or folder. The move runs in the background, and wLib changes all paths for you.
+- **Uninstall…** removes the game files. You can keep the game in the library as Wishlist and make a save backup first.
+- **Move…** moves the game folder to a different drive or folder. The move runs in the background, and wLib updates the game's paths.
 - **Remove from library**: removes the game from wLib only.
+
+On Linux, wLib names the programs it finds using the game folder. Close a running game before moving or uninstalling it. If a file manager or terminal is using the folder, you can choose **Uninstall anyway** or **Move anyway**. After you close a program, select **Check again** to refresh the dialog.
