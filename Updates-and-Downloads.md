@@ -11,11 +11,11 @@ wLib checks your games for new versions. It can then download the new version an
 
 *1: Check All Games. 2: Settings. 3: the buttons for the selected games (they show when you select a game). 4: Download update for one game.*
 
-wLib compares each game with its F95Zone thread. It also uses the LewdCorner thread, if the game has one. For a game on both sites, the newest post wins. Games from Ryuugames without an F95 thread are checked against the game catalog.
+wLib checks F95Zone and any LewdCorner thread the game uses. If two sites give a version, wLib picks the higher one. When the versions cannot be ordered, the newer post wins. With the catalog on, wLib checks Ryuugames links for games without a thread in use.
 
 After a check, each game with a new version shows a green **Update** tag with the new version on its cover in the **Library** (and in the **Version** column in list view). Click the **Update** tag — or open the game's right-click / **Menu** actions and choose **Download update** — to start the download directly from the Library. To show only games with updates, click **Updates available** in the **Quick filters** of the filter pane.
 
-A game needs a thread URL for update checks. Games with the play status **Archived** are not part of automatic checks.
+Use **Check updates** in the game window or **Re-check** in Updates to check one game. This works for a Ryuugames-only game when the catalog is on. The Updates menu opens or copies the page that supplied the version. Automatic checks skip games marked **Archived**.
 
 ### Automatic checks and notifications
 
@@ -28,7 +28,7 @@ Click **Settings** on the **Updates** page.
 
 ### What to do with an update
 
-Each game row has an arrow next to its main button (**More update actions**). It lists the other actions for that game, **Open F95Zone thread** and **Copy F95Zone thread link**. Paste a copied link into a private (incognito) browser window to read the thread there.
+Each game row has an arrow next to its main button (**More update actions**). It lists the other actions for that game, and **Open** and **Copy link** for the page of the site that has the new version, for example **Open LC thread** and **Copy LC thread link**. Paste a copied link into a private (incognito) browser window to read the page there.
 
 Select one or more games in the results, then click one of these:
 
