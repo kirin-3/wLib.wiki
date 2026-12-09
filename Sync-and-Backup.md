@@ -36,6 +36,8 @@ A backup file never contains browser sessions, cookies, downloaded runtimes, cac
 
 For the sections that you choose, the values in the backup replace your values. For the other sections, your values stay.
 
+wLib finds the same game in your library by its F95 or LewdCorner thread, or by a store link (DLsite, Steam, itch.io, Fanza, VNDB, Ryuugames). It uses the title and developer only when none of these match. If a game's thread and store link point at two different games in your library, wLib does not import that game and lists it as **ambiguous** in the preview.
+
 A backup file works between Linux and Windows.
 
 ## Sync
