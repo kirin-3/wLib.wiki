@@ -68,7 +68,7 @@ Sync does not include:
 
 - file paths and launch options (they stay on each computer)
 - save backups, local covers and attached files
-- logins, passwords and file host accounts
+- logins, passwords and file host accounts, including your DLsite sign-in and DLsite purchase list
 
 The [privacy policy](https://github.com/kirin-3/wLib/blob/master/PRIVACY.md) lists all of it.
 
@@ -121,6 +121,21 @@ For games that are already in wLib, choose one:
 - **Overwrite**: the values from the other app replace your values.
 
 Titles, F95 links and versions are always imported.
+
+## Import your DLsite purchases
+
+First sign in to DLsite under **Settings > Downloads > File host accounts**. Then go to **Import / Export > DLsite account** and click **Read my purchases**.
+
+![Import / Export, DLsite account](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/dlsite-account.png)
+
+wLib lists the games you bought in groups:
+
+- **New to your library**: imported games go to your wishlist with their DLsite link.
+- **In your library, link will be added**: the game catalog found the same work in your library. wLib adds the DLsite link to it.
+- **Already linked**: nothing to do.
+- **Matches more than one game**: add the link by hand in the game's **Info** tab.
+
+Choose the games and click **Import**. Then download a game from its download window (see [[Updates and Downloads]]). Your purchase list stays on this computer; the games you import sync like other games.
 
 ## Import your F95Zone lists
 

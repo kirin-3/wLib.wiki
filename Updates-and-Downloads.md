@@ -11,11 +11,11 @@ wLib checks your games for new versions. It can then download the new version an
 
 *1: Check All Games. 2: Settings. 3: the buttons for the selected games (they show when you select a game). 4: Download update for one game.*
 
-wLib checks F95Zone and any LewdCorner thread the game uses. If two sites give a version, wLib picks the higher one. When the versions cannot be ordered, the newer post wins. With the catalog on, wLib checks Ryuugames links for games without a thread in use.
+wLib checks F95Zone and any LewdCorner thread the game uses. If two sites give a version, wLib picks the higher one. When the versions cannot be ordered, the newer post wins. wLib also reads Ryuugames for games that use a Ryuugames link and no thread. This works with the catalog on or off. If Ryuugames cannot be reached, wLib uses the catalog version when the catalog is on.
 
 After a check, each game with a new version shows a green **Update** tag with the new version on its cover in the **Library** (and in the **Version** column in list view). Click the **Update** tag — or open the game's right-click / **Menu** actions and choose **Download update** — to start the download directly from the Library. To show only games with updates, click **Updates available** in the **Quick filters** of the filter pane.
 
-Use **Check updates** in the game window or **Re-check** in Updates to check one game. This works for a Ryuugames-only game when the catalog is on. The Updates menu opens or copies the page that supplied the version. Automatic checks skip games marked **Archived**.
+Use **Check updates** in the game window or **Re-check** in Updates to check one game. This also works for a Ryuugames-only game. The Updates menu opens or copies the page that supplied the version. Automatic checks skip games marked **Archived**.
 
 ### Automatic checks and notifications
 
@@ -91,6 +91,13 @@ For an F95Zone mirror that uses F95's download page, press **Continue** in the b
 
 *The window shows the archive password, the file hosts for each build and the RPDL torrents.*
 
+### DLsite and Ryuugames
+
+The download window has a site switch when a game can download from more than one site.
+
+- **DLsite**: shows for a game you bought with the DLsite account you signed in to (see [File host accounts](#file-host-accounts)). wLib downloads the whole work in the app, also a work split into several files (`.part1.exe`, `.part2.rar`, ...). The files download one after another as one row on the **Downloads** page, continue after a pause or restart, and install together. If your sign-in expired, the window says so; sign in again in Settings.
+- **Ryuugames**: shows for a game with a Ryuugames link. wLib lists the mirrors of the post and its archive password. Each mirror opens the post in your browser, where you click the mirror yourself. **RyuuCloud** opens its own page. For a wishlisted game, a row under **In your browser** waits for the file, as below.
+
 ### Download a wishlisted game in your browser
 
 1. Open a wishlisted game from your library and click **Download game**.
@@ -109,9 +116,12 @@ Sign in to your own accounts to use your premium speed and quota. Go to **Settin
 
 - **Pixeldrain**: paste an API key from `pixeldrain.com/user/api_keys`, then click **Connect**.
 - **MEGA**: click **Sign in**. wLib keeps only the session, not your password.
+- **DLsite**: click **Sign in**. A wLib window opens DLsite's sign-in page; sign in there. wLib keeps only the session, not your password. When the session expires, the row shows **Sign in again**. **Sign out** removes the session and your purchase list from this computer. Then import your purchases under **Import / Export > DLsite account** (see [[Sync and Backup]]).
 - **RPDL**: needed for RPDL torrents. See below.
 
 These accounts stay on this computer. They are never part of backups or sync.
+
+![Settings, DLsite account row](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/settings-dlsite.png)
 
 ![Settings, File host accounts](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/settings-file-hosts.png)
 

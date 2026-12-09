@@ -4,12 +4,12 @@ This page tells you how to set up wLib and add your games.
 
 ## First start
 
-The first time you open wLib, a short six-step setup guide opens: **Welcome**, **Game catalog**, **LewdCorner**, **Import from other apps**, **Browser extension**, and **Done**.
+The first time you open wLib, a short six-step setup guide opens: **Welcome**, **Game catalog**, **Sources**, **Import from other apps**, **Browser extension**, and **Done**.
 
 ![First-run setup, Welcome](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/onboarding-welcome.png)
 
 - **Game catalog**: turn the shared game catalog on or off, with a summary of what it gives and what wLib sends. On a new install, wLib waits to contact the catalog server until you leave this step or finish setup.
-- **LewdCorner**: choose whether wLib should **Find LewdCorner threads** in the catalog.
+- **Sources**: turn on the sites you want wLib to use: F95Zone, LewdCorner, DLsite, VNDB and Ryuugames. All are on by default. wLib asks before it turns F95Zone off, because F95Zone gives most version checks. You can also choose whether wLib should **Find LewdCorner threads** in the catalog (only while LewdCorner is on).
 - **Import from other apps**: import your existing library from F95Checker, Atlas, XLibrary, f69, Playnite or Game-List right inside setup, or press **Next** to skip it. After you click **Inspect Library**, the main button changes to **Import N games**. Click it to import, or click **Skip import** to go on without importing.
 - **Browser extension**: short install steps for Chrome/Chromium/Edge and Firefox, with a live pairing status that updates as soon as you allow the extension. In Steam Gaming Mode there is no desktop browser, so this step only tells you to set up the extension later in Desktop Mode.
 - **Done**: a summary of your choices. If you did not import games or pair the extension, it says **Setup is finished** and how many things are left for later. Click **Import games** or **Pair now** to go back to that step. If your library already has games, the import counts as done.
@@ -155,7 +155,7 @@ The **Sources** section on the **Overview** tab lists every site that gives the 
 
 - **Primary source**: by default, wLib picks fields in the order F95Zone, LewdCorner, DLsite, VNDB, Ryuugames. Click **Make primary** on another source to prefer its title, developer, cover, rating, engine, overview, original title and language. Any field the primary source does not have still fills in from the next source in order. DLsite, VNDB and Ryuugames can supply an overview when the catalog has one.
 - **Ignoring a catalog source**: sources matched automatically from the game catalog show **From catalog**. If a catalog match points to the wrong work, click **Ignore** to hide it and stop using its details. Ignored matches stay collapsed under **Ignored from catalog**, where you can click **Stop ignoring** to bring them back.
-- **Your LewdCorner thread**. In **Sources**, choose **Turn off** to keep the LC link and stop using it for versions and details. Use **Turn on** or **Undo** to re-enable it.
+- **Your LewdCorner thread and your own links**. In **Sources**, choose **Turn off** on the LewdCorner thread or on a DLsite, VNDB or Ryuugames link you added, to keep the link and stop using it for versions, details and downloads. Use **Turn on** or **Undo** to use it again. The F95Zone thread has no Turn off.
 - **Adding or removing a site link**. Open **Info**, add a known page under **Site links**, then choose **Save changes**. An F95Zone or LewdCorner URL fills its thread field. Use **Remove** next to a store link to delete it.
 - **Resetting a field**: values you type or clear yourself always win over sources. When an edited field differs from its source value, a **Reset** button appears next to that field; point at **Reset** to preview the source value, and click it to restore the source value.
 - **Site rating**: wLib shows the primary source's rating, or the next available rating in source order. DLsite and VNDB ratings use the same five-point scale as F95 and LewdCorner. The rating card on **Overview** names the source, such as **DLsite rating**. Site ratings are read-only.
@@ -194,6 +194,12 @@ If you close the window, open another game, or choose **Move**, **Uninstall** or
 | **Shift+F10** | Game actions menu |
 | **Esc** | Close a window or menu |
 | **Ctrl+S** | Save your changes in the RPG Maker save editor |
+
+## Choose your sites
+
+Go to **Settings > Sources > Sites** to turn a site off for your whole library. wLib then uses no details, ratings, tags, update checks or downloads from that site, and hides it in filters, Discover and the download window. Your links stay in your games. Turn the site on again to use it.
+
+An older wLib on another computer that syncs the same library still uses every site.
 
 ## LewdCorner
 
