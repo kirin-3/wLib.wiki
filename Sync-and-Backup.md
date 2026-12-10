@@ -36,9 +36,11 @@ A backup file never contains browser sessions, cookies, downloaded runtimes, cac
 
 For the sections that you choose, the values in the backup replace your values. For the other sections, your values stay.
 
-wLib finds the same game in your library by its F95 or LewdCorner thread, or by a store link (DLsite, Steam, itch.io, Fanza, VNDB, Ryuugames). It uses the title and developer only when none of these match. If a game's thread and store link point at two different games in your library, wLib does not import that game and lists it as **ambiguous** in the preview.
+wLib finds the same game in your library by its F95 or LewdCorner thread, or by a store link (DLsite, Steam, itch.io, Fanza, VNDB, Ryuugames, Anime-Sharing). It uses the title and developer only when none of these match. If a game's thread and store link point at two different games in your library, wLib does not import that game and lists it as **ambiguous** in the preview.
 
 A backup file works between Linux and Windows.
+
+The values that wLib reads from VNDB and Steam fill in the game's details, like catalog values, and backups and sync carry those details as before. The time of each read stays on this computer, so each computer reads VNDB and Steam on its own schedule. Steam, itch.io and Anime-Sharing links go into backups and sync as store links. An older wLib keeps these links. It shows an Anime-Sharing link as a plain link.
 
 ## Sync
 

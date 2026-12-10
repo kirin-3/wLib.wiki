@@ -9,7 +9,7 @@ The first time you open wLib, a short six-step setup guide opens: **Welcome**, *
 ![First-run setup, Welcome](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/onboarding-welcome.png)
 
 - **Game catalog**: turn the shared game catalog on or off, with a summary of what it gives and what wLib sends. On a new install, wLib waits to contact the catalog server until you leave this step or finish setup.
-- **Sources**: turn on the sites you want wLib to use: F95Zone, LewdCorner, DLsite, VNDB and Ryuugames. All are on by default. wLib asks before it turns F95Zone off, because F95Zone gives most version checks. You can also choose whether wLib should **Find LewdCorner threads** in the catalog (only while LewdCorner is on).
+- **Sources**: turn on the sites you want wLib to use: F95Zone, LewdCorner, DLsite, VNDB, Ryuugames, Steam, itch.io and Anime-Sharing. All are on by default. wLib asks before it turns F95Zone off, because F95Zone gives most version checks. You can also choose whether wLib should **Find LewdCorner threads** in the catalog (only while LewdCorner is on).
 - **Import from other apps**: import your existing library from F95Checker, Atlas, XLibrary, f69, Playnite or Game-List right inside setup, or press **Next** to skip it. After you click **Inspect Library**, the main button changes to **Import N games**. Click it to import, or click **Skip import** to go on without importing.
 - **Browser extension**: short install steps for Chrome/Chromium/Edge and Firefox, with a live pairing status that updates as soon as you allow the extension. In Steam Gaming Mode there is no desktop browser, so this step only tells you to set up the extension later in Desktop Mode.
 - **Done**: a summary of your choices. If you did not import games or pair the extension, it says **Setup is finished** and how many things are left for later. Click **Import games** or **Pair now** to go back to that step. If your library already has games, the import counts as done.
@@ -115,7 +115,7 @@ Click **Filters** to show the filter pane. In a window narrower than about 1080 
 - Every filter value is a button. Click it to show only games that match. Click it again to remove it.
 - To hide games that match a value, point to the value and click **−**. You can also hold **Alt** and click, or press **-** on a focused value. A hidden (excluded) value is red, with a line through its name. You can exclude sources, engines and tags.
 - Each section tells you how its values combine: **any of**, **all of** or **one of**. Click the **X** next to a section to clear it.
-- Choose **No site** under **Sources** to find games with no F95Zone, LewdCorner, DLsite, VNDB or Ryuugames identity. This includes local games and games with only a Steam link.
+- Choose **No site** under **Sources** to find games with no F95Zone, LewdCorner, DLsite, VNDB, Ryuugames, Steam, itch.io or Anime-Sharing link. This includes local games and games with only a link to another store, such as FANZA or Patreon.
 - A tag with a color shows only a small color dot until you pick it.
 - **Rating** steps (3.5+, 4.0+, 4.5+) use the rating adjusted for review count and leave out games without rating data. When a rating filter or the **Rating (adjusted)** sort is active, cards show the adjusted score beside the source rating (it is also in the rating badge tooltip), and wLib tells you how many matching games have no rating data and are not included.
 - Active filters show as chips above your games. Remove one chip with its **X**, remove all with **Clear all**, or save them as a live tab with **Save as smart collection** (also available under the **+** tab button as **New smart collection from current filters**). Saving switches to the new tab, clears the filter chips, and offers **Undo**.
@@ -147,34 +147,34 @@ Click a game to open its window. It has these tabs:
 
 #### Sources and fields
 
-The **Sources** section on the **Overview** tab lists every site that gives the game its details — F95Zone, LewdCorner, DLsite, VNDB and Ryuugames — with each site's link, rating and role. Other store links (such as Steam, itch.io or Patreon) appear below the rows.
+The **Sources** section on the **Overview** tab lists every site that gives the game its details — F95Zone, LewdCorner, DLsite, VNDB, Ryuugames, Steam, itch.io and Anime-Sharing — with each site's link, rating and role. The VNDB row also shows the status that VNDB gives: **Completed**, **Cancelled** or **In development**. Other store links (such as FANZA or Patreon) appear below the rows.
 
 ![Sources in the game window](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/game-sources.png)
 
 *1: the current primary source. 2: switch the primary source. 3: ignore a catalog-matched source.*
 
-- **Primary source**: by default, wLib picks fields in the order F95Zone, LewdCorner, DLsite, VNDB, Ryuugames. Click **Make primary** on another source to prefer its title, developer, cover, rating, engine, overview, original title and language. Any field the primary source does not have still fills in from the next source in order. DLsite, VNDB and Ryuugames can supply an overview when the catalog has one.
+- **Primary source**: by default, wLib picks fields in the order F95Zone, LewdCorner, DLsite, VNDB, Ryuugames, Steam, itch.io, Anime-Sharing. Click **Make primary** on another source to prefer its title, developer, cover, rating, engine, overview, original title and language. Any field the primary source does not have still fills in from the next source in order. DLsite, VNDB and Ryuugames can supply an overview when the catalog has one.
 - **Ignoring a catalog source**: sources matched automatically from the game catalog show **From catalog**. If a catalog match points to the wrong work, click **Ignore** to hide it and stop using its details. Ignored matches stay collapsed under **Ignored from catalog**, where you can click **Stop ignoring** to bring them back.
-- **Your LewdCorner thread and your own links**. In **Sources**, choose **Turn off** on the LewdCorner thread or on a DLsite, VNDB or Ryuugames link you added, to keep the link and stop using it for versions, details and downloads. Use **Turn on** or **Undo** to use it again. The F95Zone thread has no Turn off.
+- **Your LewdCorner thread and your own links**. In **Sources**, choose **Turn off** on the LewdCorner thread or on a DLsite, VNDB, Ryuugames, Steam, itch.io or Anime-Sharing link you added, to keep the link and stop using it for versions, details and downloads. Use **Turn on** or **Undo** to use it again. The F95Zone thread has no Turn off.
 - **Adding or removing a site link**. Open **Info**, add a known page under **Site links**, then choose **Save changes**. An F95Zone or LewdCorner URL fills its thread field. Use **Remove** next to a store link to delete it.
 - **Resetting a field**: values you type or clear yourself always win over sources. When an edited field differs from its source value, a **Reset** button appears next to that field; point at **Reset** to preview the source value, and click it to restore the source value.
-- **Site rating**: wLib shows the primary source's rating, or the next available rating in source order. DLsite and VNDB ratings use the same five-point scale as F95 and LewdCorner. The rating card on **Overview** names the source, such as **DLsite rating**. Site ratings are read-only.
+- **Site rating**: wLib shows the primary source's rating, or the next available rating in source order. DLsite, VNDB and Steam ratings use the same five-point scale as F95 and LewdCorner. A Steam rating is the percent of positive reviews divided by 20, so 90% is 4.5. The rating card on **Overview** names the source, such as **DLsite rating**. Site ratings are read-only.
 - **Undo**: changing the primary source, ignoring or restoring a catalog source, and resetting a field can each be undone from the toast or by pressing **Ctrl+Z**.
 - **Upgrading from an older version**: fields you cleared in an older version of wLib may fill in once from their source after you upgrade. If you clear a field again, wLib remembers your choice and keeps it empty.
 
 #### Tags
 
-A game gets the tags of all its sources: its F95Zone thread, its LewdCorner thread, its DLsite work and its VNDB entry. Ryuugames gives no tags.
+A game gets the tags of all its sources: its F95Zone thread, its LewdCorner thread, its DLsite work, its VNDB entry, its Steam game and its itch.io game. Ryuugames and Anime-Sharing give no tags.
 
 - wLib uses the F95Zone name when a tag of another site has the same meaning. For example, the LewdCorner tag "big-tits" becomes "big tits", and the DLsite genre "Cuckoldry (Netorare)" becomes "netorare".
 - A tag that two sites give shows one time.
-- A DLsite or VNDB tag without an F95Zone name keeps its English name, in lower case, for example "pure love" or "married heroine".
-- wLib reads these tags from the game catalog and from LewdCorner pages that it already reads. It sends no other requests for tags.
+- A DLsite, VNDB, Steam or itch.io tag without an F95Zone name keeps its English name, in lower case, for example "pure love" or "married heroine".
+- wLib reads these tags from the game catalog, from LewdCorner pages that it already reads, and from the VNDB and Steam reads of an update check. It sends no other requests for tags.
 - When a site changes its tags, the game's tags change with it. This occurs in the background, for example after a new catalog download.
 - **Your changes stay**: a tag that you remove stays removed, also when a site gives it again. A tag that you add stays, also when no site gives it.
 - When you ignore a source or remove its link, its tags go away. Tags that another site also gives, or that you added, stay.
 
-To stop these tags, turn off **Settings > Sources > Tags > Add tags from LC, DLsite and VNDB**. Then the game's tags come only from F95Zone and from you. If you turn the switch on again, the LewdCorner, DLsite and VNDB tags come back, also the ones that you removed before. Tags from F95Zone that you removed stay removed. The switch goes with your backups and sync.
+To stop these tags, turn off **Settings > Sources > Tags > Add tags from LC, DLsite, VNDB, Steam and itch.io**. Then the game's tags come only from F95Zone and from you. If you turn the switch on again, the tags of these sites come back, also the ones that you removed before. Tags from F95Zone that you removed stay removed. The switch goes with your backups and sync.
 
 #### When changes save
 

@@ -25,8 +25,8 @@ Click **Discover** in the sidebar.
 
 | Filter | What it does |
 |---|---|
-| **Sources** | The sites a game is on: F95Zone, LewdCorner, DLsite, VNDB and Ryuugames. Click a site to show only its games. Click it again to clear it. To hide a site's games, exclude it (see below). |
-| **Status** | Ongoing, Completed, On hold or Abandoned. The number next to each status counts the whole catalog, not the games that your other filters show. |
+| **Sources** | The sites a game is on: F95Zone, LewdCorner, DLsite, VNDB, Ryuugames, Steam, itch.io and Anime-Sharing. Click a site to show only its games. Click it again to clear it. To hide a site's games, exclude it (see below). |
+| **Status** | Ongoing, Completed, On hold or Abandoned. For a visual novel with no F95Zone or LewdCorner thread, the status comes from VNDB: finished is Completed and cancelled is Abandoned. The number next to each status counts the whole catalog, not the games that your other filters show. |
 | **F95 rating** | A minimum rating: **3.5 and up**, **4.0 and up** or **4.5 and up**. It uses the same number as the star on each card: the weighted rating, or the F95 rating when the number of reviews is not known yet. |
 | **Engine** | Ren'Py, RPGM, Unity and others. Click an engine to show only its games. You cannot exclude an engine. |
 | **Tags** | F95Zone and LewdCorner tags. Click a tag to require it. Click it again to clear it. Exclude a tag to hide the games with it. A game must have all required tags and no excluded tag. |
@@ -113,4 +113,10 @@ Some LewdCorner threads are for LC Plus members only. LC Plus is the paid LewdCo
 
 If a game does not load, the window tells you why, for example that the game is no longer in the catalog. Click **Try again**.
 
-DLsite, VNDB and Ryuugames games without an F95Zone or LewdCorner thread have no **Download** button. Add them to your wishlist, then get them from the store.
+DLsite, VNDB, Ryuugames, Steam, itch.io and Anime-Sharing games without an F95Zone or LewdCorner thread have no **Download** button. Add them to your wishlist, then get them from the store.
+
+### Steam, itch.io and Anime-Sharing
+
+- **Steam** shows the adult games on Steam, and the Steam games that other sites name. The card and the game window show the Steam title, developer, cover, description, rating and tags.
+- **itch.io** shows the games in itch.io's NSFW list, and the itch.io games that F95Zone or LewdCorner threads name.
+- **Anime-Sharing** shows release threads of Japanese adult games. A thread shows when the game is also on DLsite or FANZA. In **Found on**, click the Anime-Sharing row to open the thread in your browser, or copy its link. wLib never downloads from Anime-Sharing.

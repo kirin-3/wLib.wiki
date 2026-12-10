@@ -13,6 +13,8 @@ wLib checks your games for new versions. It can then download the new version an
 
 wLib checks F95Zone and any LewdCorner thread the game uses. If two sites give a version, wLib picks the higher one. When the versions cannot be ordered, the newer post wins. wLib also reads Ryuugames for games that use a Ryuugames link and no thread. This works with the catalog on or off. If Ryuugames cannot be reached, wLib uses the catalog version when the catalog is on.
 
+During a check, wLib also gets the newest title, cover, description, rating and tags of games with a VNDB or Steam link, and the status of VNDB games (finished or cancelled). This does not show updates. wLib reads each game's VNDB or Steam link at most once in 20 hours. For a game with no F95Zone or LewdCorner thread, the VNDB status sets **Completed** or **Abandoned**. To stop these requests, turn off VNDB or Steam in **Settings > Sources**.
+
 After a check, each game with a new version shows a green **Update** tag with the new version on its cover in the **Library** (and in the **Version** column in list view). Click the **Update** tag — or open the game's right-click / **Menu** actions and choose **Download update** — to start the download directly from the Library. To show only games with updates, click **Updates available** in the **Quick filters** of the filter pane.
 
 Use **Check updates** in the game window or **Re-check** in Updates to check one game. This also works for a Ryuugames-only game. The Updates menu opens or copies the page that supplied the version. Automatic checks skip games marked **Archived**.

@@ -2,7 +2,7 @@
 
 The wLib extension works in Chrome, Firefox and other Chromium browsers (Brave, Edge and more). It does these things:
 
-- Adds **Add to wLib**, **Wishlist** and **Open in wLib** buttons to F95Zone game threads.
+- Adds **Add to wLib**, **Wishlist** and **Open in wLib** buttons to F95Zone game threads, and to the game pages of the other sites that you turn on (see below).
 - Reads the download links in a thread for in-app update downloads.
 - Retries a request with your browser's sign-in when F95Zone blocks wLib with a challenge.
 - Reads your F95Zone **Watched** and **Bookmarked** lists for an import.
@@ -64,10 +64,13 @@ F95Zone works immediately. These sites are off until you turn them on:
 - DLsite
 - VNDB
 - Ryuugames
+- Steam (extension 1.3.0 and later)
 
 1. Click the wLib icon in the toolbar to open the extension settings. (Or right-click the icon. In Chrome, choose **Options**. In Firefox, choose **Manage Extension**, then **Preferences**.)
 2. Turn on the switches for the sites and downloads that you use.
 3. Click **Allow** when the browser asks for permission. It asks once for each site.
+
+On Steam, the buttons show only on a game's store page (`store.steampowered.com/app/...`), after the age check. Steam shows games with adult-only content only when you are signed in to Steam with mature content turned on. When the game catalog has the Steam game, wLib fills in **Add to wLib** from the catalog. Otherwise it uses the title, developer and cover of the page.
 
 ## Problems
 
