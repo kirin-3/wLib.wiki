@@ -63,6 +63,46 @@ When wLib installs an update of the game, it turns **all mods off** first. Then:
 - **Replaces N files that the update changed** shows when the update changed a game file that the mod replaces. Old versions of these files can break the game.
 - Click **Turn the same mods on** to turn on the mods that were on before. When a mod replaces changed files, wLib asks first.
 
+## Install recipes
+
+A recipe is a small file that lists the mod files of a game setup (for example "English translation + uncensor"), their checksums, and where each one goes. It holds no game or mod files. You download the files yourself, and wLib puts them in the right place in one step.
+
+The **Recipes** section is at the bottom of the **Mods** tab.
+
+![The Recipes section](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/recipes.png)
+
+*1: Import recipe. 2: Make a recipe. 3: Apply.*
+
+### Apply a recipe
+
+1. Click **Import recipe** and choose a `.wlib-recipe.json` file. The recipe is now in the list of every game.
+2. Click **Apply** next to the recipe. wLib checks the game:
+   - If the recipe was made for another game or another version, wLib warns you. Tick **Apply it anyway** to go on.
+   - If the recipe needs game files that are missing or different, it cannot be applied.
+3. For each file of the recipe, wLib looks in your browser downloads folder and wLib's download folders. A file with the same name, size and checksum is chosen for you. For a file that is not found, click **Open page** to download it, then **Choose file** (or **Choose folder**). A file with a different checksum is refused.
+4. Click **Continue**. The preview shows each mod of the recipe and the launch options the recipe suggests (for example the Japanese locale). Untick an option to skip it.
+5. Click **Apply recipe**. wLib adds the mods at the end of the list, in the recipe's order, and turns them on. If something fails, wLib removes the mods it added, and the game is as before.
+
+![Applying a recipe](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/recipe-apply.png)
+
+Mods from a recipe show **From recipe:** and the recipe name.
+
+### Make and share a recipe
+
+1. Add the mods to a game and check that the game works.
+2. Click **Make a recipe**, enter a name and notes, and tick the mods. To make sure the recipe is only used on the same game files, tick **Require the game files these mods replace**.
+3. Click **Export** next to the recipe and choose a folder. Share the `.wlib-recipe.json` file and say where to download each mod file.
+
+A mod added before this wLib version has no checksum. The recipe can then not check that file.
+
+**Delete** removes the recipe from wLib. The mods it added stay.
+
+### After a game update
+
+When a game update turns off mods from a recipe, the recipe shows **Check again**. It checks the recipe against the new version (version warning and the game files it needs). Then click **Turn the mods on again**.
+
+Recipes stay on this computer. They are not part of backup files or sync.
+
 ## If wLib stopped during a change
 
 If wLib or the computer stopped while mods were changing, wLib undoes the unfinished change at the next start. A message tells you which game it was. Click **Review mods** to open its **Mods** tab.

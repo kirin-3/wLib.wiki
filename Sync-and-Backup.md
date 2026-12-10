@@ -40,6 +40,8 @@ wLib finds the same game in your library by its F95 or LewdCorner thread, or by 
 
 A backup file works between Linux and Windows.
 
+**Launch commands in a backup.** The launch options section carries the launch commands of each game and the global launch commands. When an import brings in a command that is new or changed, wLib does not run it until you check it and click **Allow**. See [Launch commands](Launching-Games#launch-commands).
+
 The values that wLib reads from VNDB and Steam fill in the game's details, like catalog values, and backups and sync carry those details as before. The time of each read stays on this computer, so each computer reads VNDB and Steam on its own schedule. Steam, itch.io and Anime-Sharing links go into backups and sync as store links. An older wLib keeps these links. It shows an Anime-Sharing link as a plain link.
 
 ## Sync
@@ -63,16 +65,22 @@ Do the same on each computer.
 Sync includes:
 
 - game data, versions, play status, favorites, ratings and notes
+- series and positions
 - collections, playtime and journal sessions
 - general settings (including whether first-run setup is finished, so other computers skip the setup guide once you finish it; sync and imports never reset a finished setup state)
 
 Sync does not include:
 
-- file paths and launch options (they stay on each computer)
+- file paths and launch options, including launch commands and the EasyRPG Player choice (they stay on each computer)
+- install recipes
 - save backups, local covers and attached files
 - logins, passwords and file host accounts, including your DLsite sign-in and DLsite purchase list
 
 The [privacy policy](https://github.com/kirin-3/wLib/blob/master/PRIVACY.md) lists all of it.
+
+### Older wLib versions
+
+An older wLib does not know series. It keeps the games but does not show their series. When an older wLib writes the library, the series stay on the computers that have this version: a file without series does not change the series you have. A computer that joins sync at that moment gets the series after a computer with this version syncs again.
 
 ### Use one computer at a time
 

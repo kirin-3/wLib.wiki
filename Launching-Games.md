@@ -10,7 +10,8 @@ The **Launch** tab has these groups, from top to bottom:
 2. **Runtime**: the runtime mode and, for Wine and Proton games, the runner and the Wine prefix.
 3. **Isolation**: **Run in sandbox** and **No internet**.
 4. **Steam** and **Custom tools** (Linux).
-5. **Advanced** has GameMode, MangoHud, gamescope, Japanese locale, Display server, Xwayland fixes, and Cheat Engine.
+5. **Launch commands**: a command to run before the game starts and one to run after it closes.
+6. **Advanced** has GameMode, MangoHud, gamescope, Japanese locale, Display server, Xwayland fixes, and Cheat Engine.
 
 **Advanced** is closed by default. When one of its options is not at the default, **Advanced** opens by itself, and its title shows the changed options (for example "2 changed: MangoHud on, Japanese locale").
 
@@ -38,7 +39,7 @@ Set the **Runtime mode** on the **Launch** tab.
 | **RPGMaker Linux** | RPG Maker games, with the native Linux runner. |
 | **Custom Command** | Your own command. Use `%command%` for the path of the game file. |
 
-When the RPGMaker Linux runner is installed, **Auto Detect** uses it for RPG Maker XP, VX, VX Ace, MV and MZ games.
+When the RPGMaker Linux runner is installed, **Auto Detect** uses it for RPG Maker XP, VX, VX Ace, MV and MZ games. For RPG Maker 2000 and 2003 games, see [EasyRPG Player](#easyrpg-player-rpg-maker-2000-and-2003).
 
 ## Display server (Linux)
 
@@ -130,6 +131,39 @@ Turn them on in **Settings > Running games > Performance and scaling** for all g
 These tools are optional. Install them with your system's package manager. A tool that is not installed shows "Optional · not installed", and you cannot turn it on. The gamescope options show after gamescope is installed. Until then, **Settings** shows the install command.
 
 **Gamescope** can scale small games to your screen. Scaling needs **Fullscreen** or an **Output resolution**. When gamescope is on for a game, **Advanced** also shows the gamescope options for that game. Empty fields use the values from **Settings**.
+
+## EasyRPG Player (RPG Maker 2000 and 2003)
+
+[EasyRPG Player](https://easyrpg.org) plays RPG Maker 2000 and 2003 games (the games with `RPG_RT.exe`) without Wine.
+
+![Settings, EasyRPG Player](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/settings-easyrpg.png)
+
+1. Go to **Settings > Running games > EasyRPG Player**.
+2. Click **Install**. wLib downloads one tested version from easyrpg.org and checks it. If you installed EasyRPG Player yourself, wLib finds it, or you can set its path in **Player program**.
+3. Some games need the RTP (the shared RPG Maker files). Set **RPG Maker 2000 RTP folder** and **RPG Maker 2003 RTP folder** if your games need them. When the 2003 folder is empty, wLib looks for the RTP in your Wine prefix.
+
+**Linux:** **Auto Detect** then plays RPG Maker 2000 and 2003 games with EasyRPG Player. The **Runtime** group of the game's **Launch** tab says which runtime **Auto Detect** chose. If it uses Wine, it also says why (EasyRPG Player is not installed, the game uses DynRPG patches that EasyRPG cannot run, or the game has Wine settings). To choose for one game, set **EasyRPG Player** to **On** or **Off (use Wine / Proton)**. The sandbox, launch options and launch commands work with EasyRPG Player too.
+
+**Windows:** these games start `RPG_RT.exe` as before. To use EasyRPG Player for one game, turn on **Play with EasyRPG** on its **Launch** tab.
+
+Older wLib versions start these games through Wine.
+
+## Launch commands
+
+A launch command is a program that wLib runs before a game starts or after it closes. For example: mount a folder, start a translation tool, or back up saves.
+
+![The Launch tab, Launch commands](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/game-launch-commands.png)
+
+- Set commands for one game in **Launch commands** on its **Launch** tab: **Before launch** and **After exit**. They save when you leave the field.
+- Set commands for all games in **Settings > Running games > Launch commands**.
+- Order: before the game, the command from Settings runs first, then the game's command. After the game, the game's command runs first, then the one from Settings.
+- Write the command as you would in a terminal. A path with spaces needs quotes. `%game_dir%` is the game's folder and `%game_exe%` the file that starts. wLib also sets `WLIB_GAME_ID`, `WLIB_GAME_TITLE`, `WLIB_GAME_VERSION`, `WLIB_GAME_DIR`, `WLIB_GAME_EXE` and, after exit, `WLIB_PLAY_SECONDS`. To set a variable, put `NAME=value` first.
+- Commands run on your computer, not in the sandbox and not in Wine. There is no shell, so `|`, `&&` and `>` do not work: to use them, run a script.
+- A command can run for 5 minutes. Then wLib stops it.
+- If a **Before launch** command fails, the game does not start, and wLib shows the last lines of its output. If an **After exit** command fails, wLib only shows a message.
+- Launch commands also run when you start the game from Steam.
+
+**Commands from a backup.** When you import a backup with launch commands that are new or changed, wLib does not run them yet. When you click **Play**, wLib says so; click **Review commands** to open them. Read them and click **Allow** to run them or **Clear** to remove them. Commands are never synced, and the browser extension, the catalog, install recipes and imports from other apps never set them.
 
 ## Windows
 
