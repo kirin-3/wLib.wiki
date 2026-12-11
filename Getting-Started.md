@@ -103,7 +103,7 @@ Go to **Updates** and click **Check All Games**. See [[Updates and Downloads]].
 - **Recent activity**: puts the game with the newest activity first. Activity is when you added the game, played it, or installed it or an update, and when its thread got a new version (the release time). Edits such as ratings, tags or play status do not count.
 - **Updates**: a game with a new version shows a green **Update** tag with the new version on its cover. In list view the tag is in the **Version** column. Click the tag (or right-click the game / press **Menu** and choose **Download update**) to start downloading the update right from the Library. While a download is active, the tag shows its status and opens **Downloads**. The heading shows how many games and updates you have.
 - Right-click an installed game or press **Menu** on your controller to choose **Move…** or **Uninstall…**.
-- The same menu opens the game's primary page and offers a copy action beside it. For example, a DLsite game has **Open DLsite page** and **Copy DLsite page link**. The game window has the same open and copy actions. A copied link is how you open a thread in a private (incognito) browser window: wLib can only open links in a normal window.
+- The same menu opens the game's primary page and offers a copy action beside it. For example, a DLsite game has **Open DLsite page** and **Copy DLsite page link**. The game window opens the primary page from **Open F95 thread** (or the page's name) under the title; **Copy link** and the other thread are in its **⋯** (**More actions**) menu. A copied link is how you open a thread in a private (incognito) browser window: wLib can only open links in a normal window.
 - **Collections**: manual and smart groups of games that show as tabs above the library. Create manual collections from the **+** tab button or **Settings > Library > Collections**, where you can rename, reorder and remove both manual and smart collections. The **+** menu also has **Manage collections…**, which opens that Settings section. The open tab has a **⋯** button next to it: click it to **Rename** or **Delete** the collection (and **Edit rules** for a smart collection). You can also right-click a tab or press **Shift+F10** on it. **Unplayed update** and **New since finished** show games with new content.
 - **Series**: put the games of one series together, for example the parts of a saga. Open a game, go to the **Info** tab, and type a **Series** name (wLib suggests the names you already use) and a **Position** such as `1`, `2`, `Prequel` or `0.5`. The **Overview** tab then shows **In this series** with every game of the series in order; click one to open it. To set the series of many games at once, select them and choose **Set series…**. Sort by **Series** to see each series together and in order.
 - **Random game**: can't choose what to play? Click **Random** in the toolbar (in TV mode, press **Menu** and choose **Random game**). wLib picks one of the installed games that the library shows now, so your search, filters and collection tab decide the choice. Click **Play** to start it, **Details** to open it, or **Pick again**. wLib does not pick the same game twice until it has shown every game.
@@ -140,13 +140,18 @@ Click a game to open its window. It has these tabs:
 
 | Tab | What it has |
 |---|---|
-| **Overview** | Cover, sources, screenshots, status, rating and the Play button. |
+| **Overview** | Rating, playtime, the game description (**About this game**, four lines until **Show more**), sources, screenshots, status and the Play button. |
 | **Journal** | Playtime and your play sessions for each version. |
-| **Launch** | Executable and launch targets, runtime (Wine/Proton), sandbox, Steam, and **Advanced** options. See [[Launching Games]]. |
-| **Info** | Game details: title, developer, overview, original title, aliases, languages, engine and links. |
-| **Notes** | Your notes (Markdown) and attached PDF, TXT or MD files. |
+| **Launch** | What starts: executable and launch targets, command-line arguments, and **Integrations** (Steam, custom tools, launch commands). See [[Launching Games]]. |
+| **Compatibility** | How it runs: runtime mode, Wine / Proton runner and prefix, sandbox, **No internet**, and **Advanced** options. See [[Launching Games]]. |
+| **Info** | Game details: title, developer, overview, original title, aliases, languages, engine and cover. **Links** at the end holds the F95Zone and LewdCorner thread URLs, other site pages and developer links. |
+| **Notes** | Your notes (Markdown), **Guides** (links to walkthroughs and other help pages) and attached PDF, TXT or MD files. |
 | **Saves** | Save backups, for all games. For supported engines, the tab is named **Saves & tools** and also has the save editor and engine tools. See [[Saves and Game Tools]]. |
 | **Mods** | Mods, patches and translations of an installed game. Turn each one on or off. See [[Game Mods]]. |
+
+When you scroll down in a tab, the top of the window gets smaller: it shows a small cover, the title and the play status, and the tabs stay at the top. Click the title, or scroll back to the top, to see the full top again. **Favorite**, **More actions** and **Close** stay in the top-right corner.
+
+Under the title are the play status and **Open F95 thread** (or the primary page of the game). The **⋯** (**More actions**) menu has **Check for updates**, **Copy link** for each thread, and **Open** for the other thread. Then, below a line, are **Move…**, **Uninstall…** and **Remove from library** (the last two in red). The result of **Check for updates** shows under the title for a few seconds.
 
 #### Sources and fields
 
@@ -159,9 +164,9 @@ The **Sources** section on the **Overview** tab lists every site that gives the 
 - **Primary source**: by default, wLib picks fields in the order F95Zone, LewdCorner, DLsite, VNDB, Ryuugames, Steam, itch.io, Anime-Sharing. Click **Make primary** on another source to prefer its title, developer, cover, rating, engine, overview, original title and language. Any field the primary source does not have still fills in from the next source in order. DLsite, VNDB and Ryuugames can supply an overview when the catalog has one.
 - **Ignoring a catalog source**: sources matched automatically from the game catalog show **From catalog**. If a catalog match points to the wrong work, click **Ignore** to hide it and stop using its details. Ignored matches stay collapsed under **Ignored from catalog**, where you can click **Stop ignoring** to bring them back.
 - **Your LewdCorner thread and your own links**. In **Sources**, choose **Turn off** on the LewdCorner thread or on a DLsite, VNDB, Ryuugames, Steam, itch.io or Anime-Sharing link you added, to keep the link and stop using it for versions, details and downloads. Use **Turn on** or **Undo** to use it again. The F95Zone thread has no Turn off.
-- **Adding or removing a site link**. Open **Info**, add a known page under **Site links**, then choose **Save changes**. An F95Zone or LewdCorner URL fills its thread field. Use **Remove** next to a store link to delete it.
+- **Adding or removing a site link**. Open **Info**, go to **Links**, type a known page under **Other site pages**, then choose **Add link**. The link saves at once. An F95Zone or LewdCorner URL fills its thread field. Use **Remove** next to a store link to delete it.
 - **Resetting a field**: values you type or clear yourself always win over sources. When an edited field differs from its source value, a **Reset** button appears next to that field; point at **Reset** to preview the source value, and click it to restore the source value.
-- **Site rating**: wLib shows the primary source's rating, or the next available rating in source order. DLsite, VNDB and Steam ratings use the same five-point scale as F95 and LewdCorner. A Steam rating is the percent of positive reviews divided by 20, so 90% is 4.5. The rating card on **Overview** names the source, such as **DLsite rating**. Site ratings are read-only.
+- **Site rating**: wLib shows the primary source's rating, or the next available rating in source order. DLsite, VNDB and Steam ratings use the same five-point scale as F95 and LewdCorner. A Steam rating is the percent of positive reviews divided by 20, so 90% is 4.5. The rating card on **Overview** names the source, such as **DLsite rating**, and shows the review count under the score. The source row that gives this rating does not show it again; the other rows show their own ratings. Site ratings are read-only.
 - **Undo**: changing the primary source, ignoring or restoring a catalog source, and resetting a field can each be undone from the toast or by pressing **Ctrl+Z**.
 - **Upgrading from an older version**: fields you cleared in an older version of wLib may fill in once from their source after you upgrade. If you clear a field again, wLib remembers your choice and keeps it empty.
 
@@ -181,11 +186,16 @@ To stop these tags, turn off **Settings > Sources > Tags > Add tags from LC, DLs
 
 #### When changes save
 
-- **Save at once**: play status, favorite, your ratings and tags. You see **Saved** next to the ratings or tags after a change.
-- **Save with Save changes**: the fields in **Launch**, **Info** and **Notes** (notes text and links), and collections. A dot on a tab shows that it has unsaved changes. The text next to **Save changes** names those tabs.
-- **Apply at once**: extra launch targets, **Show in Steam** and **Custom tools** in **Launch**, attachments in **Notes**, and everything in **Saves** (or **Saves & tools**).
+Every change in the game window saves on its own. There is no **Save changes** button.
 
-If you close the window, open another game, or choose **Move**, **Uninstall** or **Remove from library** with unsaved changes, wLib asks before it discards them.
+- **Text fields** (for example **Title**, **Executable path** or the notes) save when you leave the field or press **Enter**. Press **Ctrl+S** to save all open fields at once. The window stays open, and a message tells you if all changes are saved.
+- **Switches, lists and buttons** (for example **Run in sandbox**, **Runtime mode**, ratings, tags, collections and links) save as soon as you change them.
+- **Saving…** and then **Saved** show next to the field name. If a save fails, **Not saved** and the reason show below the field. A switch or list goes back to its saved value.
+- A value that is not valid (for example an empty **Title** or a LewdCorner URL that is not a thread) is not saved. The problem shows below the field.
+
+When you close the window, open another game, or go to another page, wLib first saves the field that you are still typing in. It asks only when a field is not valid or could not be saved. The question names the field. Choose **Keep editing** to fix it, or **Close without saving** to close without that change.
+
+**Uninstall…** and **Move…** in the **⋯** menu open their dialog above the game window. **Cancel** takes you back to the game window. After you confirm **Uninstall**, the game window closes. After you start a move, the game window stays open; the file fields are read-only until the move ends.
 
 ## Keyboard shortcuts
 
@@ -196,7 +206,9 @@ If you close the window, open another game, or choose **Move**, **Uninstall** or
 | **Enter** | Open the focused game |
 | **Shift+F10** | Game actions menu |
 | **Esc** | Close a window or menu |
-| **Ctrl+S** | Save your changes in the RPG Maker save editor |
+| **Ctrl+S** | In the game window: save your changes now (the window stays open). In the RPG Maker save editor: save your changes. |
+
+In the game window, the keyboard focus starts on the selected tab. Use **←** and **→** to go to another tab, **Tab** to go into the tab, and **Shift+Tab** to go to the buttons at the top (favorite, **⋯** and close).
 
 ## Choose your sites
 

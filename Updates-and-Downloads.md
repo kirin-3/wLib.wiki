@@ -17,7 +17,7 @@ During a check, wLib also gets the newest title, cover, description, rating and 
 
 After a check, each game with a new version shows a green **Update** tag with the new version on its cover in the **Library** (and in the **Version** column in list view). Click the **Update** tag — or open the game's right-click / **Menu** actions and choose **Download update** — to start the download directly from the Library. To show only games with updates, click **Updates available** in the **Quick filters** of the filter pane.
 
-Use **Check updates** in the game window or **Re-check** in Updates to check one game. This also works for a Ryuugames-only game. The Updates menu opens or copies the page that supplied the version. Automatic checks skip games marked **Archived**.
+Use **Check for updates** in the **⋯** (**More actions**) menu of the game window or **Re-check** in Updates to check one game. In the game window, the result shows under the title. This also works for a Ryuugames-only game. The Updates menu opens or copies the page that supplied the version. Automatic checks skip games marked **Archived**.
 
 ### Automatic checks and notifications
 
@@ -85,7 +85,7 @@ The card shows **Latest release** (it opens the release page) when:
 
 ## Download an update
 
-You can start **Download update** from the green **Update** tag or the right-click / **Menu** actions in the **Library**, from a row on the **Updates** page, or from the game window. **Download update** needs the [[Browser Extension]]. The extension reads the links in the thread, and wLib chooses a build for your system. wLib can download from MEGA, Pixeldrain and Buzzheavier. For mirrors such as Gofile and MediaFire, choose **Open in browser**.
+You can start **Download update** from the green **Update** tag or the right-click / **Menu** actions in the **Library**, from a row on the **Updates** page, or from the green button next to **Play** at the bottom of the game window (your saves are kept). **Download update** needs the [[Browser Extension]]. The extension reads the links in the thread, and wLib chooses a build for your system. wLib can download from MEGA, Pixeldrain and Buzzheavier. For mirrors such as Gofile and MediaFire, choose **Open in browser**.
 
 For an F95Zone mirror that uses F95's download page, press **Continue** in the browser window that opens and complete any check. For in-app downloads, the extension closes the window after the hand-off and wLib transfers the file.
 
@@ -180,7 +180,7 @@ If a game is running, wLib waits. It tells you to close the game before it insta
 You can install a new game or an update from an archive that you downloaded yourself.
 
 - New game: click the arrow next to **Add game** on the **Library** page, then choose **Install from archive**.
-- Update: open the game and choose **Install update**.
+- Update: open the game and choose **Install update** next to **Play** (or in the arrow menu next to **Download update**).
 
 Supported formats:
 

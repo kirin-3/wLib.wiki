@@ -8,7 +8,7 @@ wLib can add itself and your games to Steam as non-Steam shortcuts. Go to **Sett
 - **Games in Steam**:
   - **Off**
   - **All installed games**
-  - **Only marked games**: mark a game with **Show in Steam** on its **Launch** tab.
+  - **Only marked games**: mark a game with **Show in Steam** in **Launch > Integrations** of its window.
 - **Add wLib to Steam**: adds wLib itself.
 
 wLib applies the changes after Steam closes.
@@ -27,6 +27,16 @@ After the install, add wLib to Steam (see above). You can then start wLib in Gam
 
 You can use a gamepad in all of wLib, also in dialogs, menus and **Settings**. Button hints show on the screen.
 
+In the game window:
+
+| Button | Action |
+|---|---|
+| **A** | Select |
+| **B** | Back: close a menu, then the game window |
+| **X** | Play |
+| **Y** | Open the **⋯** menu (Check for updates, Move, Uninstall and links) |
+| **LB** / **RB** | Previous or next tab |
+
 ## TV mode
 
 TV mode makes the controls larger and collapses the sidebar. It is for a TV or the Steam Deck. Go to **Settings > Appearance > TV mode**:
@@ -34,7 +44,7 @@ TV mode makes the controls larger and collapses the sidebar. It is for a TV or t
 - **Auto**: TV mode turns on by itself in Steam Gaming Mode.
 - **On** or **Off**.
 
-While TV mode is on, it uses 150% interface scale in place of the **Interface scale** setting. **Text size** still applies. In **Auto**, Settings tells you if TV mode is on now. This setting stays on this device only.
+While TV mode is on, it uses 150% interface scale in place of the **Interface scale** setting. The game window fills the screen, so the tabs have more room. **Text size** still applies. In **Auto**, Settings tells you if TV mode is on now. This setting stays on this device only.
 
 ![Settings, Appearance](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/settings-appearance.png)
 

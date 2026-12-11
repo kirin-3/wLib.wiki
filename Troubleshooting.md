@@ -28,17 +28,17 @@ Keep the extension installed and sign in to F95Zone in that browser. The extensi
 
 **A Windows game shows a black screen on Linux.**
 - Try Proton instead of Wine.
-- Install the game's runtimes. Go to **Settings > Running games > Game engine tools**, or use **Winetricks** on the **Launch** tab.
+- Install the game's runtimes. Go to **Settings > Running games > Game engine tools**, or use **Winetricks** on the **Compatibility** tab.
 - For RPG Maker and Unity games, install **RPGMaker / Unity Fix (Winetricks)**.
 
 **A game crashes or freezes at start on Wayland.**
-Turn on **Run in Wayland compatibility mode** in **Advanced** on the **Launch** tab.
+Turn on **Xwayland fixes** in **Advanced** on the **Compatibility** tab.
 
 **A game with the sandbox on does not start.**
 The sandbox tool is missing. Go to **Settings > Running games > Sandbox** and install it, then click **Recheck**.
 
 **A Japanese game shows broken text.**
-Turn on **Run with Japanese locale** in **Advanced** on the **Launch** tab. On Windows, set up Locale Emulator in **Settings > Running games > Japanese locale**.
+Turn on **Run with Japanese locale** in **Advanced** on the **Compatibility** tab. On Windows, set up Locale Emulator in **Settings > Running games > Japanese locale**.
 
 **An HTML game does not play its videos.**
 The built-in player cannot play H.264, H.265 or AAC. Install `ffmpeg` and let wLib convert the videos, or open the game in your browser.

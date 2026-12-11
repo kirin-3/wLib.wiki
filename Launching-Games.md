@@ -2,20 +2,22 @@
 
 Click **Play** to start a game. wLib records your playtime while the game runs. While running, **Play** changes to a red **Stop** button and asks for confirmation before stopping the game so unsaved progress is not lost by mistake.
 
-You set the launch options for each game on the **Launch** tab of its window. Global defaults are in **Settings**.
+You set the launch options for each game on two tabs of its window. Global defaults are in **Settings**.
 
-The **Launch** tab has these groups, from top to bottom:
+The **Launch** tab tells what starts:
 
-1. **Executable and launch targets**: the file that **Play** starts, more executables, and command-line arguments.
-2. **Runtime**: the runtime mode and, for Wine and Proton games, the runner and the Wine prefix.
-3. **Isolation**: **Run in sandbox** and **No internet**.
-4. **Steam** and **Custom tools** (Linux).
-5. **Launch commands**: a command to run before the game starts and one to run after it closes.
-6. **Advanced** has GameMode, MangoHud, gamescope, Japanese locale, Display server, Xwayland fixes, and Cheat Engine.
+1. **Executable and launch targets**: the file that **Play** starts, more executables, and command-line arguments. HTML games also have **Opens in** here.
+2. **Integrations** (closed by default): **Steam** and **Custom tools** (Linux), and **Launch commands** (a command to run before the game starts and one to run after it closes). Its title shows what is set, for example "Shown in Steam · Before launch command", or "Nothing set".
+
+The **Compatibility** tab tells how it runs:
+
+1. **Runtime**: the runtime mode and, for Wine and Proton games, the runner and the Wine prefix. The runner and the prefix show only when the game runs through Wine or Proton.
+2. **Isolation**: **Run in sandbox** and **No internet**.
+3. **Advanced** has GameMode, MangoHud, gamescope, Japanese locale, Display server, Xwayland fixes, and Cheat Engine.
 
 **Advanced** is closed by default. When one of its options is not at the default, **Advanced** opens by itself, and its title shows the changed options (for example "2 changed: MangoHud on, Japanese locale").
 
-Launch targets, **Show in Steam** and **Custom tools** are saved immediately. These groups show "Saved as you change it". All other options are saved when you click **Save changes**.
+Each group has a **Help** link to its part of this page. Each option saves on its own: a switch or list when you change it, a text field (such as **Executable path** or **Command-line arguments**) when you leave the field or press **Enter**. **Saved** shows next to the option name. If a save fails, the reason shows below the option.
 
 ## Executables
 
@@ -25,9 +27,9 @@ wLib detects these engines: Ren'Py, Unity, Unreal, Godot, RPG Maker (XP to MZ), 
 
 ## Launch modes (Linux)
 
-Set the **Runtime mode** on the **Launch** tab.
+Set the **Runtime mode** on the **Compatibility** tab.
 
-![The Launch tab, Runtime mode](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/game-launch-runtime.png)
+![The Compatibility tab, Runtime mode](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/game-launch-runtime.png)
 
 *1: Runtime mode.*
 
@@ -43,7 +45,7 @@ When the RPGMaker Linux runner is installed, **Auto Detect** uses it for RPG Mak
 
 ## Display server (Linux)
 
-Go to **Settings > Running games > Display** to choose the default for this device. To override it for one game, open **Launch > Advanced > Display server**. **Default** follows Settings and shows the current choice in parentheses.
+Go to **Settings > Running games > Display** to choose the default for this device. To override it for one game, open **Compatibility > Advanced > Display server**. **Default** follows Settings and shows the current choice in parentheses.
 
 | Choice | What happens |
 |---|---|
@@ -51,9 +53,9 @@ Go to **Settings > Running games > Display** to choose the default for this devi
 | **X11** | The game uses X11, through Xwayland on a Wayland desktop. Pick this if your upscaler can only capture X11 windows. |
 | **Wayland** | The game prefers native Wayland and falls back to X11 where the runtime needs it. Without a Wayland session, the runtime makes its usual choice. |
 
-Gamescope and Steam Gaming Mode decide the display for their launches. The Launch tab shows a note under **Display server** in either case. The global setting belongs to this device. Per-game choices travel with library backups and sync.
+Gamescope and Steam Gaming Mode decide the display for their launches. The Compatibility tab shows a note under **Display server** in either case. The global setting belongs to this device. Per-game choices travel with library backups and sync.
 
-**Xwayland fixes** can help if a game crashes, freezes, or stutters on Xwayland. The switch keeps the value of the old **Run in Wayland compatibility mode** setting.
+**Xwayland fixes** can help if a game crashes, freezes, or stutters on Xwayland (Xwayland runs X11 games on a Wayland desktop). The switch keeps the value of the old **Run in Wayland compatibility mode** setting.
 
 ## Wine and Proton (Linux)
 
@@ -92,13 +94,13 @@ If you use Wine, umu-launcher is optional. The downloads keep running when you l
 
 ### Per-game settings
 
-In the **Runtime** group of the **Launch** tab:
+In the **Runtime** group of the **Compatibility** tab:
 
 - **Runner (Wine / Proton)**: use a different Wine or Proton for this game.
 - **Use custom Wine prefix**: give this game its own prefix, apart from the default prefix.
-- **Winecfg**, **Winetricks** and **Install RTPs to this prefix**: for this game's prefix. They show when **Use custom Wine prefix** is on.
+- **Winecfg**, **Winetricks** and **Install RPG Maker runtime files (RTP)**: for this game's prefix. They show when **Use custom Wine prefix** is on. The RTP button shows only for RPG Maker games.
 
-In the **Advanced** group of the **Launch** tab:
+In the **Advanced** group of the **Compatibility** tab:
 
 - **Auto-Launch & Inject Cheat Engine**: starts Cheat Engine (Lunar Engine) with the game.
 - **Run with Japanese locale**: for games that need a Japanese system locale.
@@ -123,7 +125,7 @@ wLib also fixes some common black screens in RPG Maker and NW.js games automatic
 
 ## GameMode, MangoHud and gamescope (Linux)
 
-Turn them on in **Settings > Running games > Performance and scaling** for all games. In the **Advanced** group of the **Launch** tab, you can set each tool to on, off or the default for one game.
+Turn them on in **Settings > Running games > Performance and scaling** for all games. In the **Advanced** group of the **Compatibility** tab, you can set each tool to on, off or the default for one game.
 
 - **GameMode** asks your computer to run at full speed while a game plays.
 - **MangoHud** shows FPS, CPU and GPU use over the game.
@@ -142,9 +144,9 @@ These tools are optional. Install them with your system's package manager. A too
 2. Click **Install**. wLib downloads one tested version from easyrpg.org and checks it. If you installed EasyRPG Player yourself, wLib finds it, or you can set its path in **Player program**.
 3. Some games need the RTP (the shared RPG Maker files). Set **RPG Maker 2000 RTP folder** and **RPG Maker 2003 RTP folder** if your games need them. When the 2003 folder is empty, wLib looks for the RTP in your Wine prefix.
 
-**Linux:** **Auto Detect** then plays RPG Maker 2000 and 2003 games with EasyRPG Player. The **Runtime** group of the game's **Launch** tab says which runtime **Auto Detect** chose. If it uses Wine, it also says why (EasyRPG Player is not installed, the game uses DynRPG patches that EasyRPG cannot run, or the game has Wine settings). To choose for one game, set **EasyRPG Player** to **On** or **Off (use Wine / Proton)**. The sandbox, launch options and launch commands work with EasyRPG Player too.
+**Linux:** **Auto Detect** then plays RPG Maker 2000 and 2003 games with EasyRPG Player. The **Runtime** group of the game's **Compatibility** tab says which runtime **Auto Detect** chose. If it uses Wine, it also says why (EasyRPG Player is not installed, the game uses DynRPG patches that EasyRPG cannot run, or the game has Wine settings). To choose for one game, set **EasyRPG Player** to **On** or **Off (use Wine / Proton)**. The sandbox, launch options and launch commands work with EasyRPG Player too.
 
-**Windows:** these games start `RPG_RT.exe` as before. To use EasyRPG Player for one game, turn on **Play with EasyRPG** on its **Launch** tab.
+**Windows:** these games start `RPG_RT.exe` as before. To use EasyRPG Player for one game, turn on **Play with EasyRPG** on its **Compatibility** tab.
 
 Older wLib versions start these games through Wine.
 
@@ -154,7 +156,7 @@ A launch command is a program that wLib runs before a game starts or after it cl
 
 ![The Launch tab, Launch commands](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/game-launch-commands.png)
 
-- Set commands for one game in **Launch commands** on its **Launch** tab: **Before launch** and **After exit**. They save when you leave the field.
+- Set commands for one game in **Launch > Integrations > Launch commands**: **Before launch** and **After exit**. They save when you leave the field.
 - Set commands for all games in **Settings > Running games > Launch commands**.
 - Order: before the game, the command from Settings runs first, then the game's command. After the game, the game's command runs first, then the one from Settings.
 - Write the command as you would in a terminal. A path with spaces needs quotes. `%game_dir%` is the game's folder and `%game_exe%` the file that starts. wLib also sets `WLIB_GAME_ID`, `WLIB_GAME_TITLE`, `WLIB_GAME_VERSION`, `WLIB_GAME_DIR`, `WLIB_GAME_EXE` and, after exit, `WLIB_PLAY_SECONDS`. To set a variable, put `NAME=value` first.
@@ -163,21 +165,21 @@ A launch command is a program that wLib runs before a game starts or after it cl
 - If a **Before launch** command fails, the game does not start, and wLib shows the last lines of its output. If an **After exit** command fails, wLib only shows a message.
 - Launch commands also run when you start the game from Steam.
 
-**Commands from a backup.** When you import a backup with launch commands that are new or changed, wLib does not run them yet. When you click **Play**, wLib says so; click **Review commands** to open them. Read them and click **Allow** to run them or **Clear** to remove them. Commands are never synced, and the browser extension, the catalog, install recipes and imports from other apps never set them.
+**Commands from a backup.** When you import a backup with launch commands that are new or changed, wLib does not run them yet. When you click **Play**, wLib says so; click **Review commands** to open them (the **Launch** tab opens with **Integrations** open). Read them and click **Allow** to run them or **Clear** to remove them. Commands are never synced, and the browser extension, the catalog, install recipes and imports from other apps never set them.
 
 ## Windows
 
 - `.exe`, `.bat` and `.cmd` files run directly.
 - `.jar` games run through Java.
-- **Run with Japanese locale** (in **Advanced** on the **Launch** tab) uses Locale Emulator. Set it up in **Settings > Running games > Japanese locale**.
+- **Run with Japanese locale** (in **Advanced** on the **Compatibility** tab) uses Locale Emulator. Set it up in **Settings > Running games > Japanese locale**.
 
 ## Sandbox
 
-**Run in sandbox** (in the **Isolation** group of the **Launch** tab) runs the game in an isolated environment:
+**Run in sandbox** (in the **Isolation** group of the **Compatibility** tab) runs the game in an isolated environment:
 
-![The Launch tab](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/game-launch.png)
+![The Compatibility tab](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/game-launch.png)
 
-*1: Run in sandbox. 2: No internet. 3: Show in Steam.*
+*1: Run in sandbox. 2: No internet. (**Show in Steam** is in **Launch > Integrations**.)*
 
 - **Linux:** bubblewrap
 - **Windows:** Sandboxie-Plus
@@ -200,19 +202,19 @@ Notes:
 
 ## No internet
 
-**No internet** (in the **Isolation** group of the **Launch** tab) blocks the network for one game. It works on Linux and Windows. On Windows, it needs **Run in sandbox**.
+**No internet** (in the **Isolation** group of the **Compatibility** tab) blocks the network for one game. It works on Linux and Windows. On Windows, it needs **Run in sandbox**.
 
 ## HTML and Flash games
 
 wLib plays HTML and Flash (`.swf`) games in its own player window. Flash runs through Ruffle. The player gives you playtime, **Stop**, sandbox and **No internet**. Each game keeps its own saves.
 
-- To open HTML games in your browser instead, turn off **Play HTML games in the built-in player** in **Settings > Running games > HTML and Flash games**. Each game can override this with **Opens in** in the **Runtime** group of the **Launch** tab.
+- To open HTML games in your browser instead, turn off **Play HTML games in the built-in player** in **Settings > Running games > HTML and Flash games**. Each game can override this with **Opens in** on the **Launch** tab.
 - **F12** opens DevTools. If a game uses F12, turn off **Web player DevTools (F12)** in **Settings > Advanced**.
 - The player cannot play some videos (H.264, H.265, AAC). wLib warns you and can convert the videos with `ffmpeg`.
 
 ## Custom tools
 
-Add your own tools in **Settings > Running games > Custom tools**. You can then open them from the menu of a running game. To show or hide a tool for one game, use **Custom tools** on the **Launch** tab of that game.
+Add your own tools in **Settings > Running games > Custom tools**. You can then open them from the menu of a running game. To show or hide a tool for one game, use **Custom tools** in **Launch > Integrations** of that game.
 
 ## Debug logging
 

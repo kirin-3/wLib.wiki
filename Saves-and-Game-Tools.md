@@ -4,13 +4,13 @@ Open a game and go to the **Saves** tab. All games have this tab. It shows the s
 
 For engines that wLib supports, the tab is named **Saves & tools**. It also shows the save editor (RPG Maker), below the save backups, and the game tools for the engine, below **Game tools**.
 
-Changes on this tab apply immediately. They do not wait for **Save changes**.
+Changes on this tab apply immediately.
 
 ![The Tools tab of an RPG Maker MZ game](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/game-tools.png)
 
 ## Save backups
 
-wLib finds the saves folder of the game. If it cannot find the folder, click **Choose folder…**.
+wLib finds the saves folder of the game. If it cannot find the folder, click **Choose folder…**. wLib does not use the game's own folder by itself, because it can hold other files too. If your saves are there, click **Use this** next to it.
 
 - **Backup**: makes a backup of the saves now.
 - **Import…**: adds saves from a different folder to the current saves.
@@ -75,7 +75,7 @@ wLib offers two plugin packs. It downloads them from the authors' GitHub release
 How to use it:
 
 1. Open the **Saves & tools** tab of a Windows Unity game. The first time, wLib scans the game files. The scan reads files only and does not change them. You can click **Cancel**, and **Scan again** later.
-2. Read the scan result. wLib marks one pack **Most likely** and shows why, for example "IL2CPP" or "Found `FX/Censor`".
+2. Read the scan result. wLib marks one pack **Most likely** and shows why, for example "IL2CPP: the game code is compiled to native code" or "Found `FX/Censor`".
    - "No mosaic names were found": the mosaic is probably in the images, and a plugin is not likely to help. You can still try.
    - "N bundles could not be read": the game encrypts some files, so the prediction uses only the files and code that wLib can read.
 3. Click **Install** on a pack. If BepInEx is not installed, wLib installs it first.
