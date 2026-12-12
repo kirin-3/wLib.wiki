@@ -18,13 +18,11 @@ Checked on 2026-12-12 for wLib 1.2.0 and F95zone Library 1.9.17. If something he
 - A **Mods** tab with the game's mods from F95's mod forums, and an update that can wait until your mods support the new version
 - Download numbers from F95, and alerts when a game's download links change but its version stays the same
 - "Since you last played": the changelogs of the versions you missed, and a warning when a changelog says old saves won't work
-- A button on F95 game threads that opens the game in the app
 - PIN lock, with the library encrypted on your PC and the key in the system password store
 - Private mode, a quick hide key, and (Windows) hiding the app in screen sharing
 - A virus scan of new games and versions with Windows Defender or ClamAV before you play
-- A log of every request the app sent, kept for 7 days
 - A Ren'Py save editor, a values panel in Ren'Py games, and Ren'Py switches (skip unread text, rollback with the mouse wheel, developer menu, quick save and load keys)
-- A cheat menu, game speed and fast text for RPG Maker MV/MZ games
+- A cheat menu (F7), game speed and fast text built into RPG Maker MV/MZ games, with no extra tool (wLib has Cheat Engine on Linux and save editors)
 - A screenshot key with a gallery on each game's page
 - Keeping older versions of a game, and removing them after the new version started twice
 - 11 interface languages
@@ -134,7 +132,7 @@ Checked on 2026-12-12 for wLib 1.2.0 and F95zone Library 1.9.17. If something he
 | RPG Maker decryption | ✅ MV/MZ (+ XP/VX/VX Ace archive extraction) | ❌ |
 | RPG Maker plugin manager | ✅ MV/MZ: plugins on or off, backup and one-click restore, checks for missing files and duplicates; MZ dependency and load-order checks | ❌ (adds its own cheat plugin) |
 | Save editor | ✅ RPG Maker MV/MZ and XP/VX/VX Ace: gold, items, actors, switches, variables, raw save data; backup before each change | ✅ Ren'Py and RPG Maker MV/MZ, with a backup before each change; values panel in Ren'Py games |
-| In-game cheats | ⚠️ Cheat Engine (Lunar Engine) | ✅ RPG Maker MV/MZ cheat menu (F7), game speed, fast text, test mode |
+| In-game cheats | ⚠️ Cheat Engine (Lunar Engine) for Wine and Proton games on Linux | ✅ RPG Maker MV/MZ cheat menu (F7), game speed, fast text, test mode |
 | Unity BepInEx | ✅ installer (+ best-effort decensor packs) | ❌ |
 | Mod recipes / universal mods | ⚠️ install recipes for one game: mod files, checksums and where they go; share one and apply it in one step. No universal mods | ❌ |
 | Machine translation | ❌ | ❌ |
@@ -165,7 +163,6 @@ Checked on 2026-12-12 for wLib 1.2.0 and F95zone Library 1.9.17. If something he
 | Private mode | ❌ | ✅ records no play time and no recently played |
 | Quick hide key | ❌ | ✅ (+ minimizes the game on Windows) |
 | Hide in screen sharing | ❌ | ✅ Windows only |
-| Request log | ❌ | ✅ every request the app sent, kept 7 days |
 
 ## Data and integration
 
@@ -174,8 +171,8 @@ Checked on 2026-12-12 for wLib 1.2.0 and F95zone Library 1.9.17. If something he
 | Import from other apps | F95Checker, Atlas, XLibrary, f69, Game-List, Playnite | F95Checker, XLibrary, wLib (encrypted exports too), CSV |
 | Export / backup | ✅ JSON, optional passphrase | ✅ JSON: games, lists, shelves, notes and play time |
 | Cloud sync | ✅ folder, Dropbox, Google Drive (encrypted) | ❌ (play time adds up across PCs through your F95 account) |
-| Browser extension | ✅ Chrome, Firefox (F95, LewdCorner, DLsite, VNDB, Ryuugames, Steam) | ❌ (F95 game threads have a button that opens the game in the app) |
-| Diagnostics page / logs | ✅ | ⚠️ copy details for support, request log, and a start log for Wine and Proton |
+| Browser extension | ✅ Chrome, Firefox (F95, LewdCorner, DLsite, VNDB, Ryuugames, Steam) | ❌ |
+| Diagnostics page / logs | ✅ | ⚠️ copy details for support, and a start log for Wine and Proton |
 
 \* Tested on 2026-11-16 on a Windows 11 VM (2 CPU cores, 12 GB RAM) with an empty library, using wLib 0.4.7. The app ran for a 90-second warm-up, then 4 minutes of samples every 5 seconds. RAM is the median private bytes of the app and all its child processes. F95zone Library was not part of this test.
 
