@@ -64,7 +64,7 @@ F95Zone works immediately. These sites are off until you turn them on:
 - DLsite
 - VNDB
 - Ryuugames
-- Steam (extension 1.3.0 and later)
+- Steam (extension 1.3.1 and later)
 
 1. Click the wLib icon in the toolbar to open the extension settings. (Or right-click the icon. In Chrome, choose **Options**. In Firefox, choose **Manage Extension**, then **Preferences**.)
 2. Turn on the switches for the sites and downloads that you use.
@@ -76,7 +76,7 @@ On Steam, the buttons show only on a game's store page (`store.steampowered.com/
 
 **The buttons do not show on F95Zone.** Make sure that wLib is running. Go to **Extension** in wLib and look at **Local Service Status**. Click **Refresh**.
 
-**The extension says that wLib is out of date.** Update wLib. See [[Installing]].
+**The extension says that wLib is out of date.** Update wLib. Extension 1.3.1 and later need wLib 1.2.0 or later. See [[Installing]].
 
 **Downloads or LewdCorner Plus games do not work.** Sign in to F95Zone or LewdCorner in the same browser as the extension.
 

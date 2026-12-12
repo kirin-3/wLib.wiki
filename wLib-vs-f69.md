@@ -2,7 +2,7 @@
 
 f69 is an open-source (MIT) native app (Zig, SDL3) for Linux and Windows. It is in alpha.
 
-Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for f69 0.15.24, read from each app's source. If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).
+Checked on 2026-12-12 for wLib 1.2.0, and on 2026-11-23 for f69 0.15.24, read from each app's source. If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).
 
 ✅ supported · ⚠️ partial or limited · ❌ not found in the source
 
@@ -15,7 +15,7 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for f69 0.15.24, read fr
 - Sign in to F95Zone in the app (password, 2FA code or browser cookie)
 - Install updates with no click after a scheduled check, and keep each version in its own folder
 - Pin a version
-- Mod recipes and universal mods, with uninstall
+- Universal mods: one mod for many games, with presets for Ren'Py, RPG Maker MV/MZ and Unity
 - Native Linux runs with mkxp-z, the Ren'Py SDK and NW.js conversion, plus Ren'Py and Unity fixes
 - Import saves, and let chapters share one save folder
 - Portable mode: all data in a folder next to the app (the wLib .zip keeps its data in your user folder)
@@ -23,12 +23,12 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for f69 0.15.24, read fr
 
 **wLib has, f69 does not:**
 
-- LewdCorner, DLsite, VNDB and Ryuugames
+- LewdCorner, DLsite, VNDB, Ryuugames, Steam and itch.io
 - Browse the full game catalog (Discover), not only your library
 - Smart collections, wishlist and custom play statuses
 - More than one executable per game
 - Wine and Proton (umu-launcher), with Japanese locale
-- Java, a built-in HTML player and Flash (Ruffle)
+- Java, a built-in HTML player, Flash (Ruffle) and EasyRPG Player
 - Winecfg, Winetricks, GameMode, MangoHud and gamescope
 - Per-game internet block
 - Save editors for RPG Maker MV/MZ and XP/VX/VX Ace, and an MV/MZ plugin manager
@@ -78,8 +78,8 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for f69 0.15.24, read fr
 |---|---|---|
 | F95Zone | ✅ | ✅ |
 | LewdCorner | ✅ (Plus detection, update checks, downloads) | ❌ |
-| DLsite / VNDB | ✅ (+ Ryuugames) | ❌ |
-| Steam / GOG / itch library | ❌ | ❌ |
+| DLsite / VNDB | ✅ (+ Ryuugames); sign in to DLsite to import your purchases and download the works you own | ❌ |
+| Steam / GOG / itch library | ❌ (Steam and itch.io game data, not the games of your account) | ❌ |
 | Shared metadata catalog | ✅ catalog.db | ✅ F95Checker indexer |
 | In-app F95 login | ❌ (uses extension's session) | ✅ (password, 2FA code, browser cookie) |
 | Import F95 bookmarks | ✅ Watched and Bookmarked, through the extension | ✅ Bookmarked, after you sign in |
@@ -104,13 +104,13 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for f69 0.15.24, read fr
 | Feature | wLib | f69 |
 |---|---|---|
 | Save backup / restore | ✅ | ✅ (+ import saves, chapters can share one save folder, set the saves folder per game) |
-| Apply patches, with rollback | ❌ | ✅ through mod recipes: file conflict check, backup copy, uninstall |
-| Mod recipes / universal mods | ❌ | ✅ presets for Ren'Py, RPG Maker MV/MZ and Unity; one mod for many games |
+| Apply patches, with rollback | ✅ Mods tab: mods and patches from an archive or folder, on or off at any time, the game's own files come back; mods move to a new game version (no xdelta) | ✅ through mod recipes: file conflict check, backup copy, uninstall |
+| Mod recipes / universal mods | ⚠️ install recipes for one game: mod files, checksums and where they go; share one and apply it in one step. No universal mods | ✅ presets for Ren'Py, RPG Maker MV/MZ and Unity; one mod for many games |
 | Ren'Py `.rpa` extract, dev console | ✅ (+ URM toggle) | ✅ |
 | RPG Maker decryption | ✅ MV/MZ (+ XP/VX/VX Ace archive extraction) | ✅ MV/MZ |
 | RPG Maker plugin manager | ✅ MV/MZ: plugins on or off, backup and one-click restore, checks for missing files and duplicates; MZ dependency and load-order checks | ❌ |
 | Save editor | ✅ RPG Maker MV/MZ and XP/VX/VX Ace: gold, items, actors, switches, variables, raw save data; backup before each change | ❌ |
-| Unity BepInEx | ✅ installer | ✅ recipe preset |
+| Unity BepInEx | ✅ installer (+ best-effort decensor packs) | ✅ recipe preset |
 | Machine translation | ❌ | ❌ |
 | Cheat Engine | ✅ Lunar Engine | ❌ |
 
@@ -121,15 +121,15 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for f69 0.15.24, read fr
 | Engine detection | ✅ | ✅ |
 | Wine | ✅ | ❌ (custom launch command only) |
 | Proton / umu-launcher | ✅ umu, Proton-GE download | ❌ |
-| Native Linux runs of Windows builds | ✅ RPGM runner (Auto detect for XP to MZ, one-click install with mkxp-z), NW.js fixes | ✅ mkxp-z (XP/VX/VX Ace), Ren'Py SDK and NW.js conversion, Ren'Py and Unity library fixes; checks for missing libraries before a launch |
-| Other runtimes | Java, built-in HTML player, Flash/Ruffle | ❌ |
+| Native Linux runs of Windows builds | ✅ RPGM runner (Auto detect for XP to MZ, one-click install with mkxp-z), EasyRPG Player (RPG Maker 2000/2003), NW.js fixes | ✅ mkxp-z (XP/VX/VX Ace), Ren'Py SDK and NW.js conversion, Ren'Py and Unity library fixes; checks for missing libraries before a launch |
+| Other runtimes | Java, built-in HTML player, Flash/Ruffle, EasyRPG Player | ❌ |
 | Japanese locale | ✅ Wine/Proton locale on Linux, Locale Emulator on Windows | ❌ |
 | Winecfg / Winetricks / runtime installs | ✅ | ❌ |
 | GameMode / MangoHud | ✅ (+ gamescope) | ❌ |
 | Sandbox | ✅ bubblewrap, Sandboxie-Plus; on or off per game (+ on for new games, if you choose) | ✅ bubblewrap, Sandboxie; on or off per game |
 | Per-game internet block | ✅ Linux + Windows | ❌ |
 | Add to Steam as shortcut | ✅ Linux; changes apply after Steam exits | ❌ |
-| Custom launch command | ✅ | ✅ |
+| Custom launch command | ✅ (+ commands before launch and after exit) | ✅ |
 
 ## Data and integration
 
@@ -138,7 +138,7 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for f69 0.15.24, read fr
 | Import from other apps | F95Checker, Atlas, XLibrary, f69, Game-List, Playnite | F95Checker (move, copy or link in place), XLibrary |
 | Export / backup | ✅ JSON, optional passphrase | ✅ F95Checker database export, automatic database backups |
 | Cloud sync | ✅ folder, Dropbox, Google Drive (encrypted) | ❌ |
-| Browser extension | ✅ Chrome, Firefox (F95, LewdCorner, DLsite, VNDB, Ryuugames) | ❌ (planned) |
+| Browser extension | ✅ Chrome, Firefox (F95, LewdCorner, DLsite, VNDB, Ryuugames, Steam) | ❌ (planned) |
 | Diagnostics page / logs | ✅ | ✅ (+ crash logs) |
 
 \* Tested on 2026-11-16 on a Windows 11 VM (2 CPU cores, 12 GB RAM) with empty libraries, using wLib 0.4.7, XLibrary 3.13.0, Atlas 0.9.14 and f69 0.14.1. Each app ran for a 90-second warm-up, then 4 minutes of samples every 5 seconds. RAM is the median private bytes of the app and all its child processes. f69 0.15.24 was not measured again.

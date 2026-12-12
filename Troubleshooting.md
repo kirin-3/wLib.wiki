@@ -19,7 +19,7 @@ wLib checks your GPU at start. If wLib crashes with hardware acceleration, it us
 3. Make sure that you allowed the extension. See [Allow the extension](Browser-Extension#allow-the-extension).
 
 **The extension says that wLib is out of date.**
-Update wLib. See [[Installing]].
+Update wLib. Extension 1.3.1 and later need wLib 1.2.0 or later. See [[Installing]].
 
 **An F95Zone challenge blocks update checks.**
 Keep the extension installed and sign in to F95Zone in that browser. The extension retries the request with your browser's sign-in.

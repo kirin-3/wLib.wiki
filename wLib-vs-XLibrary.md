@@ -2,7 +2,7 @@
 
 XLibrary is a closed-source Electron app for Windows, Linux and macOS. It shows ads for CharTale, a paid AI roleplay service from the XLibrary developer: CharTale has its own page in the sidebar and in **Settings**.
 
-Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for XLibrary 3.16.2. If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).
+Checked on 2026-12-12 for wLib 1.2.0, and on 2026-11-23 for XLibrary 3.16.2. If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).
 
 ✅ supported · ⚠️ partial or limited · ❌ not found
 
@@ -11,10 +11,10 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for XLibrary 3.16.2. If 
 **XLibrary has, wLib does not:**
 
 - Community reviews and similar-game picks in the game catalog (Showcase)
-- About 20 game sites, for example Steam, GOG, itch.io, Getchu, Kagura Games and JAST Store
+- More game sites (about 20), for example GOG, Getchu, Kagura Games and JAST Store
 - A Steam page: install, update and start the games of your Steam account
 - Machine translation of Ren'Py, RPG Maker and Twine games, and translations that other players share
-- Apply patches (xdelta files or patch programs), with one-click undo
+- xdelta patches and patch programs, with one-click undo
 - Install game updates with no click, keep older versions, and roll back to an older version
 - Game parts (seasons, books, patched builds), each with its own versions
 - About 20 file hosts, itch.io purchases and a JDownloader hand-off
@@ -22,7 +22,7 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for XLibrary 3.16.2. If 
 - Plugins and a plugin catalog
 - A local MCP server, so that AI agents can read and change your library
 - Background music
-- DOSBox, ScummVM and EasyRPG runtimes; Bottles on Linux, CrossOver and Whisky on macOS; MTool
+- DOSBox and ScummVM runtimes; Bottles on Linux, CrossOver and Whisky on macOS; MTool
 - Portable mode, tray icon and start with the system
 - Runs on macOS
 
@@ -37,7 +37,8 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for XLibrary 3.16.2. If 
 - Sync to a folder or Dropbox, not only Google Drive
 - A bubblewrap sandbox on Linux (the XLibrary sandbox is Sandboxie, on Windows only)
 - Windows RPG Maker XP to MZ games run natively on Linux (RPGM runner, mkxp-z)
-- BepInEx installer and Cheat Engine (Lunar Engine)
+- BepInEx installer, a Unity decensor helper and Cheat Engine (Lunar Engine)
+- Install recipes: share a game's mod setup and apply it in one step
 - Import from more apps (6 against 4)
 
 ## General
@@ -71,7 +72,7 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for XLibrary 3.16.2. If 
 | Playtime tracking | ✅ | ✅ |
 | Per-version play journal | ✅ | ✅ |
 | Multiple executables per game | ✅ | ✅ |
-| Game parts (seasons, books) | ❌ | ✅ each part has its own versions |
+| Game parts (seasons, books) | ⚠️ series: the games of one series in order, each its own game | ✅ each part has its own versions |
 | Bulk folder import | ✅ | ✅ (with undo) |
 | Thread screenshots | ✅ | ✅ (+ custom screenshots) |
 | Browse full catalog (not just library) | ✅ Discover: search, filters (site, status, F95 rating, engine, tags), sort; one card per game across sites | ✅ Showcase, similar games, community reviews |
@@ -87,9 +88,9 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for XLibrary 3.16.2. If 
 |---|---|---|
 | F95Zone | ✅ | ✅ |
 | LewdCorner | ✅ (Plus detection, update checks, downloads) | ✅ |
-| DLsite / VNDB | ✅ (+ Ryuugames) | ✅ (+ Ryuugames) |
-| Other game sites | ❌ | ✅ Steam, GOG, itch.io, Getchu, Anime-Sharing, Kimochi Gaming, Kagura Games, JAST Store and more |
-| Steam / GOG / itch library | ❌ | ✅ Steam page (install, update, start); add installed Steam games; Playnite import brings Steam/GOG links |
+| DLsite / VNDB | ✅ (+ Ryuugames); sign in to DLsite to import your purchases and download the works you own | ✅ (+ Ryuugames) |
+| Other game sites | ⚠️ Steam, itch.io, Anime-Sharing | ✅ Steam, GOG, itch.io, Getchu, Anime-Sharing, Kimochi Gaming, Kagura Games, JAST Store and more |
+| Steam / GOG / itch library | ❌ (Steam and itch.io game data, not the games of your account) | ✅ Steam page (install, update, start); add installed Steam games; Playnite import brings Steam/GOG links |
 | Shared metadata catalog | ✅ catalog.db | ✅ catalog packages |
 | Translated game titles | ❌ | ✅ |
 | In-app F95 login | ❌ (uses extension's session) | ⚠️ via plugins |
@@ -116,13 +117,13 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for XLibrary 3.16.2. If 
 | Feature | wLib | XLibrary |
 |---|---|---|
 | Save backup / restore | ✅ | ✅ finds saves by engine; backup after you exit a game |
-| Apply patches, with rollback | ❌ | ✅ xdelta patches and patch programs, file snapshots |
+| Apply patches, with rollback | ✅ Mods tab: mods and patches from an archive or folder, on or off at any time, the game's own files come back; mods move to a new game version (no xdelta) | ✅ xdelta patches and patch programs, file snapshots |
 | Ren'Py `.rpa` extract, dev console | ✅ (+ URM toggle) | ❌ |
 | RPG Maker decryption | ✅ MV/MZ (+ XP/VX/VX Ace archive extraction) | ❌ |
 | RPG Maker plugin manager | ✅ MV/MZ: plugins on or off, backup and one-click restore, checks for missing files and duplicates; MZ dependency and load-order checks | ❌ |
 | Save editor | ✅ RPG Maker MV/MZ and XP/VX/VX Ace: gold, items, actors, switches, variables, raw save data; backup before each change | ❌ |
-| Unity BepInEx | ✅ installer | ❌ |
-| Mod recipes / universal mods | ❌ | ❌ |
+| Unity BepInEx | ✅ installer (+ best-effort decensor packs) | ❌ |
+| Mod recipes / universal mods | ⚠️ install recipes for one game: mod files, checksums and where they go; share one and apply it in one step. No universal mods | ❌ |
 | Machine translation | ❌ | ✅ Ren'Py, RPG Maker, Twine; DeepL, Google, OpenRouter, Venice, Ollama, LM Studio, OpenAI-compatible; share translations; MTool |
 | Cheat Engine | ✅ Lunar Engine | ❌ |
 | Disk usage page | ✅ Storage: size on disk of games, save backups, Wine prefixes, downloads, torrents and caches; cleanup with a preview, marked Safe, Review or Risky | ✅ size of games, downloads, caches and backups, with cleanup |
@@ -135,15 +136,15 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for XLibrary 3.16.2. If 
 | Wine | ✅ | ✅ (+ Bottles on Linux; CrossOver, Whisky on macOS) |
 | Proton / umu-launcher | ✅ umu, Proton-GE download | ✅ umu, GE-Proton download; one-time Windows game setup |
 | Separate Wine prefix per game | ✅ | ✅ |
-| Native Linux runs of Windows builds | ✅ RPGM runner (Auto detect for XP to MZ, one-click install with mkxp-z), NW.js fixes | ⚠️ EasyRPG (RPG Maker 2000/2003) |
-| Other runtimes | Java, built-in HTML player, Flash/Ruffle | Java, built-in HTML player, Ruffle, DOSBox, ScummVM |
+| Native Linux runs of Windows builds | ✅ RPGM runner (Auto detect for XP to MZ, one-click install with mkxp-z), EasyRPG Player (RPG Maker 2000/2003), NW.js fixes | ⚠️ EasyRPG (RPG Maker 2000/2003) |
+| Other runtimes | Java, built-in HTML player, Flash/Ruffle, EasyRPG Player | Java, built-in HTML player, Ruffle, DOSBox, ScummVM |
 | Japanese locale | ✅ Wine/Proton locale on Linux, Locale Emulator on Windows | ✅ Locale Emulator |
 | Winecfg / Winetricks / runtime installs | ✅ | ❌ |
 | GameMode / MangoHud | ✅ (+ gamescope) | ❌ |
 | Sandbox | ✅ bubblewrap, Sandboxie-Plus; on or off per game (+ on for new games, if you choose) | ⚠️ Sandboxie (Windows) |
 | Per-game internet block | ✅ Linux + Windows | ✅ Linux (bubblewrap, unshare), Windows firewall, macOS |
 | Add to Steam as shortcut | ✅ Linux; artwork; changes apply after Steam exits | ✅ artwork, Proton choice; added at once with Decky Loader, or Steam restarts |
-| Custom launch command | ✅ | ✅ |
+| Custom launch command | ✅ (+ commands before launch and after exit) | ✅ |
 
 ## Data and integration
 
@@ -154,7 +155,7 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for XLibrary 3.16.2. If 
 | Export / backup | ✅ JSON, optional passphrase | ✅ JSON export, local backups, plugin exports |
 | Cloud sync | ✅ folder, Dropbox, Google Drive (encrypted) | ✅ Google Drive |
 | Catalog traffic log | ❌ | ✅ shows each exchange with its catalog server |
-| Browser extension | ✅ Chrome, Firefox (F95, LewdCorner, DLsite, VNDB, Ryuugames) | ✅ Chrome, Firefox |
+| Browser extension | ✅ Chrome, Firefox (F95, LewdCorner, DLsite, VNDB, Ryuugames, Steam) | ✅ Chrome, Firefox |
 | Diagnostics page / logs | ✅ | ✅ |
 
 \* Tested on 2026-11-16 on a Windows 11 VM (2 CPU cores, 12 GB RAM) with empty libraries, using wLib 0.4.7, XLibrary 3.13.0, Atlas 0.9.14 and f69 0.14.1. Each app ran for a 90-second warm-up, then 4 minutes of samples every 5 seconds. RAM is the median private bytes of the app and all its child processes. XLibrary 3.16.2 was not measured again.

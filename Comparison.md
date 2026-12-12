@@ -10,7 +10,7 @@ How wLib compares with other game managers for F95Zone games. Each page has a sh
 
 ## Overview
 
-Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for XLibrary 3.16.2, Atlas 0.9.15 (nightly), f69 0.15.24, F95Checker 11.2.2 (beta) and XDir 0.4.6.
+Checked on 2026-12-12 for wLib 1.2.0, and on 2026-11-23 for XLibrary 3.16.2, Atlas 0.9.15 (nightly), f69 0.15.24, F95Checker 11.2.2 (beta) and XDir 0.4.6.
 
 | | wLib | XLibrary | Atlas | f69 | F95Checker | XDir |
 |---|---|---|---|---|---|---|
@@ -26,9 +26,11 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for XLibrary 3.16.2, Atl
 | Add games to Steam | Yes (Linux) | Yes | No | No | No | No |
 | Ren'Py and RPG Maker tools | Yes | No | No | Yes | No | No |
 | Save editor, RPG Maker plugin manager | Yes | No | No | No | No | No |
+| Mods and patches, with undo | Yes | Yes | No | Yes | No | No |
 | GameMode, MangoHud, Winetricks | Yes | No | No | No | No | No |
 | Cloud sync | Folder, Dropbox, Google Drive | Google Drive | No | No | No | No |
 | LewdCorner | Yes | Yes | Yes | No | No | No |
+| Steam and itch.io game data | Yes | Yes | Steam library only | No | No | Yes |
 | Browse the full catalog | Yes | Yes | Yes | No | No | No |
 | Machine translation | No | Yes | No | No | No | Partial (Google Translate) |
 | Import from other apps | 6 apps | 4 apps | 2 apps | 2 apps | None | None |

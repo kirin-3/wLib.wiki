@@ -4,7 +4,7 @@ F95Checker is an open-source (GPLv3) update checker and library tool for F95Zone
 
 F95Checker does not manage your game files. It tells you about updates and starts your games, and you download and move the files yourself. wLib can also download, install and update your games.
 
-Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for F95Checker 11.2.2 (beta, last commit 2026-11-23), read from each app's source. If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).
+Checked on 2026-12-12 for wLib 1.2.0, and on 2026-11-23 for F95Checker 11.2.2 (beta, last commit 2026-11-23), read from each app's source. If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).
 
 ✅ supported · ⚠️ partial or limited · ❌ not found in the source
 
@@ -26,10 +26,11 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for F95Checker 11.2.2 (b
 **wLib has, F95Checker does not:**
 
 - Download, install and update games in one click, with your saves moved to the new version
-- LewdCorner, DLsite, VNDB and Ryuugames
+- LewdCorner, DLsite, VNDB, Ryuugames, Steam and itch.io
 - Downloads from file hosts (MEGA, Pixeldrain, Gofile and more) in one queue
 - RPDL torrents that download in the app, with seeding
 - Save backup and restore
+- Mods and patches that you turn on and off, kept across game updates, and install recipes to share a mod setup
 - Save editors for RPG Maker MV/MZ and XP/VX/VX Ace, and an MV/MZ plugin manager
 - Ren'Py and RPG Maker tools, BepInEx installer and Cheat Engine (Lunar Engine)
 - umu-launcher and Proton-GE download, Japanese locale, Winecfg, Winetricks, GameMode and MangoHud
@@ -85,8 +86,8 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for F95Checker 11.2.2 (b
 |---|---|---|
 | F95Zone | ✅ | ✅ (+ forum reviews, F95 alerts and inbox) |
 | LewdCorner | ✅ (Plus detection, update checks, downloads) | ❌ |
-| DLsite / VNDB | ✅ (+ Ryuugames) | ❌ |
-| Steam / GOG / itch library | ❌ | ❌ |
+| DLsite / VNDB | ✅ (+ Ryuugames); sign in to DLsite to import your purchases and download the works you own | ❌ |
+| Steam / GOG / itch library | ❌ (Steam and itch.io game data, not the games of your account) | ❌ |
 | Shared metadata catalog | ✅ catalog.db | ✅ F95Checker cache server (F95Indexer) |
 | In-app F95 login | ❌ (uses extension's session) | ✅ login window (password, 2FA) |
 | Import F95 bookmarks | ✅ Watched and Bookmarked, through the extension | ✅ Watched and Bookmarked, after you sign in |
@@ -110,13 +111,13 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for F95Checker 11.2.2 (b
 | Feature | wLib | F95Checker |
 |---|---|---|
 | Save backup / restore | ✅ | ❌ |
-| Apply patches, with rollback | ❌ | ❌ |
+| Apply patches, with rollback | ✅ Mods tab: mods and patches from an archive or folder, on or off at any time, the game's own files come back; mods move to a new game version (no xdelta) | ❌ |
 | Ren'Py `.rpa` extract, dev console | ✅ (+ URM toggle) | ❌ |
 | RPG Maker decryption | ✅ MV/MZ (+ XP/VX/VX Ace archive extraction) | ❌ |
 | RPG Maker plugin manager | ✅ MV/MZ: plugins on or off, backup and one-click restore, checks for missing files and duplicates; MZ dependency and load-order checks | ❌ |
 | Save editor | ✅ RPG Maker MV/MZ and XP/VX/VX Ace: gold, items, actors, switches, variables, raw save data; backup before each change | ❌ |
-| Unity BepInEx | ✅ installer | ❌ |
-| Mod recipes / universal mods | ❌ | ❌ |
+| Unity BepInEx | ✅ installer (+ best-effort decensor packs) | ❌ |
+| Mod recipes / universal mods | ⚠️ install recipes for one game: mod files, checksums and where they go; share one and apply it in one step. No universal mods | ❌ |
 | Machine translation | ❌ | ❌ |
 | Cheat Engine | ✅ Lunar Engine | ❌ |
 
@@ -127,15 +128,15 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for F95Checker 11.2.2 (b
 | Engine detection | ✅ from the game files | ⚠️ from the thread prefix |
 | Wine | ✅ | ✅ launch wrapper, a prefix per game (Linux, macOS) |
 | Proton / umu-launcher | ✅ umu, Proton-GE download | ⚠️ Proton that Steam or you installed, as a launch wrapper |
-| Native Linux runs of Windows builds | ✅ RPGM runner (Auto detect for XP to MZ, one-click install with mkxp-z), NW.js fixes | ❌ |
-| Other runtimes | Java, built-in HTML player, Flash/Ruffle | ❌ (custom launch wrapper only) |
+| Native Linux runs of Windows builds | ✅ RPGM runner (Auto detect for XP to MZ, one-click install with mkxp-z), EasyRPG Player (RPG Maker 2000/2003), NW.js fixes | ❌ |
+| Other runtimes | Java, built-in HTML player, Flash/Ruffle, EasyRPG Player | ❌ (custom launch wrapper only) |
 | Japanese locale | ✅ Wine/Proton locale on Linux, Locale Emulator on Windows | ❌ |
 | Winecfg / Winetricks / runtime installs | ✅ | ❌ |
 | GameMode / MangoHud | ✅ (+ gamescope) | ❌ (custom launch wrapper only) |
 | Sandbox | ✅ bubblewrap, Sandboxie-Plus; on or off per game (+ on for new games, if you choose) | ❌ |
 | Per-game internet block | ✅ Linux + Windows | ❌ |
 | Add to Steam as shortcut | ✅ Linux; changes apply after Steam exits | ❌ |
-| Custom launch command | ✅ | ✅ wrapper and arguments, per game or per thread type |
+| Custom launch command | ✅ (+ commands before launch and after exit) | ✅ wrapper and arguments, per game or per thread type |
 
 ## Data and integration
 
@@ -144,7 +145,7 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for F95Checker 11.2.2 (b
 | Import from other apps | F95Checker, Atlas, XLibrary, f69, Game-List, Playnite | ❌ (thread links, browser bookmarks, URL shortcut files) |
 | Export / backup | ✅ JSON, optional passphrase | ⚠️ thread links only |
 | Cloud sync | ✅ folder, Dropbox, Google Drive (encrypted) | ❌ |
-| Browser extension | ✅ Chrome, Firefox (F95, LewdCorner, DLsite, VNDB, Ryuugames) | ✅ Chrome, Firefox (F95 only): add games, library icons and tag highlights on the forum |
+| Browser extension | ✅ Chrome, Firefox (F95, LewdCorner, DLsite, VNDB, Ryuugames, Steam) | ✅ Chrome, Firefox (F95 only): add games, library icons and tag highlights on the forum |
 | Diagnostics page / logs | ✅ | ⚠️ error popups and console output |
 
 \* Tested on 2026-11-16 on a Windows 11 VM (2 CPU cores, 12 GB RAM) with an empty library, using wLib 0.4.7. The app ran for a 90-second warm-up, then 4 minutes of samples every 5 seconds. RAM is the median private bytes of the app and all its child processes. F95Checker was not part of this test.
