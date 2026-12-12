@@ -11,6 +11,20 @@ Ubuntu 22.04 and newer need `libfuse2`. Install it with `sudo apt install libfus
 **The window is blank, or wLib crashes at start (Linux).**
 wLib checks your GPU at start. If wLib crashes with hardware acceleration, it uses software rendering at the next start. The details are in `renderer-diagnostics.log` in the data folder.
 
+**wLib says that another wLib is still running or closing.**
+An earlier wLib has not closed yet. When you start wLib again, it waits up to 45 seconds for the earlier wLib to close. Then it opens normally.
+1. Wait a moment and start wLib again.
+2. If the message comes back, stop wLib in the Task Manager (Windows) or the system monitor (Linux). Then start wLib.
+3. If this happens often, send the app log in a bug report. See [Logs](#logs).
+
+**wLib says "Port 42001 is in use".**
+wLib shows its window through port 42001 on your computer. An earlier wLib that did not close may still use this port, or another program uses it.
+1. Stop all wLib processes in the Task Manager (Windows) or the system monitor (Linux), then start wLib.
+2. If no wLib runs, find the other program that uses port 42001 and close it. On Windows: `netstat -ano | findstr :42001`. On Linux: `ss -ltnp | grep 42001`.
+
+**The theme, filters or library view went back to the defaults.**
+Earlier wLib versions could stay open in the background after you closed the window. The next start then could not read your saved view settings. Stop all wLib processes and start wLib again; your settings come back. wLib versions after 1.2.0 close fully. See [[Installing]] to update.
+
 ## Browser extension
 
 **The buttons do not show on F95Zone.**
