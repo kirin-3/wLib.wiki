@@ -37,6 +37,8 @@ In the game window:
 | **Y** | Open the **⋯** menu (Check for updates, Move, Uninstall and links) |
 | **LB** / **RB** | Previous or next tab |
 
+In the filters of the Library and of **Discover**, press **X** on a source, engine or tag to exclude it (hide its games). Press **X** again to stop excluding it. On the **Discover** page, **X** shows or hides the filters. See [[Discover]].
+
 In the **Add game** window, focus starts in the F95Zone thread field. Press **Menu** to save the game. If something is missing, wLib moves to that field and a note above **Save to library** tells you what.
 
 ## TV mode

@@ -16,10 +16,13 @@ Click **Discover** in the sidebar.
 
 *1: search. 2: the site filter. 3: Hide library games. 4: a game card.*
 
-- **Search** finds titles, original titles (for example Japanese titles) and developers.
+- **Search** finds titles, original titles (for example Japanese titles) and developers. Press **Ctrl+F** or **/** to go to the search field. **/** does not work while you type in a text field.
 - **Sort** puts the games with the latest update first (**Latest update**). You can also choose **Highest rated**, **Latest release** or **Title A–Z**.
 - **Hide library games** hides the games that are already in your library: installed games and games on your wishlist.
-- **Filters** shows or hides the filter pane. In a narrow window, the filters open over the games instead. Click **×**, click outside the filters, or press **Esc** to close them.
+- **Filters** shows or hides the filter pane. In a narrow window, the filters open over the games instead. The bottom of the filters then shows **Show N games** (the number of games that match) and **Clear all**. Click **Show N games** to close the filters and go to the games. You can also click **×**, click outside the filters, or press **Esc** to close them.
+- **Keyboard:** when the filter pane is open, the first **Tab** stops on the Discover page are **Skip to search** and **Skip to games**. Press **Enter** on one of them to go past the filters.
+- **Controller:** press **X** to show or hide the filters. When the filters open over the games, **X** closes them and goes to the games, and **B** closes them. **Y** goes to the search. The button hints at the bottom of the screen tell you what each button does now.
+- **TV mode:** the top of the page is smaller, and the search and the other controls share one row, so you see more games.
 
 ### Filters
 
@@ -38,9 +41,9 @@ Click a section name, for example **Tags**, to close or open that section. wLib 
 The **Sources** and **Tags** pills work as in the Library filter pane:
 
 - **Click** a pill to include it. A check mark shows. Click it again to clear it.
-- **Exclude** a pill to hide its games. Hover over the pill and click the **−** button on its corner. You can also Alt+click the pill, or select it and press the minus key (**-**). The pill turns red and its name is crossed out. Do it again to clear it.
+- **Exclude** a pill to hide its games. Hover over the pill and click the **−** button on its corner. You can also Alt+click the pill, or select it and press the minus key (**-**). On a controller, select the pill and press **X**. The pill turns red and its name is crossed out. Do it again to clear it.
 
-The active filters show as chips below the number of games. An excluded filter shows a minus sign, for example **−NTR**. Click the **×** on a chip to remove that filter. Click **Clear all** next to the chips, or **Clear all** at the top of the filter pane, to remove all filters.
+The active filters show as chips below the number of games. An excluded filter shows a minus sign, for example **−NTR**. Click the **×** on a chip to remove that filter. Click **Clear all** next to the chips, or **Clear all** in the filter pane (at the top, or at the bottom when the filters open over the games), to remove all filters.
 
 If no game matches, Discover tells you the search text and the filters that are on. Click **Clear search** to remove the search text, or **Clear filters** to remove the filters.
 
@@ -51,6 +54,7 @@ While Discover loads new results, the games that you see dim and a small spinner
 One card is one game, also when the game is on more than one site. Under the title, the card shows the developer, the engine and the version.
 
 - The status at the bottom left: **Ongoing**, **Completed**, **On hold** or **Abandoned**.
+- Next to the status, how long ago the game got its last update, for example **3d ago** (3 days), **5w ago** (5 weeks), **4mo ago** (4 months) or **2y ago** (2 years). With the sort **Latest release**, the card shows how long ago the game was released, with a calendar icon. Hover over it to see the full date. On narrow cards, the word "ago" is not shown.
 - The sites at the bottom right: the first site, and how many other sites have the game. For example, **F95Zone +2** means F95Zone and two other sites. Hover over it to see all the sites. The game window lists them all under **Found on**.
 - **Wishlist** with a bookmark icon on the cover: the game is in your library as a wishlist game. The Library uses the same word.
 - **Installed** on the cover: the game is installed in your library.
@@ -80,7 +84,7 @@ Click a card to open the game.
 
 *1: Add to wishlist. 2: Download game.*
 
-The title, the buttons and the close button stay at the top of the window when you scroll. Below them are the cover, the screenshots, the tags (and, for DLsite games, the DLsite genres under their own label), the overview and the details, such as developer, version and status. A long overview shows its first lines only. Click **Show more** to read all of it, and **Show less** to fold it again. **Found on** lists each site with the game. When a site uses a different title, for example the Japanese title on DLsite, that title shows under the site name. Click **Open** to open that page in your browser. Click the copy button next to **Open** to copy the link of that page.
+The title, the buttons and the close button stay at the top of the window when you scroll. Under the title, one line shows the status, the version, the date of the last update and the engine, for example **Ongoing · v0.8.1 · Updated 2026-07-30 · Ren'Py**. For an installed game, the version is on the line under the buttons instead. Below them are the cover, the screenshots, the tags (and, for DLsite games, the DLsite genres under their own label), the overview and the details, such as developer, version and status. A long overview shows its first lines only. Click **Show more** to read all of it, and **Show less** to fold it again. **Found on** lists each site with the game. When a site uses a different title, for example the Japanese title on DLsite, that title shows under the site name. Click **Open** to open that page in your browser. Click the copy button next to **Open** to copy the link of that page. **Open** and the copy button are at the right side of each row.
 
 wLib opens links in a normal browser window. Your browser does not let other apps open a link in a private (incognito) window. To read a thread in a private window, copy its link and paste it into that window.
 
@@ -95,7 +99,7 @@ LewdCorner screenshots load through the [[Browser Extension]]. Without the exten
 | Button | What it does |
 |---|---|
 | **Add to wishlist** | Adds the game to your library as a wishlist game. wLib fills in the title, cover, tags and rating from the catalog. |
-| **Download game** or **Download update** | Opens the download window for the game. See below. |
+| **Download game**, **Download update** or **Download again** | Opens the download window for the game. See below. |
 | **Open in library** | Opens the game in your library. This shows when the game is already in your library or on your wishlist. |
 
 After **Add to wishlist**, a message shows with an **Undo** button. Click **Undo** in the next few seconds to remove the game from your library again. wLib keeps the game if you started a download for it in the meantime.
@@ -105,7 +109,10 @@ After **Add to wishlist**, a message shows with an **Undo** button. Click **Undo
 The download button shows for games with an F95Zone or LewdCorner thread. It needs the [[Browser Extension]]. Its name tells you what it does:
 
 - **Download game**: for a game that is not in your library, or a game on your wishlist.
-- **Download update**: for an installed game. It opens the same window as **Download update** in the Library.
+- **Download update** (green): for an installed game when a newer version is known. The line under the buttons shows your version and the new version, for example `0.4 → 0.5`, and **Saves are kept**. It opens the same window as **Download update** in the Library.
+- **Download again**: for an installed game with no known update. The line under the buttons shows **Up to date** and your version, or **Installed** and your version when wLib cannot tell if a newer version exists. Use it to get another build, for example for another platform.
+
+wLib uses the update check from your library first. A skipped version, or a game with the **Archived** play status, shows no update, the same as in the Library. When the catalog has a clearly newer version than the one you installed, wLib shows the update also before your library checks the game.
 
 For a game that is not in your library, the text under the buttons says **Adds the game to your library once the download starts.** wLib adds the game to your wishlist and opens the download window. Choose a build and click **Download**. See [[Updates and Downloads]] for the download window. If you close the download window and start no download, wLib removes the game from your library again.
 

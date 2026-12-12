@@ -122,7 +122,7 @@ Go to **Updates** and click **Check All Games**. See [[Updates and Downloads]].
 Click **Filters** to show the filter pane. In a window narrower than about 1080 pixels, the filters open as a panel over your games. Press **Esc** or click outside the panel to close it.
 
 - Every filter value is a button. Click it to show only games that match. Click it again to remove it.
-- To hide games that match a value, point to the value and click **−**. You can also hold **Alt** and click, or press **-** on a focused value. A hidden (excluded) value is red, with a line through its name. You can exclude sources, engines and tags.
+- To hide games that match a value, point to the value and click **−**. You can also hold **Alt** and click, or press **-** on a focused value. On a controller, select the value and press **X**. A hidden (excluded) value is red, with a line through its name. You can exclude sources, engines and tags.
 - Each section tells you how its values combine: **any of**, **all of** or **one of**. Click the **X** next to a section to clear it.
 - Choose **No site** under **Sources** to find games with no F95Zone, LewdCorner, DLsite, VNDB, Ryuugames, Steam, itch.io or Anime-Sharing link. This includes local games and games with only a link to another store, such as FANZA or Patreon.
 - A tag with a color shows only a small color dot until you pick it.
@@ -208,7 +208,7 @@ When you close the window, open another game, or go to another page, wLib first 
 
 | Keys | Action |
 |---|---|
-| **/** or **Ctrl+F** | Search the library. On the Settings page, search settings. |
+| **/** or **Ctrl+F** | Search the library. On the Discover page, search the catalog. On the Settings page, search settings. |
 | **Ctrl+N** | Add a game |
 | **Enter** | Open the focused game |
 | **Shift+F10** | Game actions menu |
