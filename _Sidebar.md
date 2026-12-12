@@ -24,6 +24,7 @@
 - [[wLib vs f69]]
 - [[wLib vs F95Checker]]
 - [[wLib vs XDir]]
+- [[wLib vs F95zone Library]]
 
 **Links**
 - [Download](https://github.com/kirin-3/wLib/releases)

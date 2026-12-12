@@ -1,0 +1,182 @@
+# wLib vs F95zone Library
+
+F95zone Library is the official, closed-source game library app of F95zone. It is a Tauri (Rust) app for Windows and Linux. It works only with F95zone, and you sign in with your F95zone account. It shows sponsored tiles and banners from F95zone.
+
+F95zone Library does not download games. It opens the thread's download page in your browser, then finds the file in your Downloads folder and installs it. wLib can also download, install and update your games in the app.
+
+Checked on 2026-12-12 for wLib 1.2.0 and F95zone Library 1.9.17. If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).
+
+✅ supported · ⚠️ partial or limited · ❌ not found
+
+## In short
+
+**F95zone Library has, wLib does not:**
+
+- Sign in with your F95zone account (in your browser, so the app never sees your password)
+- Watched threads come into the app by themselves; watch or unwatch a thread and pick its alerts in the app; F95 bookmark labels as tags; threads you ignore on F95 are hidden
+- Play time sent to your F95 profile and added up across your PCs, your F95 trophies, and a prompt to review a game when you finish it
+- A **Mods** tab with the game's mods from F95's mod forums, and an update that can wait until your mods support the new version
+- Download numbers from F95, and alerts when a game's download links change but its version stays the same
+- "Since you last played": the changelogs of the versions you missed, and a warning when a changelog says old saves won't work
+- A button on F95 game threads that opens the game in the app
+- PIN lock, with the library encrypted on your PC and the key in the system password store
+- Private mode, a quick hide key, and (Windows) hiding the app in screen sharing
+- A virus scan of new games and versions with Windows Defender or ClamAV before you play
+- A log of every request the app sent, kept for 7 days
+- A Ren'Py save editor, a values panel in Ren'Py games, and Ren'Py switches (skip unread text, rollback with the mouse wheel, developer menu, quick save and load keys)
+- A cheat menu, game speed and fast text for RPG Maker MV/MZ games
+- A screenshot key with a gallery on each game's page
+- Keeping older versions of a game, and removing them after the new version started twice
+- 11 interface languages
+- Tray icon, desktop notifications on Windows and Linux, and start with the PC
+- Proxy support (HTTP, HTTPS, SOCKS5)
+- Import from a spreadsheet (CSV)
+
+**wLib has, F95zone Library does not:**
+
+- Download games and updates in the app, with your saves moved to the new version
+- LewdCorner, DLsite, VNDB, Ryuugames, Steam and itch.io
+- Downloads from file hosts (MEGA, Pixeldrain, Gofile and more) in one queue
+- RPDL torrents that download in the app, with seeding
+- No ads
+- Open source
+- Mods and patches that you turn on and off, kept across game updates, and install recipes to share a mod setup
+- Save editors for RPG Maker XP/VX/VX Ace, and an MV/MZ plugin manager
+- Ren'Py `.rpa` extraction, RPG Maker decryption and archive extraction, BepInEx installer and Cheat Engine (Lunar Engine)
+- Proton-GE download, one-click runtime installs, and native Linux runs of Windows RPG Maker games (RPGM runner, mkxp-z, EasyRPG Player)
+- A sandbox on Linux (bubblewrap), and a per-game internet block on Windows
+- Commands before a game starts and after it closes
+- Add games to Steam
+- Browse the full game catalog with no sign-in
+- Your own play statuses
+- Cloud sync between PCs (folder, Dropbox, Google Drive)
+- Browser extension
+- Import from more apps (6 apps)
+
+## General
+
+| | wLib | F95zone Library |
+|---|---|---|
+| Stack | Python, PyWebView, Vue 3 | Rust, Tauri |
+| Source / license | Open, GPLv3+ | Closed |
+| Has ads? | ❌ | ✅ sponsored tiles and banners from F95zone |
+| RAM usage (idle, Windows) | ~137 MB* | Not measured |
+| Platforms | Linux, Windows | Windows, Linux |
+| Packaging | Linux (x86_64): AppImage, deb, rpm, AUR (`wlib-bin`), tar.gz, Flatpak, Nix flake. Windows (x64): .msi installer, portable .zip | Linux (x86_64): AppImage. Windows: installer |
+| Manages game files | ✅ downloads, installs, updates, moves and uninstalls games | ⚠️ installs, updates, moves and renames games from a file you downloaded in your browser |
+| App self-update | ✅ download and install (AppImage, Windows, deb, rpm); other installs show how to update | ✅ signed with F95zone's key; waits until your game closes |
+| Interface languages | English | 11 |
+| Tray icon / background mode | ❌ | ✅ checks go on while the window is closed; start with the PC, in the tray if you like |
+| Proxy | ❌ | ✅ HTTP, HTTPS, SOCKS5 |
+
+## Library
+
+| Feature | wLib | F95zone Library |
+|---|---|---|
+| Library views | Grid, list, compact, banner | Grid (tall or wide cards), list; group by engine, status, developer, year and more |
+| Collections | ✅ | ✅ shelves; drag games onto a shelf |
+| Smart collections | ✅ | ✅ smart shelves |
+| Wishlist | ✅ (alerts when completed) | ⚠️ watched F95 threads that are not on your PC; alerts when a game on your lists is completed, abandoned or on hold |
+| Personal ratings | ✅ | ❌ (F95 review scores; it asks you to review on F95 when you finish a game) |
+| Tag colors | ✅ | ✅ your own tags with colors; hide games with chosen F95 tags or prefixes |
+| Custom play statuses | ✅ | ❌ fixed lists: Playing, Waiting for update, Play next (in your own order), Completed, On hold |
+| Notes | ✅ Markdown, PDF/TXT/MD attachments, links | ✅ plain text |
+| Playtime tracking | ✅ | ✅ (+ sent to your F95 profile if you turn it on) |
+| Per-version play journal | ✅ | ⚠️ version history, and an "I played this version" mark |
+| Multiple executables per game | ✅ | ✅ "More ways to play" |
+| Games from other sites | ✅ | ⚠️ games that are not linked to F95 stay in the library with no updates |
+| Bulk folder import | ✅ | ✅ (+ watches your games folders for new games) |
+| Games in parts | ✅ Series | ✅ parts of one game as one card |
+| Thread screenshots | ✅ | ✅ up to 16 pictures from the thread |
+| Screenshots while you play | ❌ | ✅ screenshot key, gallery on the game's page |
+| Browse full catalog (not just library) | ✅ Discover: search, filters (site, status, F95 rating, engine, tags), sort; one card per game across sites; no sign-in | ✅ Discover: F95's Trending, Top rated, Recommended and more; search with up to 5 tags a game must have and 5 it must not. You must sign in |
+| Gamepad / Steam Deck UI | ✅ controller navigation, TV mode | ✅ Controller mode; opens by itself in Steam Gaming Mode |
+| Themes | Light/dark, accent, 80–150% scale | Forum colors, dark, OLED, light, follow the PC; accent, interface size |
+
+## Sources and metadata
+
+| Feature | wLib | F95zone Library |
+|---|---|---|
+| F95Zone | ✅ | ✅ (+ download numbers, mods, trophies, play time on your profile) |
+| LewdCorner | ✅ (Plus detection, update checks, downloads) | ❌ |
+| DLsite / VNDB | ✅ (+ Ryuugames); sign in to DLsite to import your purchases and download the works you own | ❌ |
+| Steam / GOG / itch library | ❌ (Steam and itch.io game data, not the games of your account) | ❌ |
+| Shared metadata catalog | ✅ catalog.db | ✅ F95zone's own app service |
+| In-app F95 login | ❌ (uses extension's session) | ✅ in your browser; the app never sees your password |
+| Import F95 bookmarks | ✅ Watched and Bookmarked, through the extension | ✅ watched threads come in by themselves; bookmark labels as tags; watch and unwatch threads in the app |
+| Threads you ignore on F95 | ❌ | ✅ hidden from Discover and Latest Updates |
+
+## Updates and downloads
+
+| Feature | wLib | F95zone Library |
+|---|---|---|
+| Library update check | ✅ | ✅ every 20 minutes by default; also spots changed download links with the same version |
+| Changelogs | ❌ | ✅ the versions you missed since you last played, with a warning when old saves won't work |
+| Skip / pin a version | ✅ skip | ✅ skip, or remind in 3 days; turn off update alerts for a game |
+| Install updates | ✅ one click downloads the update and installs it over the old version; saves move to it. You start it | ⚠️ from a file you downloaded: it finds it in your Downloads folder, carries the saves over and keeps or removes the old version |
+| Keep older versions | ❌ | ✅ (+ removes them after the new version started twice, if you like) |
+| Wait for mods | ❌ | ✅ an update can wait until your mods support it |
+| Desktop notifications | ✅ (Linux) | ✅ Windows, Linux |
+| In-app downloads | ✅ via extension: MEGA, Pixeldrain, Gofile, Buzzheavier, Mediafire, Mixdrop +4; F95 and LewdCorner links | ❌ opens the download page in your browser |
+| Downloads queue | ✅ one queue: reorder, start now, pause/resume, shared speed limit, pause while playing or on battery | ❌ |
+| File host accounts | ✅ MEGA, Pixeldrain | ❌ |
+| Torrents / RPDL | ✅ RPDL, with seeding, in the same Downloads queue; export .torrent/magnet or send to a client's watch folder | ❌ |
+| Install from archive, keep saves | ✅ (+ archive password read from the thread) | ✅ zip, 7z, rar; asks for an archive password |
+| Virus scan before you play | ❌ | ✅ Windows Defender or ClamAV |
+
+## Saves, mods and tools
+
+| Feature | wLib | F95zone Library |
+|---|---|---|
+| Save backup / restore | ✅ | ✅ the last 5 per game, encrypted; export all backups to one .zip |
+| Apply patches, with rollback | ✅ Mods tab: mods and patches from an archive or folder, on or off at any time, the game's own files come back; mods move to a new game version (no xdelta) | ❌ (the Mods tab lists F95 mods and watches their threads; you install them yourself) |
+| Ren'Py `.rpa` extract, dev console | ✅ (+ URM toggle) | ⚠️ console, developer menu, skip unread text, mouse-wheel rollback, quick save keys; your own Ren'Py files (like URM) go into new Ren'Py games. No `.rpa` extraction |
+| RPG Maker decryption | ✅ MV/MZ (+ XP/VX/VX Ace archive extraction) | ❌ |
+| RPG Maker plugin manager | ✅ MV/MZ: plugins on or off, backup and one-click restore, checks for missing files and duplicates; MZ dependency and load-order checks | ❌ (adds its own cheat plugin) |
+| Save editor | ✅ RPG Maker MV/MZ and XP/VX/VX Ace: gold, items, actors, switches, variables, raw save data; backup before each change | ✅ Ren'Py and RPG Maker MV/MZ, with a backup before each change; values panel in Ren'Py games |
+| In-game cheats | ⚠️ Cheat Engine (Lunar Engine) | ✅ RPG Maker MV/MZ cheat menu (F7), game speed, fast text, test mode |
+| Unity BepInEx | ✅ installer (+ best-effort decensor packs) | ❌ |
+| Mod recipes / universal mods | ⚠️ install recipes for one game: mod files, checksums and where they go; share one and apply it in one step. No universal mods | ❌ |
+| Machine translation | ❌ | ❌ |
+
+## Launching
+
+| Feature | wLib | F95zone Library |
+|---|---|---|
+| Engine detection | ✅ from the game files | ✅ on cards, in filters and groups |
+| Wine | ✅ | ✅ a prefix per game, one for all, or a folder of yours |
+| Proton / umu-launcher | ✅ umu, Proton-GE download | ✅ umu, or a Proton build that Steam or you installed; no download |
+| Native Linux runs of Windows builds | ✅ RPGM runner (Auto detect for XP to MZ, one-click install with mkxp-z), EasyRPG Player (RPG Maker 2000/2003), NW.js fixes | ⚠️ RPG Maker MV/MZ with an NW.js that you choose |
+| Other runtimes | Java, built-in HTML player, Flash/Ruffle, EasyRPG Player | Built-in HTML player (with a values panel for SugarCube), QSP games in a player you choose; Java through your own command |
+| Japanese locale | ✅ Wine/Proton locale on Linux, Locale Emulator on Windows | ✅ Japanese locale on Linux, Locale Emulator on Windows |
+| Winecfg / Winetricks / runtime installs | ✅ | ⚠️ winecfg and winetricks; no runtime installs |
+| GameMode / MangoHud | ✅ (+ gamescope) | ✅ (+ gamescope) |
+| Sandbox | ✅ bubblewrap, Sandboxie-Plus; on or off per game (+ on for new games, if you choose) | ⚠️ Sandboxie-Plus, Windows only |
+| Per-game internet block | ✅ Linux + Windows | ⚠️ Linux only (firejail or bubblewrap), per game or for all games; HTML player |
+| Add to Steam as shortcut | ✅ Linux; changes apply after Steam exits | ❌ |
+| Custom launch command | ✅ (+ commands before launch and after exit) | ✅ |
+
+## Privacy and security
+
+| Feature | wLib | F95zone Library |
+|---|---|---|
+| App lock | ❌ | ✅ PIN |
+| Library encrypted on your PC | ❌ (backups and sync files can be encrypted) | ✅ key in the system password store |
+| Private mode | ❌ | ✅ records no play time and no recently played |
+| Quick hide key | ❌ | ✅ (+ minimizes the game on Windows) |
+| Hide in screen sharing | ❌ | ✅ Windows only |
+| Request log | ❌ | ✅ every request the app sent, kept 7 days |
+
+## Data and integration
+
+| Feature | wLib | F95zone Library |
+|---|---|---|
+| Import from other apps | F95Checker, Atlas, XLibrary, f69, Game-List, Playnite | F95Checker, XLibrary, wLib (encrypted exports too), CSV |
+| Export / backup | ✅ JSON, optional passphrase | ✅ JSON: games, lists, shelves, notes and play time |
+| Cloud sync | ✅ folder, Dropbox, Google Drive (encrypted) | ❌ (play time adds up across PCs through your F95 account) |
+| Browser extension | ✅ Chrome, Firefox (F95, LewdCorner, DLsite, VNDB, Ryuugames, Steam) | ❌ (F95 game threads have a button that opens the game in the app) |
+| Diagnostics page / logs | ✅ | ⚠️ copy details for support, request log, and a start log for Wine and Proton |
+
+\* Tested on 2026-11-16 on a Windows 11 VM (2 CPU cores, 12 GB RAM) with an empty library, using wLib 0.4.7. The app ran for a 90-second warm-up, then 4 minutes of samples every 5 seconds. RAM is the median private bytes of the app and all its child processes. F95zone Library was not part of this test.
+
+Other apps: [[Comparison]].
