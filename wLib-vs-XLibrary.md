@@ -135,7 +135,7 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for XLibrary 3.16.2. If 
 | Wine | ✅ | ✅ (+ Bottles on Linux; CrossOver, Whisky on macOS) |
 | Proton / umu-launcher | ✅ umu, Proton-GE download | ✅ umu, GE-Proton download; one-time Windows game setup |
 | Separate Wine prefix per game | ✅ | ✅ |
-| Native Linux runs of Windows builds | ✅ RPGM runner (Auto Detect for XP to MZ, one-click install with mkxp-z), NW.js fixes | ⚠️ EasyRPG (RPG Maker 2000/2003) |
+| Native Linux runs of Windows builds | ✅ RPGM runner (Auto detect for XP to MZ, one-click install with mkxp-z), NW.js fixes | ⚠️ EasyRPG (RPG Maker 2000/2003) |
 | Other runtimes | Java, built-in HTML player, Flash/Ruffle | Java, built-in HTML player, Ruffle, DOSBox, ScummVM |
 | Japanese locale | ✅ Wine/Proton locale on Linux, Locale Emulator on Windows | ✅ Locale Emulator |
 | Winecfg / Winetricks / runtime installs | ✅ | ❌ |

@@ -35,13 +35,13 @@ Set the **Runtime mode** on the **Compatibility** tab.
 
 | Mode | Use it for |
 |---|---|
-| **Auto Detect** | Most games. wLib chooses the mode from the files. |
-| **Linux Native** | Games with a Linux build. |
+| **Auto detect** | Most games. wLib chooses the mode from the files. |
+| **Linux native** | Games with a Linux build. |
 | **Wine / Proton** | Windows games. |
-| **RPGMaker Linux** | RPG Maker games, with the native Linux runner. |
-| **Custom Command** | Your own command. Use `%command%` for the path of the game file. |
+| **RPGMaker Linux runner** | RPG Maker games, with the native Linux runner. |
+| **Custom command** | Your own command. Use `%command%` for the path of the game file. |
 
-When the RPGMaker Linux runner is installed, **Auto Detect** uses it for RPG Maker XP, VX, VX Ace, MV and MZ games. For RPG Maker 2000 and 2003 games, see [EasyRPG Player](#easyrpg-player-rpg-maker-2000-and-2003).
+When the RPGMaker Linux runner is installed, **Auto detect** uses it for RPG Maker XP, VX, VX Ace, MV and MZ games. For RPG Maker 2000 and 2003 games, see [EasyRPG Player](#easyrpg-player-rpg-maker-2000-and-2003).
 
 ## Display server (Linux)
 
@@ -144,7 +144,7 @@ These tools are optional. Install them with your system's package manager. A too
 2. Click **Install**. wLib downloads one tested version from easyrpg.org and checks it. If you installed EasyRPG Player yourself, wLib finds it, or you can set its path in **Player program**.
 3. Some games need the RTP (the shared RPG Maker files). Set **RPG Maker 2000 RTP folder** and **RPG Maker 2003 RTP folder** if your games need them. When the 2003 folder is empty, wLib looks for the RTP in your Wine prefix.
 
-**Linux:** **Auto Detect** then plays RPG Maker 2000 and 2003 games with EasyRPG Player. The **Runtime** group of the game's **Compatibility** tab says which runtime **Auto Detect** chose. If it uses Wine, it also says why (EasyRPG Player is not installed, the game uses DynRPG patches that EasyRPG cannot run, or the game has Wine settings). To choose for one game, set **EasyRPG Player** to **On** or **Off (use Wine / Proton)**. The sandbox, launch options and launch commands work with EasyRPG Player too.
+**Linux:** **Auto detect** then plays RPG Maker 2000 and 2003 games with EasyRPG Player. The **Runtime** group of the game's **Compatibility** tab says which runtime **Auto detect** chose. If it uses Wine, it also says why (EasyRPG Player is not installed, the game uses DynRPG patches that EasyRPG cannot run, or the game has Wine settings). To choose for one game, set **EasyRPG Player** to **On** or **Off (use Wine / Proton)**. The sandbox, launch options and launch commands work with EasyRPG Player too.
 
 **Windows:** these games start `RPG_RT.exe` as before. To use EasyRPG Player for one game, turn on **Play with EasyRPG** on its **Compatibility** tab.
 

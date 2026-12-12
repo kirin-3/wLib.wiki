@@ -179,7 +179,7 @@ If a game is running, wLib waits. It tells you to close the game before it insta
 
 You can install a new game or an update from an archive that you downloaded yourself.
 
-- New game: click the arrow next to **Add game** on the **Library** page, then choose **Install from archive**.
+- New game: click the arrow next to **Add game** on the **Library** page, then choose **Install from archive**, or click **Install from archive** in the **Add game** window.
 - Update: open the game and choose **Install update** next to **Play** (or in the arrow menu next to **Download update**).
 
 Supported formats:

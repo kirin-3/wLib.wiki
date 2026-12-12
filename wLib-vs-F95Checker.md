@@ -127,7 +127,7 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for F95Checker 11.2.2 (b
 | Engine detection | ✅ from the game files | ⚠️ from the thread prefix |
 | Wine | ✅ | ✅ launch wrapper, a prefix per game (Linux, macOS) |
 | Proton / umu-launcher | ✅ umu, Proton-GE download | ⚠️ Proton that Steam or you installed, as a launch wrapper |
-| Native Linux runs of Windows builds | ✅ RPGM runner (Auto Detect for XP to MZ, one-click install with mkxp-z), NW.js fixes | ❌ |
+| Native Linux runs of Windows builds | ✅ RPGM runner (Auto detect for XP to MZ, one-click install with mkxp-z), NW.js fixes | ❌ |
 | Other runtimes | Java, built-in HTML player, Flash/Ruffle | ❌ (custom launch wrapper only) |
 | Japanese locale | ✅ Wine/Proton locale on Linux, Locale Emulator on Windows | ❌ |
 | Winecfg / Winetricks / runtime installs | ✅ | ❌ |

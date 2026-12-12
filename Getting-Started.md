@@ -66,14 +66,21 @@ Open the game's thread in your browser and click **Add to wLib**. wLib fills in 
 ### One game by hand
 
 1. On the **Library** page, click **Add game** (or press **Ctrl+N**).
-2. Enter the **Game title**.
-3. Click **Browse** next to **Path to executable** and choose the file that starts the game (for example `.exe` or `.sh`).
-4. Optionally add the game's F95Zone or LewdCorner thread, or paste a supported URL in **Other site page**, one per line. When an F95Zone thread is in the catalog, wLib can fill in its game details automatically.
-5. Click **Save to library**.
+2. Under **Links**, paste the game's F95Zone or LewdCorner thread URL if it has one, or paste a supported URL in **Other site pages**, one per line. When the thread is in the catalog, wLib fills in the game details and shows the game's cover, title, developer, latest version, rating and thread status, so you can see that it found the right game. A line under the thread field tells you what it filled. When the thread is not in the catalog, wLib reads the F95Zone thread after you save. If you paste a different thread link, wLib replaces the details it filled for the first one, but keeps what you typed.
+3. Check the **Game title**, or enter it.
+4. Click **Browse** next to **Path to executable** and choose the file that starts the game (for example `.exe` or `.sh`).
+5. To change how the game starts, open **Launch options**. It shows the launch mode (Linux) and the command-line arguments. Most games work with the default.
+6. Click **Save to library** (or press **Enter** in a field, or **Menu** on a controller). If something is missing, a short note above the button tells you what, and wLib moves to that field.
+
+wLib then shows a message with an **Open** button. If your filters, search or collection tab hide the new game, the message tells you.
 
 ![The Add game window](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/add-game.png)
 
-You can leave **Path to executable** empty when the game has a store link (wLib often fills one in from its catalog) or a LewdCorner thread. wLib then adds the game to your wishlist. If you also leave the version empty, wLib saves the latest version from its catalog.
+You can leave **Path to executable** empty when the game has an F95Zone thread, a LewdCorner thread or a store link (wLib often fills one in from its catalog). wLib then adds the game to your wishlist. If you also leave **Installed version** empty, wLib saves the latest version from its catalog. The note under the field shows that version.
+
+If you downloaded the game as an archive, click **Install from archive** at the bottom of the window in place of step 4. wLib unpacks the archive into your library folder and adds the game with the details you entered. See [Install from an archive](Updates-and-Downloads#install-from-an-archive) for the formats.
+
+If the game is already in your library, wLib tells you under the thread field. Click **Open the game** to go to it. If you close the window after you typed something, wLib asks before it discards your input.
 
 ### A folder with many games
 

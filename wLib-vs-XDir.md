@@ -125,7 +125,7 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for XDir 0.4.6 (2026-08-
 | Engine detection | ✅ | ❌ |
 | Wine | ✅ | ❌ (Windows only) |
 | Proton / umu-launcher | ✅ umu, Proton-GE download | ❌ |
-| Native Linux runs of Windows builds | ✅ RPGM runner (Auto Detect for XP to MZ, one-click install with mkxp-z), NW.js fixes | ❌ |
+| Native Linux runs of Windows builds | ✅ RPGM runner (Auto detect for XP to MZ, one-click install with mkxp-z), NW.js fixes | ❌ |
 | Other runtimes | Java, built-in HTML player, Flash/Ruffle | ❌ (.exe only) |
 | Japanese locale | ✅ Wine/Proton locale on Linux, Locale Emulator on Windows | ❌ |
 | Winecfg / Winetricks / runtime installs | ✅ | ❌ |

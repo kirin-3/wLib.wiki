@@ -121,7 +121,7 @@ Checked on 2026-11-27 for wLib 1.0.0, and on 2026-11-23 for f69 0.15.24, read fr
 | Engine detection | ✅ | ✅ |
 | Wine | ✅ | ❌ (custom launch command only) |
 | Proton / umu-launcher | ✅ umu, Proton-GE download | ❌ |
-| Native Linux runs of Windows builds | ✅ RPGM runner (Auto Detect for XP to MZ, one-click install with mkxp-z), NW.js fixes | ✅ mkxp-z (XP/VX/VX Ace), Ren'Py SDK and NW.js conversion, Ren'Py and Unity library fixes; checks for missing libraries before a launch |
+| Native Linux runs of Windows builds | ✅ RPGM runner (Auto detect for XP to MZ, one-click install with mkxp-z), NW.js fixes | ✅ mkxp-z (XP/VX/VX Ace), Ren'Py SDK and NW.js conversion, Ren'Py and Unity library fixes; checks for missing libraries before a launch |
 | Other runtimes | Java, built-in HTML player, Flash/Ruffle | ❌ |
 | Japanese locale | ✅ Wine/Proton locale on Linux, Locale Emulator on Windows | ❌ |
 | Winecfg / Winetricks / runtime installs | ✅ | ❌ |

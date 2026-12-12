@@ -37,6 +37,8 @@ In the game window:
 | **Y** | Open the **⋯** menu (Check for updates, Move, Uninstall and links) |
 | **LB** / **RB** | Previous or next tab |
 
+In the **Add game** window, focus starts in the F95Zone thread field. Press **Menu** to save the game. If something is missing, wLib moves to that field and a note above **Save to library** tells you what.
+
 ## TV mode
 
 TV mode makes the controls larger and collapses the sidebar. It is for a TV or the Steam Deck. Go to **Settings > Appearance > TV mode**:
