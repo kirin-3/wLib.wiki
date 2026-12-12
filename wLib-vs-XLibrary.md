@@ -2,7 +2,7 @@
 
 XLibrary is a closed-source Electron app for Windows, Linux and macOS. It shows ads for CharTale, a paid AI roleplay service from the XLibrary developer: CharTale has its own page in the sidebar and in **Settings**.
 
-Checked on 2026-12-12 for wLib 1.2.0, and on 2026-11-23 for XLibrary 3.16.2. If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).
+Checked on 2026-12-12 for wLib 1.2.0 and XLibrary 3.21.2. If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).
 
 ✅ supported · ⚠️ partial or limited · ❌ not found
 
@@ -11,10 +11,13 @@ Checked on 2026-12-12 for wLib 1.2.0, and on 2026-11-23 for XLibrary 3.16.2. If 
 **XLibrary has, wLib does not:**
 
 - Community reviews and similar-game picks in the game catalog (Showcase)
+- A Home page with shelves you arrange: continue playing, updates, play stats, catalog picks for you
 - More game sites (about 20), for example GOG, Getchu, Kagura Games and JAST Store
 - A Steam page: install, update and start the games of your Steam account
-- Machine translation of Ren'Py, RPG Maker and Twine games, and translations that other players share
+- Machine translation of Ren'Py, RPG Maker, Twine and Unity games, and translations that other players share. Reviews and game descriptions can be translated too
 - xdelta patches and patch programs, with one-click undo
+- Download patches and extras from the thread, and apply them with a backup
+- Game locale for Chinese and Korean games, not only Japanese
 - Install game updates with no click, keep older versions, and roll back to an older version
 - Game parts (seasons, books, patched builds), each with its own versions
 - About 20 file hosts, itch.io purchases and a JDownloader hand-off
@@ -79,8 +82,9 @@ Checked on 2026-12-12 for wLib 1.2.0, and on 2026-11-23 for XLibrary 3.16.2. If 
 | Search by other-language title or typo | ❌ | ✅ local semantic search |
 | Hide games | ⚠️ tag filters | ✅ hidden games, "Always hidden" tags |
 | Quick hide and PIN lock | ❌ | ✅ one shortcut hides the app and the game; PIN lock; blurred 18+ covers |
+| Home page | ❌ (the Library opens) | ✅ shelves you arrange: Continue, Favorites, Updates are out, play stats, catalog shelves and picks by the tags of your favorite games |
 | Gamepad / Steam Deck UI | ✅ controller navigation, TV mode | ✅ controller mode, Deck mode, button glyphs, haptics |
-| Themes | Light/dark, accent, 80–150% scale | Light/dark |
+| Themes | Light, dark, system; accent color; 80–150% scale | Light, dark, system; accent color (presets or any color), tinted background |
 
 ## Sources and metadata
 
@@ -105,6 +109,8 @@ Checked on 2026-12-12 for wLib 1.2.0, and on 2026-11-23 for XLibrary 3.16.2. If 
 | Install updates | ✅ one click downloads the update and installs it over the old version; saves move to it. You start it | ✅ automatic, next to the old version, with saves copied |
 | Keep or roll back to older versions | ❌ | ✅ keep a number of old versions; roll back and restore saves |
 | Desktop notifications | ✅ (Linux) | ✅ |
+| Patches and extras from the thread | ❌ | ✅ downloads them and offers to apply them, with a backup first |
+| Older versions and other builds from the thread | ❌ | ✅ older versions, compressed builds, other builds and episodes |
 | In-app downloads | ✅ via extension: MEGA, Pixeldrain, Gofile, Buzzheavier, Mediafire, Mixdrop +4; F95 and LewdCorner links | ✅ through plugins: ~20 hosts, itch.io purchases, JDownloader hand-off; host order you set |
 | Downloads queue | ✅ one queue: reorder, start now, pause/resume, shared speed limit, pause while playing or on battery | ✅ one queue: reorder, start now, shared speed limit, pause while playing or on battery, free-space check |
 | File host accounts | ✅ MEGA, Pixeldrain | ✅ MEGA, Pixeldrain |
@@ -124,7 +130,7 @@ Checked on 2026-12-12 for wLib 1.2.0, and on 2026-11-23 for XLibrary 3.16.2. If 
 | Save editor | ✅ RPG Maker MV/MZ and XP/VX/VX Ace: gold, items, actors, switches, variables, raw save data; backup before each change | ❌ |
 | Unity BepInEx | ✅ installer (+ best-effort decensor packs) | ❌ |
 | Mod recipes / universal mods | ⚠️ install recipes for one game: mod files, checksums and where they go; share one and apply it in one step. No universal mods | ❌ |
-| Machine translation | ❌ | ✅ Ren'Py, RPG Maker, Twine; DeepL, Google, OpenRouter, Venice, Ollama, LM Studio, OpenAI-compatible; share translations; MTool |
+| Machine translation | ❌ | ✅ Ren'Py, RPG Maker, Twine, Unity (experimental for IL2CPP); translates reviews and game descriptions; DeepL, Google, OpenRouter, Venice, Ollama, LM Studio, OpenAI-compatible; share translations; MTool |
 | Cheat Engine | ✅ Lunar Engine | ❌ |
 | Disk usage page | ✅ Storage: size on disk of games, save backups, Wine prefixes, downloads, torrents and caches; cleanup with a preview, marked Safe, Review or Risky | ✅ size of games, downloads, caches and backups, with cleanup |
 
@@ -138,7 +144,7 @@ Checked on 2026-12-12 for wLib 1.2.0, and on 2026-11-23 for XLibrary 3.16.2. If 
 | Separate Wine prefix per game | ✅ | ✅ |
 | Native Linux runs of Windows builds | ✅ RPGM runner (Auto detect for XP to MZ, one-click install with mkxp-z), EasyRPG Player (RPG Maker 2000/2003), NW.js fixes | ⚠️ EasyRPG (RPG Maker 2000/2003) |
 | Other runtimes | Java, built-in HTML player, Flash/Ruffle, EasyRPG Player | Java, built-in HTML player, Ruffle, DOSBox, ScummVM |
-| Japanese locale | ✅ Wine/Proton locale on Linux, Locale Emulator on Windows | ✅ Locale Emulator |
+| Game locale | ⚠️ Japanese only: Wine/Proton locale on Linux, Locale Emulator on Windows | ✅ Japanese, Chinese (Simplified, Traditional), Korean: locale variables on Linux and under Wine/Proton, Locale Emulator on Windows |
 | Winecfg / Winetricks / runtime installs | ✅ | ❌ |
 | GameMode / MangoHud | ✅ (+ gamescope) | ❌ |
 | Sandbox | ✅ bubblewrap, Sandboxie-Plus; on or off per game (+ on for new games, if you choose) | ⚠️ Sandboxie (Windows) |
@@ -158,6 +164,6 @@ Checked on 2026-12-12 for wLib 1.2.0, and on 2026-11-23 for XLibrary 3.16.2. If 
 | Browser extension | ✅ Chrome, Firefox (F95, LewdCorner, DLsite, VNDB, Ryuugames, Steam) | ✅ Chrome, Firefox |
 | Diagnostics page / logs | ✅ | ✅ |
 
-\* Tested on 2026-11-16 on a Windows 11 VM (2 CPU cores, 12 GB RAM) with empty libraries, using wLib 0.4.7, XLibrary 3.13.0, Atlas 0.9.14 and f69 0.14.1. Each app ran for a 90-second warm-up, then 4 minutes of samples every 5 seconds. RAM is the median private bytes of the app and all its child processes. XLibrary 3.16.2 was not measured again.
+\* Tested on 2026-11-16 on a Windows 11 VM (2 CPU cores, 12 GB RAM) with empty libraries, using wLib 0.4.7, XLibrary 3.13.0, Atlas 0.9.14 and f69 0.14.1. Each app ran for a 90-second warm-up, then 4 minutes of samples every 5 seconds. RAM is the median private bytes of the app and all its child processes. XLibrary 3.21.2 was not measured again.
 
 Other apps: [[Comparison]].
