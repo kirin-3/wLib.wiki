@@ -12,7 +12,7 @@ How wLib compares with other game managers for F95Zone and LewdCorner games. Eac
 
 ## Overview
 
-Checked on 2026-12-12 for wLib 1.2.0, F95zone Library 1.9.17, LewdCorner Launcher 1.2.0 and XLibrary 3.21.2, and on 2026-11-23 for Atlas 0.9.15 (nightly), f69 0.15.24, F95Checker 11.2.2 (beta) and XDir 0.4.6.
+Checked on 2026-12-12 for wLib 1.2.0, F95zone Library 1.9.17, LewdCorner Launcher 1.2.0, XLibrary 3.21.2 and F95Checker 11.2.2 (beta), and on 2026-11-23 for Atlas 0.9.15 (nightly), f69 0.15.24 and XDir 0.4.6.
 
 | | wLib | XLibrary | Atlas | f69 | F95Checker | XDir | F95zone Library | LewdCorner Launcher |
 |---|---|---|---|---|---|---|---|---|

@@ -4,7 +4,7 @@ F95Checker is an open-source (GPLv3) update checker and library tool for F95Zone
 
 F95Checker does not manage your game files. It tells you about updates and starts your games, and you download and move the files yourself. wLib can also download, install and update your games.
 
-Checked on 2026-12-12 for wLib 1.2.0, and on 2026-11-23 for F95Checker 11.2.2 (beta, last commit 2026-11-23), read from each app's source. If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).
+Checked on 2026-12-12 for wLib 1.2.0 and F95Checker 11.2.2 (beta, last app commit 2026-11-23), read from each app's source. If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).
 
 ✅ supported · ⚠️ partial or limited · ❌ not found in the source
 
