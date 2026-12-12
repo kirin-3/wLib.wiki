@@ -108,8 +108,8 @@ Checked on 2026-12-12 for wLib 1.2.0 and XLibrary 3.21.2. If something here is o
 | Install updates | ✅ one click downloads the update and installs it over the old version; saves move to it. You start it | ✅ automatic, next to the old version, with saves copied |
 | Keep or roll back to older versions | ❌ | ✅ keep a number of old versions; roll back and restore saves |
 | Desktop notifications | ✅ (Linux) | ✅ |
-| Patches and extras from the thread | ✅ Get mod from thread (Mods tab): downloads them and adds them as mods, which you can turn off | ✅ downloads them and offers to apply them, with a backup first |
-| Older versions and other builds from the thread | ⚠️ older versions and other platforms; compressed builds and episodes show as normal builds | ✅ older versions, compressed builds, other builds and episodes |
+| Patches and extras from the thread | ✅ Get mod from thread (Mods tab) or Additional files in the Download update window: downloads them and adds them as mods, which you can turn off | ✅ downloads them and offers to apply them, with a backup first |
+| Older versions and other builds from the thread | ✅ older versions, other platforms, compressed builds, other builds and episodes, each in its own group | ✅ older versions, compressed builds, other builds and episodes |
 | In-app downloads | ✅ via extension: MEGA, Pixeldrain, Gofile, Buzzheavier, Mediafire, Mixdrop +4; F95 and LewdCorner links | ✅ through plugins: ~20 hosts, itch.io purchases, JDownloader hand-off; host order you set |
 | Downloads queue | ✅ one queue: reorder, start now, pause/resume, shared speed limit, pause while playing or on battery | ✅ one queue: reorder, start now, shared speed limit, pause while playing or on battery, free-space check |
 | File host accounts | ✅ MEGA, Pixeldrain | ✅ MEGA, Pixeldrain |

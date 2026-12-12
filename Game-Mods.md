@@ -25,7 +25,7 @@ A password-protected archive asks for the password.
 
 For a game with an F95Zone or LewdCorner thread, click **Get mod from thread** on the **Mods** tab.
 
-- The list shows only the mods, patches, extras and translations of the thread. Nothing is chosen for you.
+- The list shows only the mods, patches, extras and translations of the thread: also cheats, walkthroughs, guides, galleries and unlockers, save files, soundtracks, art books, DLC, and uncensor and decensor patches. Nothing is chosen for you.
 - A **Patch** can also be a game update patch. Read the thread before you add it as a mod.
 - Choose a mirror, then click **Download** (wLib downloads it) or **Open in browser** (you download it, wLib finds the file in your browser downloads folder).
 - A mod download can run at the same time as the game's own update download.
@@ -33,6 +33,10 @@ For a game with an F95Zone or LewdCorner thread, click **Get mod from thread** o
 When the download is ready, click **Add as mod** on the **Downloads** page or in the message. The **Mods** tab opens with the preview. **Made for** is the thread version.
 
 After you add the mod, the download leaves the **Downloads** page. wLib deletes a file that it downloaded. A file in your browser downloads folder stays. wLib does not offer that file as an update of the game.
+
+### Extras in the Download update window
+
+For an installed game, **Download update** also lists the thread's extras under **Additional files**. Each extra has its own **Download** button. The download is the same as with **Get mod from thread**, and the window stays open for the game download. See [Builds in the download window](Updates-and-Downloads#builds-in-the-download-window).
 
 ## Turn mods on and off
 

@@ -93,6 +93,20 @@ For an F95Zone mirror that uses F95's download page, press **Continue** in the b
 
 *The window shows the archive password, the file hosts for each build and the RPDL torrents.*
 
+### Builds in the download window
+
+wLib reads the thread's download area and sorts the builds:
+
+- **First**: the builds for your system. The normal (full) build comes first. A **Compressed** build is a smaller download of the same version, usually with lighter images and video. Patches come last.
+- **Other platforms**: builds for Mac, Android or iOS. Closed at the start.
+- **Other builds and episodes**: other editions (for example a 4K edition) and other episodes or chapters. Closed at the start. When a thread lists several episodes, the episode that matches the thread's version is the normal build.
+- **Older versions**: builds in an "Old versions" spoiler or under an "Old versions" line. Each shows its section and label, for example "Old versions · v0.5". Closed at the start.
+- **Additional files**: mods, cheats, walkthroughs, save files, translations, soundtracks and other extras from the thread. Closed at the start. Shows only for an installed game. For a wishlisted game, a line says to install the game first to add mods.
+
+wLib chooses a normal build for your system with a host it can download from. When no normal build has such a host, it chooses a compressed build. It never chooses an edition, an episode, an older version, a patch or an extra for you. **Download selected** on the **Updates** page uses the same rule.
+
+Each additional file has its own **Download** button (or **Open in browser** for other hosts). It adds a mod download to the **Downloads** page and the window stays open, so you can also start the game download. When the mod download is ready, click **Add as mod**. See [[Game Mods]].
+
 ### DLsite and Ryuugames
 
 The download window has a site switch when a game can download from more than one site.
