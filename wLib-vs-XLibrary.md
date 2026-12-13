@@ -155,7 +155,7 @@ Checked on 2026-12-12 for wLib 1.2.0 and XLibrary 3.21.2. If something here is o
 
 | Feature | wLib | XLibrary |
 |---|---|---|
-| Import from other apps | F95Checker, Atlas, XLibrary, f69, Game-List, Playnite | F95Checker, Game-List / gamelist.xml, Playnite, older XLibrary |
+| Import from other apps | F95Checker, Atlas, XLibrary, f69, Game-List, Playnite, F95zone Library, LewdCorner Launcher | F95Checker, Game-List / gamelist.xml, Playnite, older XLibrary |
 | Undo an import | ❌ | ✅ for 30 minutes |
 | Export / backup | ✅ JSON, optional passphrase | ✅ JSON export, local backups, plugin exports |
 | Cloud sync | ✅ folder, Dropbox, Google Drive (encrypted) | ✅ Google Drive |

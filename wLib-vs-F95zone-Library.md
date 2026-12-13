@@ -168,7 +168,7 @@ Checked on 2026-12-12 for wLib 1.2.0 and F95zone Library 1.9.17. If something he
 
 | Feature | wLib | F95zone Library |
 |---|---|---|
-| Import from other apps | F95Checker, Atlas, XLibrary, f69, Game-List, Playnite | F95Checker, XLibrary, wLib (encrypted exports too), CSV |
+| Import from other apps | F95Checker, Atlas, XLibrary, f69, Game-List, Playnite, F95zone Library, LewdCorner Launcher | F95Checker, XLibrary, wLib (encrypted exports too), CSV |
 | Export / backup | ✅ JSON, optional passphrase | ✅ JSON: games, lists, shelves, notes and play time |
 | Cloud sync | ✅ folder, Dropbox, Google Drive (encrypted) | ❌ (play time adds up across PCs through your F95 account) |
 | Browser extension | ✅ Chrome, Firefox (F95, LewdCorner, DLsite, VNDB, Ryuugames, Steam) | ❌ |

@@ -41,7 +41,7 @@ Checked on 2026-12-12 for wLib 1.2.0 and F95Checker 11.2.2 (beta, last app commi
 - Browse the full game catalog (Discover), not only your library
 - Custom play statuses, collections, smart collections and a wishlist
 - Export, backup and cloud sync
-- Import from other apps (6 apps, F95Checker included)
+- Import from other apps (8 apps, F95Checker included)
 
 ## General
 
@@ -142,7 +142,7 @@ Checked on 2026-12-12 for wLib 1.2.0 and F95Checker 11.2.2 (beta, last app commi
 
 | Feature | wLib | F95Checker |
 |---|---|---|
-| Import from other apps | F95Checker, Atlas, XLibrary, f69, Game-List, Playnite | ❌ (thread links, browser bookmarks, URL shortcut files) |
+| Import from other apps | F95Checker, Atlas, XLibrary, f69, Game-List, Playnite, F95zone Library, LewdCorner Launcher | ❌ (thread links, browser bookmarks, URL shortcut files) |
 | Export / backup | ✅ JSON, optional passphrase | ⚠️ thread links only |
 | Cloud sync | ✅ folder, Dropbox, Google Drive (encrypted) | ❌ |
 | Browser extension | ✅ Chrome, Firefox (F95, LewdCorner, DLsite, VNDB, Ryuugames, Steam) | ✅ Chrome, Firefox (F95 only): add games, library icons and tag highlights on the forum |

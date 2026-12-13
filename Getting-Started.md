@@ -10,7 +10,7 @@ The first time you open wLib, a short six-step setup guide opens: **Welcome**, *
 
 - **Game catalog**: turn the shared game catalog on or off, with a summary of what it gives and what wLib sends. On a new install, wLib waits to contact the catalog server until you leave this step or finish setup.
 - **Sources**: turn on the sites you want wLib to use: F95Zone, LewdCorner, DLsite, VNDB, Ryuugames, Steam, itch.io and Anime-Sharing. All are on by default. wLib asks before it turns F95Zone off, because F95Zone gives most version checks. You can also choose whether wLib should **Find LewdCorner threads** in the catalog (only while LewdCorner is on).
-- **Import from other apps**: import your existing library from F95Checker, Atlas, XLibrary, f69, Playnite or Game-List right inside setup, or press **Next** to skip it. After you click **Inspect Library**, the main button changes to **Import N games**. Click it to import, or click **Skip import** to go on without importing.
+- **Import from other apps**: import your existing library from F95Checker, Atlas, XLibrary, f69, Playnite, Game-List, F95zone Library or LewdCorner Launcher right inside setup, or press **Next** to skip it. After you click **Inspect Library**, the main button changes to **Import N games**. Click it to import, or click **Skip import** to go on without importing.
 - **Browser extension**: short install steps for Chrome/Chromium/Edge and Firefox, with a live pairing status that updates as soon as you allow the extension. In Steam Gaming Mode there is no desktop browser, so this step only tells you to set up the extension later in Desktop Mode.
 - **Done**: a summary of your choices. If you did not import games or pair the extension, it says **Setup is finished** and how many things are left for later. Click **Import games** or **Pair now** to go back to that step. If your library already has games, the import counts as done.
 
@@ -96,7 +96,7 @@ wLib guesses the title, version and engine from the folder names and files. Chec
 
 ### From another app
 
-wLib can import your library from F95Checker, Atlas, XLibrary, f69, Game-List and Playnite. Go to **Import / Export > From another app**. See [[Sync and Backup]].
+wLib can import your library from F95Checker, Atlas, XLibrary, f69, Game-List, Playnite, F95zone Library and LewdCorner Launcher. Go to **Import / Export > From another app**. See [[Sync and Backup]].
 
 ## 4. Check for updates
 

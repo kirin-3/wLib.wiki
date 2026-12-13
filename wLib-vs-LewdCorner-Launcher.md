@@ -54,7 +54,7 @@ Checked on 2026-12-12 for wLib 1.2.0 and LewdCorner Launcher 1.2.0. If something
 - Light theme, accent color and interface scale
 - Cloud sync between PCs (folder, Dropbox, Google Drive), and JSON export
 - Browser extension
-- Import from other apps (6 apps)
+- Import from other apps (8 apps, including LewdCorner Launcher)
 
 ## General
 
@@ -176,11 +176,15 @@ Checked on 2026-12-12 for wLib 1.2.0 and LewdCorner Launcher 1.2.0. If something
 
 | Feature | wLib | LewdCorner Launcher |
 |---|---|---|
-| Import from other apps | F95Checker, Atlas, XLibrary, f69, Game-List, Playnite | ❌ |
+| Import from other apps | F95Checker, Atlas, XLibrary, f69, Game-List, Playnite, F95zone Library, LewdCorner Launcher | ❌ |
 | Export / backup | ✅ JSON, optional passphrase | ❌ |
 | Cloud sync | ✅ folder, Dropbox, Google Drive (encrypted) | ⚠️ through your LewdCorner account: statuses, favorites, versions and play time; linked games also go to My Games on the site |
 | Browser extension | ✅ Chrome, Firefox (F95, LewdCorner, DLsite, VNDB, Ryuugames, Steam) | ❌ |
 | Diagnostics page / logs | ✅ | ❌ |
+
+## Moving from LewdCorner Launcher
+
+You can import your LewdCorner Launcher library directly in wLib under **Import / Export > From another app**. wLib finds `library.json` in the launcher's data folder (`~/.local/share/com.lewdcorner.checker/library.json` on Linux, `%APPDATA%\com.lewdcorner.checker\library.json` on Windows), reads only the game list (never your API key or device secret), and leaves the launcher's files unchanged. Covers and screenshots come in during the LewdCorner update check after the import. See [[Sync and Backup]] for details.
 
 \* Tested on 2026-11-16 on a Windows 11 VM (2 CPU cores, 12 GB RAM) with an empty library, using wLib 0.4.7. The app ran for a 90-second warm-up, then 4 minutes of samples every 5 seconds. RAM is the median private bytes of the app and all its child processes. LewdCorner Launcher was not part of this test.
 

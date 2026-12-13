@@ -123,10 +123,13 @@ Go to **Import / Export > From another app**. wLib can import from:
 - Game-List
 - Playnite
 - F95zone Library
+- LewdCorner Launcher
 
 ![Import / Export, From another app](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/import-other-apps.png)
 
 For **F95zone Library**, first export your library inside that app (**Settings › Export my library**) to create `f95zone-library.json`. wLib reads only that JSON export file (checked in your `Downloads` and `Documents` folders, or you can pick any file). Games that are not on this PC (for example, watched threads or games whose exported folder is missing) come in as wishlist games by default. Turn off **Also add games not on this PC (as wishlist)** if you only want to add games whose folder wLib can use on this computer; games that are already in wLib still update either way.
+
+For **LewdCorner Launcher**, wLib reads `library.json` directly from the launcher's data folder (`~/.local/share/com.lewdcorner.checker/library.json` on Linux, `%APPDATA%\com.lewdcorner.checker\library.json` on Windows, or you can pick the file). wLib reads only the `games` list and never reads, copies or stores your LewdCorner API key or device secret. It imports your titles, versions, play statuses, favorites, notes, collections, playtime, dates, star ratings, launch arguments, executables and cached LewdCorner info (developer, tags, overview, rating, engine and thread state). Covers and preview images are not imported from the launcher; the LewdCorner update check after the import fills them in (see [[Updates and Downloads]]). Tracked games and games whose folder cannot be used on this PC come in as wishlist games by default, controlled by **Also add games not on this PC (as wishlist)**.
 
 For games that are already in wLib, choose one:
 

@@ -137,7 +137,7 @@ Checked on 2026-12-12 for wLib 1.2.0, and on 2026-11-23 for Atlas 0.9.15 (nightl
 
 | Feature | wLib | Atlas |
 |---|---|---|
-| Import from other apps | F95Checker, Atlas, XLibrary, f69, Game-List, Playnite | F95Checker, XLibrary |
+| Import from other apps | F95Checker, Atlas, XLibrary, f69, Game-List, Playnite, F95zone Library, LewdCorner Launcher | F95Checker, XLibrary |
 | Export / backup | ✅ JSON, optional passphrase | ❌ |
 | Cloud sync | ✅ folder, Dropbox, Google Drive (encrypted) | ❌ |
 | Browser extension | ✅ Chrome, Firefox (F95, LewdCorner, DLsite, VNDB, Ryuugames, Steam) | ✅ Chrome, Firefox, Edge (F95, LewdCorner) |

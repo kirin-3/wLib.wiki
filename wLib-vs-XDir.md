@@ -140,7 +140,7 @@ Checked on 2026-12-12 for wLib 1.2.0, and on 2026-11-23 for XDir 0.4.6 (2026-08-
 
 | Feature | wLib | XDir |
 |---|---|---|
-| Import from other apps | F95Checker, Atlas, XLibrary, f69, Game-List, Playnite | ❌ (only from XDir 0.2.0) |
+| Import from other apps | F95Checker, Atlas, XLibrary, f69, Game-List, Playnite, F95zone Library, LewdCorner Launcher | ❌ (only from XDir 0.2.0) |
 | Export / backup | ✅ JSON, optional passphrase | ✅ .zip package with metadata and source links (no game files) |
 | Cloud sync | ✅ folder, Dropbox, Google Drive (encrypted) | ❌ |
 | Browser extension | ✅ Chrome, Firefox (F95, LewdCorner, DLsite, VNDB, Ryuugames, Steam) | ⚠️ Chrome and Firefox as an unpacked or temporary add-on (F95, DLsite, itch.io): sends page metadata to the app |

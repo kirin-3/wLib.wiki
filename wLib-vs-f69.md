@@ -135,7 +135,7 @@ Checked on 2026-12-12 for wLib 1.2.0, and on 2026-11-23 for f69 0.15.24, read fr
 
 | Feature | wLib | f69 |
 |---|---|---|
-| Import from other apps | F95Checker, Atlas, XLibrary, f69, Game-List, Playnite | F95Checker (move, copy or link in place), XLibrary |
+| Import from other apps | F95Checker, Atlas, XLibrary, f69, Game-List, Playnite, F95zone Library, LewdCorner Launcher | F95Checker (move, copy or link in place), XLibrary |
 | Export / backup | ✅ JSON, optional passphrase | ✅ F95Checker database export, automatic database backups |
 | Cloud sync | ✅ folder, Dropbox, Google Drive (encrypted) | ❌ |
 | Browser extension | ✅ Chrome, Firefox (F95, LewdCorner, DLsite, VNDB, Ryuugames, Steam) | ❌ (planned) |
