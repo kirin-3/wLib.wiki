@@ -28,8 +28,8 @@ When wLib installs an update, it moves your saves to the new version. When you u
 
 - **Developer console**: turns the Ren'Py console on or off. **Also enable developer mode** adds a small script to the `game` folder. Developer mode changes how some games behave.
 - **Archives**: extracts `.rpa` archives.
-  - **Extract to a folder**: the game does not change.
-  - **Extract into the game folder**: script files are not extracted, and existing files stay. Edited files then replace the files in the archive.
+  - **Extract to a folder**: the game does not change. On Windows, and on Linux exFAT or FAT drives, file names that the drive does not allow (`<>:"|?*`, trailing dots or spaces, reserved names) are changed with `_`, and colliding names get ` (2)`, ` (3)`, and so on.
+  - **Extract into the game folder**: script files are not extracted, and existing files stay. Edited files then replace the files in the archive. On Windows, and on Linux exFAT or FAT drives, entries whose names the drive does not allow are skipped (and counted as skipped) so the game keeps loading them from the archive.
 - **Universal Ren'Py Mod (URM)**: turns URM on or off.
 
 ## RPG Maker MV and MZ
@@ -43,7 +43,7 @@ When wLib installs an update, it moves your saves to the new version. When you u
 
 ## RPG Maker XP, VX and VX Ace
 
-- **Extract**: extracts `.rgssad`, `.rgss2a` and `.rgss3a` archives to a folder or into the game folder. Existing files in the game folder stay.
+- **Extract**: extracts `.rgssad`, `.rgss2a` and `.rgss3a` archives to a folder or into the game folder. Existing files in the game folder stay. On Windows, and on Linux exFAT or FAT drives, extracting to a folder changes names that the drive does not allow with `_` (and numbers collisions as ` (2)`, ` (3)`, …), while extracting into the game folder skips those entries and counts them as skipped.
 - **Use extracted files in-game**: renames each archive to `<name>.wlib-backup`, so the game loads the extracted files. Turn it off to rename the archives back.
 - **Save editor**: edits gold, items, actors, switches, variables or the raw save data. It is below the save backups. See [RPG Maker save editor](#rpg-maker-save-editor).
 

@@ -209,6 +209,8 @@ wLib moves your saves to the new version and removes the old version. It also fi
 
 wLib skips `.DS_Store`, `Thumbs.db`, `desktop.ini`, `__MACOSX` folders, and Mac `._` sidecar files whose original is in the same folder. On Windows, installs to NAS libraries use the faster network install path for mapped drives and UNC paths.
 
+On Windows, and on Linux drives that reject Windows-unsafe names (such as exFAT or FAT), `.zip` and tar installs replace `<>:"|?*` and control characters with `_`, drop trailing dots and spaces, prefix reserved names (`CON`, `NUL`, `COM1`–`COM9`, `LPT1`–`LPT9`) with `_`, and number colliding names as ` (2)`, ` (3)`, and so on. On Linux, a `.7z` or `.rar` archive with such a name stops before extracting and tells you to install to a folder on a different drive (on Windows, 7-Zip renames them itself).
+
 ![The Install update window](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/install-archive.png)
 
 ### Password-protected archives

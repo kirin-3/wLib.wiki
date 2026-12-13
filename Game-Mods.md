@@ -118,3 +118,4 @@ If wLib or the computer stopped while mods were changing, wLib undoes the unfini
 - **Before you go back to an older version of wLib, turn all mods off.** Older versions do not know about mods. The mod files stay in the game folder, and the game's own files stay in `.wlib-mods`.
 - For Ren'Py games, wLib also handles the compiled `.rpyc` files beside a mod's `.rpy` files.
 - Letter case does not matter: a mod file named `Pictures/cg.png` replaces the game's `pictures/cg.png`.
+- On Windows, and on Linux exFAT or FAT drives, mod `.zip` and tar archives change file names that the drive does not allow (`<>:"|?*` to `_`, trailing dots and spaces removed, reserved names prefixed with `_`, colliding names numbered ` (2)`, ` (3)`, …). On Linux, if a `.7z` or `.rar` mod archive contains such a name on a drive that rejects it, wLib stops before extracting and asks you to use a folder on a different drive.
