@@ -122,8 +122,11 @@ Go to **Import / Export > From another app**. wLib can import from:
 - f69
 - Game-List
 - Playnite
+- F95zone Library
 
 ![Import / Export, From another app](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/import-other-apps.png)
+
+For **F95zone Library**, first export your library inside that app (**Settings › Export my library**) to create `f95zone-library.json`. wLib reads only that JSON export file (checked in your `Downloads` and `Documents` folders, or you can pick any file). Games that are not on this PC (for example, watched threads or games whose exported folder is missing) come in as wishlist games by default. Turn off **Also add games not on this PC (as wishlist)** if you only want to add games whose folder wLib can use on this computer; games that are already in wLib still update either way.
 
 For games that are already in wLib, choose one:
 
