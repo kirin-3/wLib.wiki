@@ -93,7 +93,7 @@ Mods from a recipe show **From recipe:** and the recipe name.
 
 ### Make and share a recipe
 
-1. Add the mods to a game and check that the game works.
+1. Add the mods to a game with **Add mod from file** or **Add mod from folder** and check that the game works. **Make a recipe** stays off until the game has at least one mod.
 2. Click **Make a recipe**, enter a name and notes, and tick the mods. To make sure the recipe is only used on the same game files, tick **Require the game files these mods replace**.
 3. Click **Export** next to the recipe and choose a folder. Share the `.wlib-recipe.json` file and say where to download each mod file.
 
