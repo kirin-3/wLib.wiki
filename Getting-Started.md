@@ -123,7 +123,7 @@ Press **Ctrl+F** to search titles, aliases, developers, tags or engines. Press *
 
 Click **Filters** to show the filter pane. In a window narrower than about 1080 pixels, the filters open as a panel over your games. Press **Esc** or click outside the panel to close it.
 
-- **Updates available** finds releases you can update to. **Unplayed update** finds games whose installed version differs from the one you last played. **New since finished** compares the current version with the one you finished.
+- Under **Quick filters**, the number beside **Updates available** shows how many games have an update. **New since finished** compares the current version with the one you finished. **Unplayed update** finds games whose installed version differs from the one you last played.
 - Every filter value is a button. Click it to show only games that match. Click it again to remove it.
 - To hide games that match a value, point to the value and click **−**. You can also hold **Alt** and click, or press **-** on a focused value. On a controller, select the value and press **X**. A hidden (excluded) value is red, with a line through its name. You can exclude sources, engines and tags.
 - Each section tells you how its values combine: **any of**, **all of** or **one of**. Click the **X** next to a section to clear it.
