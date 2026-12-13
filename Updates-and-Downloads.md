@@ -32,11 +32,13 @@ Click **Settings** on the **Updates** page.
 
 Each game row has an arrow next to its main button (**More update actions**). It lists the other actions for that game, and **Open** and **Copy link** for the page of the site that has the new version, for example **Open LC thread** and **Copy LC thread link**. Paste a copied link into a private (incognito) browser window to read the page there.
 
-Select one or more games in the results, then click one of these:
+To bring a selection over from the Library, select your games and choose **Updates > Review downloads in Updates**. On small screens, open **Actions** first. wLib checks the games it can download, including selected games hidden by your filters. Games already running, downloading or ready to install stay unchecked.
+
+Review the checked games and adjust your selection. Downloads start only when you choose **Download selected**. If you installed the new version yourself, choose **Mark updated** instead.
 
 | Button | What it does |
 |---|---|
-| **Download selected** | Downloads and installs the new version. |
+| **Download selected** | Queues matching builds for download. If a game needs a choice, the row tells you what to do. |
 | **Mark updated** | Records the new version without a download. Use this if you updated the game yourself. |
 | **Skip version** | Hides this version. You can undo a skip at any time. |
 | **Re-check** | Checks the game again. |
