@@ -32,9 +32,9 @@ Click **Discover** in the sidebar.
 | **Status** | Ongoing, Completed, On hold or Abandoned. For a visual novel with no F95Zone or LewdCorner thread, the status comes from VNDB: finished is Completed and cancelled is Abandoned. The number next to each status counts the whole catalog, not the games that your other filters show. |
 | **F95 rating** | A minimum rating: **3.5+**, **4.0+** or **4.5+**. Click the picked rating again to clear it. It uses the same number as the star on each card: the weighted rating, or the F95 rating when the number of reviews is not known yet. |
 | **Engines** | Ren'Py, RPGM, Unity and others. Click an engine to show only its games. You cannot exclude an engine. |
-| **Tags** | F95Zone and LewdCorner tags. Click a tag to require it. Click it again to clear it. Exclude a tag to hide the games with it. A game must have all required tags and no excluded tag. |
+| **Tags** | F95Zone and LewdCorner tags. Click a tag to require it. Click it again to clear it. Exclude a tag to hide the games with it. Use the **All of** / **Any of** switch next to the heading to match games with every included tag (**All of**, default) or at least one included tag (**Any of**). Excluded tags always hide matching games. |
 
-Click a section name, for example **Tags**, to close or open that section. wLib remembers which sections are open. The words beside a section name tell how its values combine: **any of**, **one of** or **all of**. A section with filters on shows **×** beside its name: click it to clear only that section.
+Click a section name, for example **Tags**, to close or open that section. wLib remembers which sections are open. The words beside a section name tell how its values combine: **any of** or **one of** (and **Tags** has the **All of** / **Any of** switch). A section with filters on shows **×** beside its name: click it to clear only that section. **Clear all** resets **Tags** back to **All of**.
 
 **Tags** shows the 12 tags with the most games. Click **Show all** to see every tag, and **Show fewer** to go back. Tags that you included or excluded always show. **Search all tags** searches every tag, also the ones that show only after **Show all**.
 
