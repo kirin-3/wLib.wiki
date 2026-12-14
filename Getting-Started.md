@@ -170,7 +170,7 @@ Click a game to open its window. It has these tabs:
 
 When you scroll down in a tab, the top of the window gets smaller: it shows a small cover, the title and the play status, and the tabs stay at the top. Click the title, or scroll back to the top, to see the full top again. **Favorite**, **More actions** and **Close** stay in the top-right corner.
 
-Under the title are the play status and **Open F95 thread** (or the primary page of the game). The **⋯** (**More actions**) menu has **Check for updates**, **Copy link** for each thread, and **Open** for the other thread. Then, below a line, are **Move…**, **Uninstall…** and **Remove from library** (the last two in red). The result of **Check for updates** shows under the title for a few seconds.
+Under the title are the play status and **Open F95 thread** (or the primary page of the game). The **⋯** (**More actions**) menu has **Check for updates**, **Copy link** for each thread, **Open** for the other thread, and **Open folder** for an installed game. Then, below a line, are **Move…**, **Uninstall…** and **Remove from library** (the last two in red). The result of **Check for updates** shows under the title for a few seconds.
 
 #### Sources and fields
 
