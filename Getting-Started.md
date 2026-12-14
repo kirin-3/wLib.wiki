@@ -22,6 +22,8 @@ You can press **Back** on any step after Welcome, or **Skip setup** (bottom left
 
 To open the guide again later, go to **Settings > Advanced** and click **Show setup again**.
 
+**Settings > Advanced** also has **Graphics rendering**: **Automatic** (the GPU, the default) or **Software** (slower, but works without a working graphics driver). A change applies after you restart wLib. If wLib crashes in the GPU, it switches to **Software** by itself; see [[Troubleshooting]].
+
 ## The main pages
 
 The sidebar has these pages:

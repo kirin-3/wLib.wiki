@@ -8,8 +8,16 @@ The builds are not signed yet. Click **More info**, then **Run anyway**.
 **The AppImage does not start on Ubuntu.**
 Ubuntu 22.04 and newer need `libfuse2`. Install it with `sudo apt install libfuse2`. Or use the `.deb` or the Flatpak.
 
-**The window is blank, or wLib crashes at start (Linux).**
-wLib checks your GPU at start. If wLib crashes with hardware acceleration, it uses software rendering at the next start. The details are in `renderer-diagnostics.log` in the data folder.
+**The window is blank, flickers, or wLib crashes at start.**
+Go to **Settings > Advanced** and set **Graphics rendering** to **Software**. Then restart wLib. Software rendering does not use the GPU, so it works with any graphics driver, but it is slower. If the window does not open at all, start wLib once more: see the next item.
+
+**wLib switched to software rendering.**
+If wLib crashed while it started its window with the GPU, or if the graphics driver reported an error, wLib uses software rendering from the next start. A power cut, a hard reset or a closed process after wLib has run normally for a minute does not cause this. This works on Linux and Windows. **Settings > Advanced > Graphics rendering** then shows **Software** and the date of the switch. **Settings > Advanced > Diagnostics** shows the reason under **Rendering reason**.
+wLib stays on software rendering until you change it. To try the GPU again, for example after a driver update:
+1. Set **Graphics rendering** to **Automatic**.
+2. Restart wLib.
+3. If wLib crashes again, it switches back to software rendering at the next start.
+On Linux, wLib also uses software rendering when it finds no usable GPU, or when you start it with `LIBGL_ALWAYS_SOFTWARE=1`. **Diagnostics** shows this reason too. The details are in `renderer-diagnostics.log` in the data folder.
 
 **wLib says that another wLib is still running or closing.**
 An earlier wLib has not closed yet. When you start wLib again, it waits up to 45 seconds for the earlier wLib to close. Then it opens normally.
