@@ -20,7 +20,9 @@ wLib finds the saves folder of the game. If it cannot find the folder, click **C
 
 Save backups stay on this computer. They are never part of backup files or sync.
 
-To set how many backups wLib keeps for each game, go to **Settings > Library > Save backups to keep per game**. wLib deletes the oldest backup when it makes a new one.
+To set how many backups wLib keeps for each game, go to **Settings > Library > Save backups to keep per game**. After a new backup succeeds, wLib removes older backups beyond your limit.
+
+Choose **Keep all**, a preset, or **Custom…**. For a custom limit, enter a whole number from 1 to 99 and press Enter or leave the field. Opening **Custom…** or entering an invalid number leaves your previous limit in place. Press Escape to cancel the edit.
 
 When wLib installs an update, it moves your saves to the new version. When you uninstall a game, you can make a save backup first.
 

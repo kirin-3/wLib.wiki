@@ -72,7 +72,7 @@ Windows games run in Wine or in Proton:
 - **Wine**: if Wine is installed on your computer, wLib uses it. You do not need anything else.
 - **Proton**: if you choose a Proton build, or if Wine is not installed, wLib uses Proton. Proton needs umu-launcher and the Steam Linux Runtime. See [Proton through umu-launcher](#proton-through-umu-launcher).
 
-Each group in **Settings** has a **Help** link to the matching part of this guide.
+In **Settings > Running games**, the heading of each group shows a short summary. Select a heading to see its controls and **Help** link. You can open several groups at once. Searching opens matching groups temporarily. A group with an unsaved error or commands waiting for review stays open until you resolve it.
 
 ### Global settings
 

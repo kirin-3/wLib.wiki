@@ -44,6 +44,8 @@ The sidebar has these pages:
 
 ## 1. Set your folders
 
+On the Settings page, press **Ctrl+F** or **/** to search. Try “download folder” or “dark mode”. Matching groups open automatically. Clear the search to return to where you were. If a setting failed to save while hidden, choose **Review unsaved edits** to return to it.
+
 Go to **Settings > Library** for the library folders, and **Settings > Downloads** for the downloads folder.
 
 ![Settings, Library and Downloads](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/settings-library.png)
