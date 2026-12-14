@@ -29,5 +29,6 @@
 
 **Links**
 - [Download](https://github.com/kirin-3/wLib/releases)
+- [Roadmap](https://github.com/users/kirin-3/projects/2)
 - [Report a bug](https://github.com/kirin-3/wLib/issues/new?template=bug_report.yml)
 - [Discord](https://thekirin.net/discord)
