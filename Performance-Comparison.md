@@ -24,7 +24,7 @@ Tested on 2026-12-14 and 2026-12-15 on Linux, with the same method for every app
 ## Why the apps are different
 
 - wLib, Atlas and XLibrary each bring their own web engine (Chromium). No other program shares it, so their PSS is higher than their RAM.
-- F95zone Library and LewdCorner Launcher use the web engine of the system (WebKitGTK). Other programs can share its files, so their PSS is lower.
+- F95zone Library and LewdCorner Launcher also bring their own web engine, WebKitGTK, inside their AppImage. WebKitGTK is smaller than Chromium, so their PSS is lower.
 - f69 draws its window without a web engine, so it uses very little memory.
 
 ## Notes
