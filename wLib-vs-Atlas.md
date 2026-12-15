@@ -22,7 +22,7 @@ Checked on 2026-12-12 for wLib 1.2.0, and on 2026-11-23 for Atlas 0.9.15 (nightl
 
 **wLib has, Atlas does not:**
 
-- Less RAM when idle (about 137 MB against 246 MB)
+- Less RAM when idle (about 170 MiB against 244 MiB)
 - DLsite (with your purchases), VNDB, Ryuugames, itch.io and Anime-Sharing
 - More download hosts (10 against 4), and torrents (RPDL) with seeding
 - A shared download speed limit, and downloads that pause while you play or run on battery
@@ -45,7 +45,7 @@ Checked on 2026-12-12 for wLib 1.2.0, and on 2026-11-23 for Atlas 0.9.15 (nightl
 | Stack | Python, PyWebView, Vue 3 | Electron, React |
 | Source / license | Open, GPLv3+ | Open, GPLv3 |
 | Has ads? | ❌ | ❌ |
-| RAM usage (idle, Windows)* | ~137 MB | ~246 MB |
+| RAM usage (idle, Linux)* | ~170 MiB | ~244 MiB |
 | Platforms | Linux, Windows | Windows, Linux |
 | Packaging | Linux (x86_64): AppImage, deb, rpm, AUR (`wlib-bin`), tar.gz, Flatpak, Nix flake. Windows (x64): .msi installer, portable .zip | Linux (x64): AppImage, deb, pacman. Windows (x64): setup .exe |
 | Portable mode (data next to the app) | ⚠️ portable .zip, but the data stays in your user folder (`%LOCALAPPDATA%\wLib`) | ✅ Windows: data is next to the app; a `portable.txt` file sets it |
@@ -143,6 +143,6 @@ Checked on 2026-12-12 for wLib 1.2.0, and on 2026-11-23 for Atlas 0.9.15 (nightl
 | Browser extension | ✅ Chrome, Firefox (F95, LewdCorner, DLsite, VNDB, Ryuugames, Steam) | ✅ Chrome, Firefox, Edge (F95, LewdCorner) |
 | Diagnostics page / logs | ✅ | ✅ (+ full client check, merge duplicate games) |
 
-\* Tested on 2026-11-16 on a Windows 11 VM (2 CPU cores, 12 GB RAM) with empty libraries, using wLib 0.4.7, XLibrary 3.13.0, Atlas 0.9.14 and f69 0.14.1. Each app ran for a 90-second warm-up, then 4 minutes of samples every 5 seconds. RAM is the median private bytes of the app and all its child processes. The newer Atlas build was not measured again.
+\* Tested on 2026-12-14 on Linux (KDE Plasma 6.8, Wayland) with an empty library, using Atlas 0.9.15 and wLib 1.3.0 (tested on 2026-12-15). Each app ran alone for a 1-minute warm-up, then 4 minutes of samples every 5 seconds. RAM is the median memory that the app and all its processes made for themselves. [[Performance Comparison]] has all apps, PSS and CPU numbers, and the full test method.
 
 Other apps: [[Comparison]].

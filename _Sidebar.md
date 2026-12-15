@@ -25,6 +25,7 @@
 - [[wLib vs F95Checker]]
 - [[wLib vs F95zone Library]]
 - [[wLib vs LewdCorner Launcher]]
+- [[Performance Comparison]]
 
 **Links**
 - [Download](https://github.com/kirin-3/wLib/releases)

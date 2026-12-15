@@ -65,7 +65,7 @@ Checked on 2026-12-12 for wLib 1.2.0 and LewdCorner Launcher 1.2.0. If something
 | Has ads? | ❌ | ❌ |
 | Paid tiers | ❌ every feature is free | ✅ Donator and monthly supporter tiers; free members get a few automatic downloads each day |
 | Account needed | ❌ | ✅ the app stays locked until you sign in |
-| RAM usage (idle, Windows) | ~137 MB* | Not measured |
+| RAM usage (idle, Linux)* | ~170 MiB | ~174 MiB |
 | Platforms | Linux, Windows | Windows, Linux, macOS, Android |
 | Packaging | Linux (x86_64): AppImage, deb, rpm, AUR (`wlib-bin`), tar.gz, Flatpak, Nix flake. Windows (x64): .msi installer, portable .zip | Linux (x86_64): AppImage. Windows: installer, portable .zip. Android: APK |
 | Manages game files | ✅ downloads, installs, updates, moves and uninstalls games | ✅ downloads, installs and updates games; keeps older versions |
@@ -186,6 +186,6 @@ Checked on 2026-12-12 for wLib 1.2.0 and LewdCorner Launcher 1.2.0. If something
 
 You can import your LewdCorner Launcher library directly in wLib under **Import / Export > From another app**. wLib finds `library.json` in the launcher's data folder (`~/.local/share/com.lewdcorner.checker/library.json` on Linux, `%APPDATA%\com.lewdcorner.checker\library.json` on Windows), reads only the game list (never your API key or device secret), and leaves the launcher's files unchanged. Covers and screenshots come in during the LewdCorner update check after the import. See [[Sync and Backup]] for details.
 
-\* Tested on 2026-11-16 on a Windows 11 VM (2 CPU cores, 12 GB RAM) with an empty library, using wLib 0.4.7. The app ran for a 90-second warm-up, then 4 minutes of samples every 5 seconds. RAM is the median private bytes of the app and all its child processes. LewdCorner Launcher was not part of this test.
+\* Tested on 2026-12-14 on Linux (KDE Plasma 6.8, Wayland) with an empty library, using LewdCorner Launcher 1.2.0 and wLib 1.3.0 (tested on 2026-12-15). Each app ran alone for a 1-minute warm-up, then 4 minutes of samples every 5 seconds. RAM is the median memory that the app and all its processes made for themselves. [[Performance Comparison]] has all apps, PSS and CPU numbers, and the full test method.
 
 Other apps: [[Comparison]].

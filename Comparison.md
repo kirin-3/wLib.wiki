@@ -8,6 +8,7 @@ How wLib compares with other game managers for F95Zone and LewdCorner games. Eac
 - [[wLib vs F95Checker]]
 - [[wLib vs F95zone Library]]
 - [[wLib vs LewdCorner Launcher]]
+- [[Performance Comparison]]: RAM and CPU use of all apps
 
 ## Overview
 
@@ -17,7 +18,7 @@ Checked on 2026-12-12 for wLib 1.2.0, F95zone Library 1.9.17, LewdCorner Launche
 |---|---|---|---|---|---|---|---|
 | Source | Open, GPLv3+ | Closed | Open, GPLv3 | Open, MIT | Open, GPLv3 | Closed | Closed |
 | Ads | No | Yes (CharTale) | No | No | No | Yes (sponsored spots) | No (paid tiers) |
-| RAM when idle (Windows)\* | ~137 MB | ~294 MB | ~246 MB | ~69 MB | Not measured | Not measured | Not measured |
+| RAM when idle (Linux)\* | ~170 MiB | ~276 MiB | ~244 MiB | ~10 MiB | ~286 MiB | ~201 MiB | ~174 MiB |
 | Platforms | Linux, Windows | Windows, Linux, macOS | Windows, Linux | Linux, Windows | Windows, Linux, macOS | Windows, Linux | Windows, Linux, macOS, Android |
 | In-app update downloads | Yes | Yes | Yes | Yes | F95 Donor DDL only | No (installs a file you downloaded) | Yes (a few each day for free members) |
 | Torrents (RPDL) | Yes | Yes | No | Yes | Opens in your torrent client | No | No |
@@ -36,6 +37,6 @@ Checked on 2026-12-12 for wLib 1.2.0, F95zone Library 1.9.17, LewdCorner Launche
 | Machine translation | No | Yes | No | No | No | No | Partial (Unity games) |
 | Import from other apps | 8 apps | 4 apps | 2 apps | 2 apps | None | 3 apps (+ CSV) | None |
 
-\* Tested on 2026-11-16 on a Windows 11 VM with empty libraries, using wLib 0.4.7, XLibrary 3.13.0, Atlas 0.9.14 and f69 0.14.1. F95Checker, F95zone Library and LewdCorner Launcher were not part of this test. The number is the median RAM that the app and its child processes hold over 4 minutes. The app pages give the full test method.
+\* Tested on 2026-12-14 on Linux (KDE Plasma 6.8, Wayland) with empty libraries, using XLibrary 3.21.2, Atlas 0.9.15, f69 0.14.1, F95Checker 11.2.1, F95zone Library 1.9.17, LewdCorner Launcher 1.2.0, and wLib 1.3.0 (tested on 2026-12-15). The number is the median memory that the app and all its processes made for themselves over 4 minutes. [[Performance Comparison]] gives PSS and CPU numbers and the full test method.
 
 If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).

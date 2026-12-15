@@ -25,6 +25,7 @@ Checked on 2026-12-12 for wLib 1.2.0 and F95Checker 11.2.2 (beta, last app commi
 
 **wLib has, F95Checker does not:**
 
+- Less RAM when idle (about 170 MiB against 286 MiB)
 - Download, install and update games in one click, with your saves moved to the new version
 - LewdCorner, DLsite, VNDB, Ryuugames, Steam and itch.io
 - Downloads from file hosts (MEGA, Pixeldrain, Gofile and more) in one queue
@@ -50,7 +51,7 @@ Checked on 2026-12-12 for wLib 1.2.0 and F95Checker 11.2.2 (beta, last app commi
 | Stack | Python, PyWebView, Vue 3 | Python, Dear ImGui (OpenGL); Qt WebEngine for the login window |
 | Source / license | Open, GPLv3+ | Open, GPLv3 |
 | Has ads? | ❌ | ❌ |
-| RAM usage (idle, Windows) | ~137 MB* | Not measured |
+| RAM usage (idle, Linux)* | ~170 MiB | ~286 MiB |
 | Platforms | Linux, Windows | Windows, Linux, macOS |
 | Packaging | Linux (x86_64): AppImage, deb, rpm, AUR (`wlib-bin`), tar.gz, Flatpak, Nix flake. Windows (x64): .msi installer, portable .zip | .zip for Windows, Linux, macOS (Intel and Apple silicon); source .zip |
 | Manages game files | ✅ downloads, installs, updates, moves and uninstalls games | ❌ by design: you download and move the files yourself |
@@ -148,6 +149,6 @@ Checked on 2026-12-12 for wLib 1.2.0 and F95Checker 11.2.2 (beta, last app commi
 | Browser extension | ✅ Chrome, Firefox (F95, LewdCorner, DLsite, VNDB, Ryuugames, Steam) | ✅ Chrome, Firefox (F95 only): add games, library icons and tag highlights on the forum |
 | Diagnostics page / logs | ✅ | ⚠️ error popups and console output |
 
-\* Tested on 2026-11-16 on a Windows 11 VM (2 CPU cores, 12 GB RAM) with an empty library, using wLib 0.4.7. The app ran for a 90-second warm-up, then 4 minutes of samples every 5 seconds. RAM is the median private bytes of the app and all its child processes. F95Checker was not part of this test.
+\* Tested on 2026-12-14 on Linux (KDE Plasma 6.8, Wayland) with an empty library, using F95Checker 11.2.1 and wLib 1.3.0 (tested on 2026-12-15). Each app ran alone for a 1-minute warm-up, then 4 minutes of samples every 5 seconds. RAM is the median memory that the app and all its processes made for themselves. [[Performance Comparison]] has all apps, PSS and CPU numbers, and the full test method. F95Checker 11.2.2 (beta) was not measured.
 
 Other apps: [[Comparison]].

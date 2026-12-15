@@ -10,7 +10,7 @@ Checked on 2026-12-12 for wLib 1.2.0, and on 2026-11-23 for f69 0.15.24, read fr
 
 **f69 has, wLib does not:**
 
-- Less RAM when idle (about 69 MB against 137 MB)
+- Less RAM when idle (about 10 MiB against 170 MiB)
 - Kanban view
 - Sign in to F95Zone in the app (password, 2FA code or browser cookie)
 - Install updates with no click after a scheduled check, and keep each version in its own folder
@@ -45,7 +45,7 @@ Checked on 2026-12-12 for wLib 1.2.0, and on 2026-11-23 for f69 0.15.24, read fr
 | Stack | Python, PyWebView, Vue 3 | Zig, dvui, SDL3 (native) |
 | Source / license | Open, GPLv3+ | Open, MIT |
 | Has ads? | ❌ | ❌ |
-| RAM usage (idle, Windows)* | ~137 MB | ~69 MB |
+| RAM usage (idle, Linux)* | ~170 MiB | ~10 MiB |
 | Platforms | Linux, Windows | Linux, Windows |
 | Packaging | Linux (x86_64): AppImage, deb, rpm, AUR (`wlib-bin`), tar.gz, Flatpak, Nix flake. Windows (x64): .msi installer, portable .zip | Linux (x86_64): Arch package, deb, rpm, portable tar.gz (full or slim), Nix flake. Windows (x64): portable .zip |
 | Portable mode (data next to the app) | ⚠️ portable .zip, but the data stays in your user folder (`%LOCALAPPDATA%\wLib`) | ✅ |
@@ -141,6 +141,6 @@ Checked on 2026-12-12 for wLib 1.2.0, and on 2026-11-23 for f69 0.15.24, read fr
 | Browser extension | ✅ Chrome, Firefox (F95, LewdCorner, DLsite, VNDB, Ryuugames, Steam) | ❌ (planned) |
 | Diagnostics page / logs | ✅ | ✅ (+ crash logs) |
 
-\* Tested on 2026-11-16 on a Windows 11 VM (2 CPU cores, 12 GB RAM) with empty libraries, using wLib 0.4.7, XLibrary 3.13.0, Atlas 0.9.14 and f69 0.14.1. Each app ran for a 90-second warm-up, then 4 minutes of samples every 5 seconds. RAM is the median private bytes of the app and all its child processes. f69 0.15.24 was not measured again.
+\* Tested on 2026-12-14 on Linux (KDE Plasma 6.8, Wayland) with an empty library, using f69 0.14.1 and wLib 1.3.0 (tested on 2026-12-15). Each app ran alone for a 1-minute warm-up, then 4 minutes of samples every 5 seconds. RAM is the median memory that the app and all its processes made for themselves. [[Performance Comparison]] has all apps, PSS and CPU numbers, and the full test method. f69 0.15.24 was not measured.
 
 Other apps: [[Comparison]].
