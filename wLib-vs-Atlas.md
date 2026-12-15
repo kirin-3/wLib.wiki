@@ -36,7 +36,7 @@ Checked on 2026-12-12 for wLib 1.2.0, and on 2026-11-23 for Atlas 0.9.15 (nightl
 - Ren'Py `.rpa` extract and RPG Maker decryption
 - Export, backup and cloud sync
 - Desktop notifications, custom play statuses and skip a version
-- Import F95 bookmarks, and import from more apps (6 against 2)
+- Import F95 bookmarks, and import from more apps (8 against 2)
 
 ## General
 

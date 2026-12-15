@@ -35,7 +35,7 @@ Checked on 2026-12-12 for wLib 1.2.0, F95zone Library 1.9.17, LewdCorner Launche
 | Steam and itch.io game data | Yes | Yes | Steam library only | No | No | Yes | No | No |
 | Browse the full catalog | Yes | Yes | Yes | No | No | No | Yes (sign-in needed) | Yes (sign-in needed) |
 | Machine translation | No | Yes | No | No | No | Partial (Google Translate) | No | Partial (Unity games) |
-| Import from other apps | 6 apps | 4 apps | 2 apps | 2 apps | None | None | 3 apps (+ CSV) | None |
+| Import from other apps | 8 apps | 4 apps | 2 apps | 2 apps | None | None | 3 apps (+ CSV) | None |
 
 \* Tested on 2026-11-16 on a Windows 11 VM with empty libraries, using wLib 0.4.7, XLibrary 3.13.0, Atlas 0.9.14 and f69 0.14.1. F95Checker, XDir, F95zone Library and LewdCorner Launcher were not part of this test. The number is the median RAM that the app and its child processes hold over 4 minutes. The app pages give the full test method.
 

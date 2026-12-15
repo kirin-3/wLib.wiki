@@ -41,7 +41,7 @@ Checked on 2026-12-12 for wLib 1.2.0 and XLibrary 3.21.2. If something here is o
 - Windows RPG Maker XP to MZ games run natively on Linux (RPGM runner, mkxp-z)
 - BepInEx installer, a Unity decensor helper and Cheat Engine (Lunar Engine)
 - Install recipes: share a game's mod setup and apply it in one step
-- Import from more apps (6 against 4)
+- Import from more apps (8 against 4)
 
 ## General
 

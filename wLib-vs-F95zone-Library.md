@@ -49,7 +49,7 @@ Checked on 2026-12-12 for wLib 1.2.0 and F95zone Library 1.9.17. If something he
 - Your own play statuses
 - Cloud sync between PCs (folder, Dropbox, Google Drive)
 - Browser extension
-- Import from more apps (6 apps)
+- Import from more apps (8 apps, including F95zone Library)
 
 ## General
 

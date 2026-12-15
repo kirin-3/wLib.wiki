@@ -35,7 +35,7 @@ Checked on 2026-12-12 for wLib 1.2.0, and on 2026-11-23 for f69 0.15.24, read fr
 - Ren'Py URM toggle and Cheat Engine (Lunar Engine)
 - Controller navigation, TV mode, and games in Steam
 - Cloud sync and a browser extension
-- Import from more apps (6 against 2)
+- Import from more apps (8 against 2)
 - Updates itself
 
 ## General
