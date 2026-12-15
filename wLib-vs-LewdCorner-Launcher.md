@@ -186,6 +186,6 @@ Checked on 2026-12-12 for wLib 1.2.0 and LewdCorner Launcher 1.2.0. If something
 
 You can import your LewdCorner Launcher library directly in wLib under **Import / Export > From another app**. wLib finds `library.json` in the launcher's data folder (`~/.local/share/com.lewdcorner.checker/library.json` on Linux, `%APPDATA%\com.lewdcorner.checker\library.json` on Windows), reads only the game list (never your API key or device secret), and leaves the launcher's files unchanged. Covers and screenshots come in during the LewdCorner update check after the import. See [[Sync and Backup]] for details.
 
-\* Tested on 2026-12-14 on Linux (KDE Plasma 6.8, Wayland) with an empty library, using LewdCorner Launcher 1.2.0 and wLib 1.3.0 (tested on 2026-12-15). Each app ran alone for a 1-minute warm-up, then 4 minutes of samples every 5 seconds. RAM is the median memory that the app and all its processes made for themselves. [[Performance Comparison]] has all apps, PSS and CPU numbers, and the full test method.
+\* Tested on 2026-12-14 and 2026-12-15 on Linux (KDE Plasma 6.8, Wayland) with an empty library, using LewdCorner Launcher 1.2.0 and wLib 1.3.0. Each app ran alone for a 1-minute warm-up, then 4 minutes of samples every 5 seconds. RAM is the median memory that the app and all its processes made for themselves. [[Performance Comparison]] has all apps, PSS and CPU numbers, and the full test method.
 
 Other apps: [[Comparison]].

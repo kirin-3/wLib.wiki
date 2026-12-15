@@ -37,6 +37,6 @@ Checked on 2026-12-12 for wLib 1.2.0, F95zone Library 1.9.17, LewdCorner Launche
 | Machine translation | No | Yes | No | No | No | No | Partial (Unity games) |
 | Import from other apps | 8 apps | 4 apps | 2 apps | 2 apps | None | 3 apps (+ CSV) | None |
 
-\* Tested on 2026-12-14 on Linux (KDE Plasma 6.8, Wayland) with empty libraries, using XLibrary 3.21.2, Atlas 0.9.15, f69 0.14.1, F95Checker 11.2.1, F95zone Library 1.9.17, LewdCorner Launcher 1.2.0, and wLib 1.3.0 (tested on 2026-12-15). The number is the median memory that the app and all its processes made for themselves over 4 minutes. [[Performance Comparison]] gives PSS and CPU numbers and the full test method.
+\* Tested on 2026-12-14 and 2026-12-15 on Linux (KDE Plasma 6.8, Wayland) with empty libraries, using XLibrary 3.21.2, Atlas 0.9.15, f69 0.14.1, F95Checker 11.2.1, F95zone Library 1.9.17, LewdCorner Launcher 1.2.0, and wLib 1.3.0. The number is the median memory that the app and all its processes made for themselves over 4 minutes. [[Performance Comparison]] gives PSS and CPU numbers and the full test method.
 
 If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).

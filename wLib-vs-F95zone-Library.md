@@ -175,6 +175,6 @@ Checked on 2026-12-12 for wLib 1.2.0 and F95zone Library 1.9.17. If something he
 | Browser extension | ✅ Chrome, Firefox (F95, LewdCorner, DLsite, VNDB, Ryuugames, Steam) | ❌ |
 | Diagnostics page / logs | ✅ | ⚠️ copy details for support, and a start log for Wine and Proton |
 
-\* Tested on 2026-12-14 on Linux (KDE Plasma 6.8, Wayland) with an empty library, using F95zone Library 1.9.17 and wLib 1.3.0 (tested on 2026-12-15). Each app ran alone for a 1-minute warm-up, then 4 minutes of samples every 5 seconds. RAM is the median memory that the app and all its processes made for themselves. [[Performance Comparison]] has all apps, PSS and CPU numbers, and the full test method.
+\* Tested on 2026-12-14 and 2026-12-15 on Linux (KDE Plasma 6.8, Wayland) with an empty library, using F95zone Library 1.9.17 and wLib 1.3.0. Each app ran alone for a 1-minute warm-up, then 4 minutes of samples every 5 seconds. RAM is the median memory that the app and all its processes made for themselves. [[Performance Comparison]] has all apps, PSS and CPU numbers, and the full test method.
 
 Other apps: [[Comparison]].

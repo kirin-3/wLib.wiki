@@ -2,7 +2,7 @@
 
 How much memory and CPU each app uses while it is open and you do nothing. Lower is better.
 
-Tested on 2026-12-14 on Linux. wLib 1.3.0 was tested on 2026-12-15 with the same method.
+Tested on 2026-12-14 and 2026-12-15 on Linux, with the same method for every app.
 
 | App | RAM | PSS | Idle CPU | Processes |
 |---|---|---|---|---|
