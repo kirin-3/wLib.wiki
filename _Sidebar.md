@@ -23,7 +23,6 @@
 - [[wLib vs Atlas]]
 - [[wLib vs f69]]
 - [[wLib vs F95Checker]]
-- [[wLib vs XDir]]
 - [[wLib vs F95zone Library]]
 - [[wLib vs LewdCorner Launcher]]
 
