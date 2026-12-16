@@ -15,7 +15,7 @@ Go to **Import / Export**.
 ### Export
 
 1. Open **Export**.
-2. Choose what to include. Game data (title, original title, developer, publisher, engine, release date, languages, translation status, personal development status, description, screenshot links, tags, thread and store links, versions and cover link) is always included.
+2. Choose what to include. Game data (title, original title, developer, publisher, engine, release date, languages, translation status, personal development status, description, screenshot links, tags, thread and store links, personal bookmarks, versions and cover link) is always included.
 3. Choose the **Destination folder or JSON file**.
 4. Optional: turn on **Encrypt with passphrase**.
 5. Click **Create Export**.
@@ -36,7 +36,7 @@ A backup file never contains browser sessions, cookies, downloaded runtimes, cac
 
 For the sections that you choose, the values in the backup replace your values. For the other sections, your values stay.
 
-wLib finds the same game in your library by its F95 or LewdCorner thread, or by a store link (DLsite, Steam, itch.io, Fanza, VNDB, Ryuugames, Anime-Sharing). It uses the title and developer only when none of these match. If a game's thread and store link point at two different games in your library, wLib does not import that game and lists it as **ambiguous** in the preview.
+wLib first checks the game’s unique library ID when available. It can also match an F95 or LewdCorner thread or a store link (DLsite, Steam, itch.io, Fanza, VNDB, Ryuugames, Anime-Sharing). When these identifiers give no match, wLib can use the title and developer. Personal bookmarks never match or merge games. If a game's thread and store link point at two different games in your library, wLib does not import that game and lists it as **ambiguous** in the preview.
 
 A backup file works between Linux and Windows.
 
@@ -70,7 +70,7 @@ Sync carries the following information between computers.
 - collections, playtime and journal sessions
 - general settings (including whether first-run setup is finished, so other computers skip the setup guide once you finish it; sync and imports never reset a finished setup state)
 
-An **Owned** game installed on one computer appears as **Owned** and **Not installed** on a new computer. Your manual details, play status, journal and notes come with it. Choose **Set up** when you want to install it there. Games with the same title keep separate records and histories.
+An **Owned** game installed on one computer appears as **Owned** and **Not installed** on a new computer. Your manual details, personal bookmarks (including labels, query strings and URL fragments), play status, journal and notes come with it. Avoid saving signed download URLs as personal bookmarks. An older backup or sync file without personal bookmarks keeps the bookmarks already saved on this computer. Choose **Set up** when you want to install it there. Games with the same title keep separate records and histories.
 
 The following items stay on each computer.
 
@@ -84,7 +84,7 @@ The [privacy policy](https://github.com/kirin-3/wLib/blob/master/PRIVACY.md) lis
 
 ### Older wLib versions
 
-Older versions ignore fields they don't recognize, such as publisher, release date, translation status, personal development status and screenshot links. Versions without ownership support show games without an executable as wishlist entries.
+Older versions ignore fields they don't recognize, such as publisher, release date, translation status, personal development status, screenshot links and personal bookmarks. Versions without ownership support show games without an executable as wishlist entries.
 
 If an older version writes a file without these fields, importing or syncing that file preserves existing values on an up-to-date computer. A new computer can receive the missing details after an up-to-date computer syncs them again.
 
