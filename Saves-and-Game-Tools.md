@@ -94,7 +94,7 @@ These actions are in the menu of the game window. You can also right-click an in
 
 ![The menu of the game window](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/uninstall-menu.png)
 
-- **Uninstall…** removes the game files. You can keep the game in the library as Wishlist and make a save backup first.
+- **Uninstall…** removes the game files. By default the game stays in your library as **Owned** and **Not installed**. You can back up your saves before uninstalling.
 - **Move…** moves the game folder to a different drive or folder. The move runs in the background, and wLib updates the game's paths.
 - **Remove from library**: removes the game from wLib only.
 

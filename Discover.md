@@ -56,8 +56,8 @@ One card is one game, also when the game is on more than one site. Under the tit
 - The status at the bottom left: **Ongoing**, **Completed**, **On hold** or **Abandoned**.
 - Next to the status, how long ago the game got its last update, for example **3d ago** (3 days), **5w ago** (5 weeks), **4mo ago** (4 months) or **2y ago** (2 years). With the sort **Latest release**, the card shows how long ago the game was released, with a calendar icon. Hover over it to see the full date. On narrow cards, the word "ago" is not shown.
 - The sites at the bottom right: the first site, and how many other sites have the game. For example, **F95Zone +2** means F95Zone and two other sites. Hover over it to see all the sites. The game window lists them all under **Found on**.
-- **Wishlist** with a bookmark icon on the cover: the game is in your library as a wishlist game. The Library uses the same word.
-- **Installed** on the cover: the game is installed in your library.
+- **Wishlisted** with a bookmark icon means you marked this game as Wishlist.
+- **In library** means the game is already in your library with ownership set to Owned or Unknown. It may still need installation on this computer.
 - A star with a number: the weighted F95 rating. When wLib does not know the number of reviews yet, it shows the F95 rating. Hover over the star to see which one it is. The game window says it in words, for example **F95, adjusted for 148 reviews (thread: 2.7)**. Here 2.7 is the rating that the F95Zone thread shows.
 
 The **weighted rating** puts a game with few reviews closer to the average. A game with 3 reviews of 5 stars does not go above a game with 400 reviews of 4.6 stars.
@@ -108,7 +108,7 @@ After **Add to wishlist**, a message shows with an **Undo** button. Click **Undo
 
 The download button shows for games with an F95Zone or LewdCorner thread. It needs the [[Browser Extension]]. Its name tells you what it does:
 
-- **Download game**: for a game that is not in your library, or a game on your wishlist.
+- **Download game** appears for games you haven’t installed on this computer, including games you own.
 - **Download update** (green): for an installed game when a newer version is known. The line under the buttons shows your version and the new version, for example `0.4 → 0.5`, and **Saves are kept**. It opens the same window as **Download update** in the Library.
 - **Download again**: for an installed game with no known update. The line under the buttons shows **Up to date** and your version, or **Installed** and your version when wLib cannot tell if a newer version exists. Use it to get another build, for example for another platform.
 

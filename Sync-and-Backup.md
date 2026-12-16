@@ -64,15 +64,18 @@ Do the same on each computer.
 
 Sync includes:
 
-- game data, versions, play status, favorites, ratings and notes
+- game data, versions, ownership (**Owned**, **Wishlist**, **Unknown**), play status, favorites, ratings and notes
 - series and positions
 - collections, playtime and journal sessions
 - general settings (including whether first-run setup is finished, so other computers skip the setup guide once you finish it; sync and imports never reset a finished setup state)
+
+Because executable paths stay on each computer while ownership syncs, an **Owned** game installed on one computer appears as **Owned** and **Not installed** on another computer (keeping its play status, journal and notes) with **Set up** ready when you want to install it there.
 
 Sync does not include:
 
 - file paths and launch options, including launch commands and the EasyRPG Player choice (they stay on each computer)
 - install recipes
+- the one-time legacy ownership review state (each upgraded computer tracks its own review dismissal locally)
 - save backups, local covers and attached files
 - logins, passwords and file host accounts, including your DLsite sign-in and DLsite purchase list
 
@@ -80,7 +83,7 @@ The [privacy policy](https://github.com/kirin-3/wLib/blob/master/PRIVACY.md) lis
 
 ### Older wLib versions
 
-An older wLib does not know series. It keeps the games but does not show their series. When an older wLib writes the library, the series stay on the computers that have this version: a file without series does not change the series you have. A computer that joins sync at that moment gets the series after a computer with this version syncs again.
+An older wLib does not know series or explicit ownership. It keeps the games, shows pathless entries as wishlist, and does not show series. When an older wLib writes a backup or sync file, your series and explicit ownership stay on computers running this version: a file without an ownership field never overwrites an existing ownership choice. When this version exports or syncs a legacy game, it resolves its ownership before stripping device paths so another computer sees **Owned** and **Not installed** instead of Wishlist. A computer that joins sync at that moment gets the series and ownership after a computer with this version syncs again.
 
 ### Use one computer at a time
 
@@ -146,8 +149,8 @@ First sign in to DLsite under **Settings > Downloads > File host accounts**. The
 
 wLib lists the games you bought in groups:
 
-- **New to your library**: imported games go to your wishlist with their DLsite link.
-- **In your library, link will be added**: the game catalog found the same work in your library. wLib adds the DLsite link to it.
+- **New to your library**: imported games are added as **Owned** (not installed yet) with their DLsite link. Ownership records your collection classification only; it does not grant or export store entitlements.
+- **In your library, link will be added**: the game catalog found the same work in your library. wLib adds the DLsite link and keeps its existing ownership.
 - **Already linked**: nothing to do.
 - **Matches more than one game**: add the link by hand in the game's **Info** tab.
 
