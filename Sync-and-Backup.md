@@ -15,7 +15,7 @@ Go to **Import / Export**.
 ### Export
 
 1. Open **Export**.
-2. Choose what to include. Game data (title, developer, engine, tags, F95 URL, versions and cover link) is always included.
+2. Choose what to include. Game data (title, original title, developer, publisher, engine, release date, languages, translation status, personal development status, description, screenshot links, tags, thread and store links, versions and cover link) is always included.
 3. Choose the **Destination folder or JSON file**.
 4. Optional: turn on **Encrypt with passphrase**.
 5. Click **Create Export**.
@@ -62,28 +62,31 @@ Do the same on each computer.
 
 ### What syncs
 
-Sync includes:
+Sync carries the following information between computers.
 
-- game data, versions, ownership (**Owned**, **Wishlist**, **Unknown**), play status, favorites, ratings and notes
+- title, original title, developer, publisher, engine, release date, languages, translation status, personal development status, description, screenshot links, tags and versions
+- ownership (**Owned**, **Wishlist**, **Unknown**), play status, favorites, personal ratings, site ratings and notes
 - series and positions
 - collections, playtime and journal sessions
 - general settings (including whether first-run setup is finished, so other computers skip the setup guide once you finish it; sync and imports never reset a finished setup state)
 
-Because executable paths stay on each computer while ownership syncs, an **Owned** game installed on one computer appears as **Owned** and **Not installed** on another computer (keeping its play status, journal and notes) with **Set up** ready when you want to install it there.
+An **Owned** game installed on one computer appears as **Owned** and **Not installed** on a new computer. Your manual details, play status, journal and notes come with it. Choose **Set up** when you want to install it there. Games with the same title keep separate records and histories.
 
-Sync does not include:
+The following items stay on each computer.
 
-- file paths and launch options, including launch commands and the EasyRPG Player choice (they stay on each computer)
+- executable paths, additional launch targets and launch options, including launch commands and the EasyRPG Player choice (they stay on each computer)
 - install recipes
 - the one-time legacy ownership review state (each upgraded computer tracks its own review dismissal locally)
-- save backups, local covers and attached files
+- save backups, local cover files, cached covers and attached files
 - logins, passwords and file host accounts, including your DLsite sign-in and DLsite purchase list
 
 The [privacy policy](https://github.com/kirin-3/wLib/blob/master/PRIVACY.md) lists all of it.
 
 ### Older wLib versions
 
-An older wLib does not know series or explicit ownership. It keeps the games, shows pathless entries as wishlist, and does not show series. When an older wLib writes a backup or sync file, your series and explicit ownership stay on computers running this version: a file without an ownership field never overwrites an existing ownership choice. When this version exports or syncs a legacy game, it resolves its ownership before stripping device paths so another computer sees **Owned** and **Not installed** instead of Wishlist. A computer that joins sync at that moment gets the series and ownership after a computer with this version syncs again.
+Older versions ignore fields they don't recognize, such as publisher, release date, translation status, personal development status and screenshot links. Versions without ownership support show games without an executable as wishlist entries.
+
+If an older version writes a file without these fields, importing or syncing that file preserves existing values on an up-to-date computer. A new computer can receive the missing details after an up-to-date computer syncs them again.
 
 ### Use one computer at a time
 

@@ -69,10 +69,12 @@ Open the game's thread in your browser and click **Add to wLib**. wLib fills in 
 
 ### One game by hand
 
+To add a game offline, open **Add game**, enter a **Game title**, choose **Ownership** and click **Save to library**. You can add links and files later. wLib suggests **Wishlist** for a title alone and **Owned** when you choose an executable. You can also choose **Unknown**. Check the summary under **Ownership** before saving.
+
 1. On the **Library** page, click **Add game** (or press **Ctrl+N**).
 2. Under **Links**, paste the game's F95Zone or LewdCorner thread URL if it has one, or paste a supported URL in **Other site pages**, one per line. When the thread is in the catalog, wLib fills in the game details and shows the game's cover, title, developer, latest version, rating and thread status, so you can see that it found the right game. A line under the thread field tells you what it filled. When the thread is not in the catalog, wLib reads the F95Zone thread after you save. If you paste a different thread link, wLib replaces the details it filled for the first one, but keeps what you typed.
-3. Check the **Game title**, or enter it.
-4. Click **Browse** next to **Path to executable** and choose the file that starts the game (for example `.exe` or `.sh`). When the local catalog is installed, wLib matches the folder name offline: a sure match fills any empty F95Zone, LewdCorner and **Other site pages** fields (keeping links you already typed) and loads the catalog preview; without a sure match, wLib shows up to three **Possible catalog matches** buttons under the link fields. If the matched game is already in your library, wLib tells you under the link fields with an **Open the game** button.
+3. Check the **Game title**, or enter it. If you leave **Installed version** and the executable path blank, wLib uses the catalog version when available.
+4. If you have the game files, click **Browse** next to **Path to executable** and choose the file that starts the game (for example `.exe` or `.sh`). When the local catalog is installed, wLib matches the folder name offline: a sure match fills any empty F95Zone, LewdCorner and **Other site pages** fields (keeping links you already typed) and loads the catalog preview; without a sure match, wLib shows up to three **Possible catalog matches** buttons under the link fields. If the matched game is already in your library, wLib tells you under the link fields with an **Open the game** button.
 5. To change how the game starts, open **Launch options**. It shows the launch mode (Linux) and the command-line arguments. Most games work with the default.
 6. Click **Save to library** (or press **Enter** in a field, or **Menu** on a controller). If something is missing, a short note above the button tells you what, and wLib moves to that field.
 
@@ -80,7 +82,11 @@ wLib then shows a message with an **Open** button. If your filters, search or co
 
 ![The Add game window](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/add-game.png)
 
-You can leave **Path to executable** empty when the game has an F95Zone thread, a LewdCorner thread or a store link (wLib often fills one in from its catalog). **Ownership** defaults to **Wishlist** when no executable is set and **Owned** when you pick an executable, and you can change it to **Owned**, **Wishlist** or **Unknown** before saving. If you also leave **Installed version** empty, wLib saves the latest version from its catalog. The note under the field shows that version.
+If a title matches one in your library, choose **Open existing** to see that game or **Continue** and save to keep two separate entries. Each keeps its own notes and history. An exact match on a thread or store ID, such as a DLsite work ID, prevents a duplicate even if the titles differ.
+
+Use **Info** to edit the title, original title, developer, publisher, engine, version, release date, languages, translation status, development status, description, cover and links. Enter up to 50 screenshot URLs, one per line. wLib keeps those links when it refreshes screenshots from a site. Add tags and personal ratings on **Overview** and write your notes in **Notes**.
+
+When you are ready to install or link a title-only game later, use **Set up** (choose an executable or **Install from archive**) or attach links in the **Info** tab. wLib keeps the same library entry, ID, ownership, notes, collections and manual details without creating a duplicate.
 
 If you downloaded the game as an archive, click **Install from archive** at the bottom of the window in place of step 4. wLib unpacks the archive into your library folder and adds the game with the details you entered. See [Install from an archive](Updates-and-Downloads#install-from-an-archive) for the formats.
 
