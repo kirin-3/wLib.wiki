@@ -98,9 +98,11 @@ LewdCorner screenshots load through the [[Browser Extension]]. Without the exten
 
 | Button | What it does |
 |---|---|
-| **Add to wishlist** | Adds the game to your library as a wishlist game. wLib fills in the title, cover, tags and rating from the catalog. |
+| **Add to wishlist** | Adds the game to your library as a wishlist game. wLib fills in the title, cover, tags and rating from the catalog. It saves only the sites you choose under **Wishlist saves** (by default the first site). |
 | **Download game**, **Download update** or **Download again** | Opens the download window for the game. See below. |
 | **Open in library** | Opens the game in your library. This shows when the game is already in your library or on your wishlist. |
+
+When a game is on more than one site, **Found on** shows **Wishlist saves** with one button per site. A highlighted site is saved with the game. The other sites are not saved: wLib still uses them through the catalog, for example for the cover or tags. Click a site to save it too, or click a highlighted site to not save it.
 
 After **Add to wishlist**, a message shows with an **Undo** button. Click **Undo** in the next few seconds to remove the game from your library again. wLib keeps the game if you started a download for it in the meantime.
 
