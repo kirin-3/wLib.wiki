@@ -254,6 +254,20 @@ Go to **Settings > Sources > Sites** to turn a site off for your whole library. 
 
 An older wLib on another computer that syncs the same library still uses every site.
 
+### Different sites on one computer
+
+The **Sites** list syncs to all your computers. To use other sites on one computer only, go to **Settings > Sources > Network on this device** and turn on **Use different sites on this device**. Then turn sites on or off in the list that opens. The first time you enable the override, all eight sites start on, including sites turned off in your shared list. This list stays on this computer. Sync and backups never change it, and it does not change the shared list.
+
+To go back to the shared list, click **Use shared sites** or turn **Use different sites on this device** off. wLib then uses the latest shared list again. Your links stay in your games.
+
+### Use only local data
+
+Turn on **Local only** in **Settings > Sources > Network on this device** when wLib must not contact game sites automatically on this computer. wLib then does not check the catalog, check for updates, refresh accounts, save covers, load screenshots or previews, resume downloads or seed torrents by itself. Your games, cached covers, the installed catalog and file imports still work. Discover uses the installed catalog and shows placeholders for missing images.
+
+When you ask for something that needs a game site, such as a download or **Check now**, wLib asks **Allow network access once?** first. **Allow once** runs that one action. **Local only** stays on. A retry needs fresh approval, and torrent sharing stays off until you turn off **Local only**. **Cancel** starts nothing.
+
+**Local only** stays on this computer and does not sync. wLib updates and library sync keep their own settings.
+
 ## LewdCorner
 
 Turn on **Find LewdCorner threads** in **Settings > Sources > LewdCorner** to fill in matching threads from the catalog and show the LewdCorner field when adding games. **LC Plus** appears below the switch. Games that already have a LewdCorner thread use it either way. Open a game's **Sources** to turn its thread off or back on.

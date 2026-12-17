@@ -79,6 +79,7 @@ The following items stay on each computer.
 - the one-time legacy ownership review state (each upgraded computer tracks its own review dismissal locally)
 - save backups, local cover files, cached covers and attached files
 - logins, passwords and file host accounts, including your DLsite sign-in and DLsite purchase list
+- **Local only** and **Use different sites on this device** (see [Choose your sites](Getting-Started#choose-your-sites)). Sync changes the shared **Sites** list, but a computer with its own list keeps using it until you click **Use shared sites**.
 
 The [privacy policy](https://github.com/kirin-3/wLib/blob/master/PRIVACY.md) lists all of it.
 

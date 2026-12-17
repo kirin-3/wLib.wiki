@@ -191,6 +191,8 @@ Click **Settings** on the page, or go to **Settings > Downloads**, to set:
 
 If a game is running, wLib waits. It tells you to close the game before it installs the update.
 
+With **Local only** on (see [Use only local data](Getting-Started#use-only-local-data)), downloads wait and keep their partial files. The page says **Downloads wait because Local only is on**. Choose **Download now**, **Resume** or **Retry** on a download and then **Allow once** to run that one download. It does not retry by itself, and a finished torrent does not seed: you can install it at once. Torrents that were seeding stop until you turn **Local only** off.
+
 ## Install from an archive
 
 You can install a new game or an update from an archive that you downloaded yourself.
