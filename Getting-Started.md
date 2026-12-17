@@ -109,6 +109,21 @@ wLib guesses the title, version and engine from the folder names and files. When
 - If the matched game is already in your library, the row tells you which game has it and imports the folder without links.
 - If two selected folders match the same game, for example two versions, only the first one gets the links. The other row tells you, and wLib imports that folder without links.
 
+### Suggested matches for games without a source
+
+When the game catalog gets new games, wLib checks the games in your library that have no thread and no store link. It does this on your computer only, and it saves nothing by itself. If it finds a match, a bar at the top of the library tells you how many. Click **Review** to see them, or **Later** to hide the bar. To return, open the menu beside **Add game** and choose **Suggested matches**.
+
+Each game starts at **None of these**. You can move between pages without losing your selections and link up to 500 games at a time.
+
+- Pick a match and choose **Link selected** to save it. Under the match, the text tells you why wLib found it, for example **Same name** or **Same work ID**. Only the sites you select are saved. Choose **Undo** in the message that appears to reverse the batch. Games with newer link edits keep their changes.
+- Leave a game at **None of these** and choose **Later** to decide another time. The suggestion stays.
+- Choose **Not this game** if the match is wrong. wLib remembers this for this game only, also when the catalog changes the name of the game or puts it in a new group. Another game in your library can still get this match.
+- Choose **Keep local only** for a game that is not in any catalog, for example your own project. wLib then stops suggesting matches for it.
+
+Before wLib saves a link, it checks the game again. If you changed the game, another game now has the same link, or you turned off that site, the link is not saved and the message tells you why.
+
+To change these choices later, open the game. In **Sources**, turn **Keep local only** on or off. Expand the rejected ID count to inspect the IDs from enabled sites. Choose **Reset** to forget all rejections for this game. Click **Find sources…** to search the catalog for that game at any time, also when it is local only.
+
 ### From another app
 
 wLib can import your library from F95Checker, Atlas, XLibrary, f69, Game-List, Playnite, F95zone Library and LewdCorner Launcher. Go to **Import / Export > From another app**. See [[Sync and Backup]].
@@ -205,6 +220,7 @@ The **Sources** section on the **Overview** tab lists every site that gives the 
 - Turn on **Lock all metadata** to protect the whole game from automatic changes. Turn it off to return to your individual locks. Update checks, version tracking and play history keep working.
 - **Reset** appears when an edited field differs from its source. Unlock the field first. Unlocking keeps your manual edit. Point at **Reset** to preview the source value, then click it to follow the source again. You can undo the reset.
 - **Site rating**: wLib shows the primary source's rating, or the next available rating in source order. DLsite, VNDB and Steam ratings use the same five-point scale as F95 and LewdCorner. A Steam rating is the percent of positive reviews divided by 20, so 90% is 4.5. The rating card on **Overview** names the source, such as **DLsite rating**, and shows the review count under the score. The source row that gives this rating does not show it again; the other rows show their own ratings. Site ratings are read-only.
+- **Games without a source**: the **Sources** section also shows for a game with no source. Click **Find sources…** to search the game catalog for it. **Keep local only** stops suggested matches for the game, and **Reset** forgets the matches you rejected. See [[Getting Started#suggested-matches-for-games-without-a-source|Suggested matches]].
 - **Migrating a game's source**: click **Migrate…** in the **Sources** heading to open the review dialog for that game alone (requires the game catalog to be turned on and ready). You can pick a new catalog match or choose **Unlink only** to remove a thread and keep your other sources. Replacing or unlinking a current (live) thread asks for confirmation first and names the thread being changed.
 - **Undo**: changing the primary source, migrating or unlinking a thread, ignoring or restoring a catalog source, and resetting a field can each be undone from the toast or by pressing **Ctrl+Z**.
 - **Upgrading from an older version**: fields you cleared in an older version of wLib may fill in once from their source after you upgrade. If you clear a field again, wLib remembers your choice and keeps it empty.
