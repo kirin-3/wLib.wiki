@@ -82,6 +82,12 @@ The following items stay on each computer.
 
 The [privacy policy](https://github.com/kirin-3/wLib/blob/master/PRIVACY.md) lists all of it.
 
+### Metadata locks
+
+Backups and sync carry both **Lock all metadata** and your individual field locks. Locks protect you from automatic refreshes. A restore or sync can still replace locked values according to your merge choices. If the incoming file omits lock settings, wLib keeps your existing choices.
+
+Older versions cannot enforce locks and may leave them out when saving a backup or sync file.
+
 ### Older wLib versions
 
 Older versions ignore fields they don't recognize, such as publisher, release date, translation status, personal development status, screenshot links and personal bookmarks. Versions without ownership support show games without an executable as wishlist entries.
