@@ -126,6 +126,22 @@ wLib guesses the title, version and engine from the folder names and files. When
 - If the matched game is already in your library, the row tells you which game has it and imports the folder without links.
 - If two selected folders match the same game, for example two versions, only the first one gets the links. The other row tells you, and wLib imports that folder without links.
 
+### Drag files from your file manager
+
+You can drag items from your file manager onto the wLib window. Each item opens the same window as its **Browse** button. wLib does not start, unpack, import or save anything until you confirm in that window.
+
+| Drop this on the library | wLib opens |
+|---|---|
+| A game file (`.exe`, `.html`, `.sh`, `.AppImage`, a Linux game file) | **Add game** with the file filled in |
+| A folder | **Import folder** with that folder scanned |
+| An archive, or all parts of one multi-part archive | **Install from archive** with that archive |
+
+**For a new game**, drop a cover into **Add game** or select **Choose image file…**. Review the preview and click **Save to library**. If you choose **Install from archive**, the cover goes with the new game. Canceling the installer returns you to the draft with its cover.
+
+**For an existing game**, open its details and drop an image there. Click **Use this cover** to keep it or **Cancel** to keep the current cover. You can also use **Choose image file…** on the **Info** tab. Covers can be JPEG, PNG, WebP, GIF or AVIF up to 20 MiB.
+
+Drop one item at a time, except for parts of the same archive. A mix of files and links is refused as a whole. If wLib cannot read a file, check its permissions and whether Flatpak can access the folder. If you change games or close a draft during a drop, repeat the drop on the intended game. You can always use **Browse** or the image picker with a keyboard or controller.
+
 ### Suggested matches for games without a source
 
 When the game catalog gets new games, wLib checks the games in your library that have no thread and no store link. It does this on your computer only, and it saves nothing by itself. If it finds a match, a bar at the top of the library tells you how many. Click **Review** to see them, or **Later** to hide the bar. To return, open the menu beside **Add game** and choose **Suggested matches**.
