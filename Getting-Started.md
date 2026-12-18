@@ -1,6 +1,8 @@
 # Getting Started
 
-This page tells you how to set up wLib and add your games.
+wLib is an open-source adult game manager and launcher. Any game is welcome. This page tells you how to set up wLib and add your games.
+
+You can start with the games that are on your computer. You do not need a site account or the browser extension.
 
 ## First start
 
@@ -62,17 +64,26 @@ Go to **Settings > Library** for the library folders, and **Settings > Downloads
 - **Library folders**: the folders where wLib installs games. You can add more than one folder, for example one on each drive. Click **Make default** on the folder that new installs go to.
 - **Downloads folder**: wLib looks in this folder for archives that match games with an update. Choose the folder where your browser saves downloads. With **Detect downloaded updates** on, wLib offers to install the archives it finds.
 
-## 2. Install the browser extension
+## 2. Add your games
 
-The extension adds **Add to wLib** buttons to F95Zone threads. In-app downloads also need it. See [[Browser Extension]].
+When your library is empty, the **Library** page shows **Import a folder of games** first. Under it are **Add one game** and **Import from another app**. **Optional site integrations** shows **Browser extension** and, while the game catalog is on, **Browse the catalog**.
 
-## 3. Add your games
+### A folder with many games
 
-There are four ways to add games. When your library is empty, the **Library** page shows all four, with **Import a folder of games** first.
+1. Click the arrow next to **Add game** and choose **Import folder**. In an empty library, you can also click **Import a folder of games**.
+2. Choose the folder and click **Scan**. Each subfolder with a game executable becomes one game.
+3. Choose the games to add.
 
-### From an F95Zone thread
+![The More ways to add menu](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/add-menu.png)
 
-Open the game's thread in your browser and click **Add to wLib**. wLib fills in the title, version, developer, engine, cover, tags and rating.
+![The Import folder window](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/import-folder.png)
+
+wLib guesses the title, version and engine from the folder names and files. When the local game catalog is installed, wLib also matches each folder offline against the catalog and shows its match on the row:
+
+- A sure match shows **Linked** with its title and sites, and is linked on import while keeping the version read from the folder name. Only one site is saved by default. Click a site under the row to add or remove it from your selection. Click **Remove** on the row to import the game without links.
+- A folder without a sure match shows up to three candidates to pick from, or **None**, and the reason wLib is not sure. If two games share a title or the title and folder point to different games, wLib asks you to choose.
+- If the matched game is already in your library, the row tells you which game has it and imports the folder without links.
+- If two selected folders match the same game, for example two versions, only the first one gets the links. The other row tells you, and wLib imports that folder without links.
 
 ### One game by hand
 
@@ -116,23 +127,6 @@ Paste game links into **Title, game link or code**, one per line or separated by
 
 To correct a link, choose **Edit link**, paste the new address or code and select **Check link**. After a partial import, choose **Retry** to send only the remaining selected rows. Games marked **Added** stay in your library and cannot be submitted again from this list.
 
-### A folder with many games
-
-1. Click the arrow next to **Add game** and choose **Import folder**.
-2. Choose the folder and click **Scan**. Each subfolder with a game executable becomes one game.
-3. Choose the games to add.
-
-![The More ways to add menu](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/add-menu.png)
-
-![The Import folder window](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/import-folder.png)
-
-wLib guesses the title, version and engine from the folder names and files. When the local game catalog is installed, wLib also matches each folder offline against the catalog and shows its match on the row:
-
-- A sure match shows **Linked** with its title and sites, and is linked on import while keeping the version read from the folder name. Only one site is saved by default. Click a site under the row to add or remove it from your selection. Click **Remove** on the row to import the game without links.
-- A folder without a sure match shows up to three candidates to pick from, or **None**, and the reason wLib is not sure. If two games share a title or the title and folder point to different games, wLib asks you to choose.
-- If the matched game is already in your library, the row tells you which game has it and imports the folder without links.
-- If two selected folders match the same game, for example two versions, only the first one gets the links. The other row tells you, and wLib imports that folder without links.
-
 ### Drag files from your file manager
 
 You can drag items from your file manager onto the wLib window. Each item opens the same window as its **Browse** button. wLib does not start, unpack, import or save anything until you confirm in that window.
@@ -149,6 +143,14 @@ You can drag items from your file manager onto the wLib window. Each item opens 
 
 Drop one item at a time, except for parts of the same archive. A mix of files and links is refused as a whole. If wLib cannot read a file, check its permissions and whether Flatpak can access the folder. If you change games or close a draft during a drop, repeat the drop on the intended game. You can always use **Browse** or the image picker with a keyboard or controller.
 
+### From another app
+
+Open **Import / Export > From another app** to bring in a library from Playnite, F95Checker, Atlas or another supported app. See [[Sync and Backup]] for the full list.
+
+You can also open **From another app** directly from the library. Click the arrow next to **Add game** and choose **Import another library**.
+
+To find new games in the catalog, click the arrow next to **Add game** and choose **Browse catalog**. It shows only while the game catalog is on.
+
 ### Suggested matches for games without a source
 
 When the game catalog gets new games, wLib checks the games in your library that have no thread and no store link. It does this on your computer only, and it saves nothing by itself. If it finds a match, a bar at the top of the library tells you how many. Click **Review** to see them, or **Later** to hide the bar. To return, open the menu beside **Add game** and choose **Suggested matches**.
@@ -164,17 +166,17 @@ Before wLib saves a link, it checks the game again. If you changed the game, ano
 
 To change these choices later, open the game. In **Sources**, turn **Keep local only** on or off. Expand the rejected ID count to inspect the IDs from enabled sites. Choose **Reset** to forget all rejections for this game. Click **Find sources…** to search the catalog for that game at any time, also when it is local only.
 
-### From another app
+### From a site page with the browser extension
 
-wLib can import your library from F95Checker, Atlas, XLibrary, f69, Game-List, Playnite, F95zone Library and LewdCorner Launcher. Go to **Import / Export > From another app**. See [[Sync and Backup]].
+This needs the optional browser extension. Open the game's page in your browser and click **Add to wLib**. This works on F95Zone and LewdCorner threads and on DLsite, VNDB, Ryuugames and Steam pages. wLib fills in the details that the site gives, for example the title, version, developer, cover and tags.
 
-You can also open **From another app** directly from the library. Click the arrow next to **Add game** and choose **Import another library**.
+## 3. Install the browser extension (optional)
 
-To find new games in the catalog, click the arrow next to **Add game** and choose **Browse catalog**. It shows only while the game catalog is on.
+The extension adds **Add to wLib** buttons to F95Zone and LewdCorner threads and to DLsite, VNDB, Ryuugames and Steam pages. In-app downloads from thread links also need it. See [[Browser Extension]].
 
 ## 4. Check for updates
 
-Go to **Updates** and click **Check all games**. To review updates for a group you selected in the Library, open the bulk **Updates** menu and choose **Review downloads in Updates**. Check the selected games, then choose **Download selected**. See [[Updates and Downloads]].
+Update checks work for games linked to F95Zone, LewdCorner or Ryuugames. Go to **Updates** and click **Check all games**. To review updates for a group you selected in the Library, open the bulk **Updates** menu and choose **Review downloads in Updates**. Check the selected games, then choose **Download selected**. See [[Updates and Downloads]].
 
 ## Use the library
 
@@ -271,7 +273,7 @@ The **Sources** section on the **Overview** tab lists every site that gives the 
 - Turn on **Lock all metadata** to protect the whole game from automatic changes. Turn it off to return to your individual locks. Update checks, version tracking and play history keep working.
 - **Reset** appears when an edited field differs from its source. Unlock the field first. Unlocking keeps your manual edit. Point at **Reset** to preview the source value, then click it to follow the source again. You can undo the reset.
 - **Site rating**: wLib shows the primary source's rating, or the next available rating in source order. DLsite, VNDB and Steam ratings use the same five-point scale as F95 and LewdCorner. A Steam rating is the percent of positive reviews divided by 20, so 90% is 4.5. The rating card on **Overview** names the source, such as **DLsite rating**, and shows the review count under the score. The source row that gives this rating does not show it again; the other rows show their own ratings. Site ratings are read-only.
-- **Games without a source**: the **Sources** section also shows for a game with no source. Click **Find sources…** to search the game catalog for it. **Keep local only** stops suggested matches for the game, and **Reset** forgets the matches you rejected. See [[Getting Started#suggested-matches-for-games-without-a-source|Suggested matches]].
+- **Games without a source**: the **Sources** section also shows for a game with no source. Click **Find sources…** to search the game catalog for it. **Keep local only** stops suggested matches for the game, and **Reset** forgets the matches you rejected. See [Suggested matches](#suggested-matches-for-games-without-a-source).
 - **Migrating a game's source**: click **Migrate…** in the **Sources** heading to open the review dialog for that game alone (requires the game catalog to be turned on and ready). You can pick a new catalog match or choose **Unlink only** to remove a thread and keep your other sources. Replacing or unlinking a current (live) thread asks for confirmation first and names the thread being changed.
 - **Undo**: changing the primary source, migrating or unlinking a thread, ignoring or restoring a catalog source, and resetting a field can each be undone from the toast or by pressing **Ctrl+Z**.
 - **Upgrading from an older version**: fields you cleared in an older version of wLib may fill in once from their source after you upgrade. If you clear a field again, wLib remembers your choice and keeps it empty.

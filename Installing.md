@@ -1,5 +1,7 @@
 # Installing
 
+wLib is an open-source adult game manager and launcher for Linux, Windows and Steam Deck. All builds are for x64. macOS is not supported.
+
 Download wLib from the [Releases](https://github.com/kirin-3/wLib/releases) page.
 
 | System | Download |
@@ -112,4 +114,4 @@ All Linux formats use the same folder. You can change from one format to another
 
 ## Next step
 
-Go to [[Getting Started]].
+Go to [[Getting Started]]. You can start with the games on your computer. A site account and the browser extension are optional.

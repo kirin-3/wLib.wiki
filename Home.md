@@ -1,6 +1,8 @@
 # wLib wiki
 
-wLib is a free, open-source game manager for F95Zone games on Linux and Windows. It finds updates, downloads and installs them, keeps your saves, and starts your games natively, through Wine or Proton, or from Steam.
+wLib is an open-source adult game manager and launcher for Linux, Windows and Steam Deck. Organize and launch local games, track playtime and back up saves. Any game is welcome.
+
+wLib works with F95Zone and LewdCorner for game details, update checks and downloads. Ryuugames also gives update checks, DLsite lets you download your purchases, and VNDB, Steam, itch.io and Anime-Sharing give game details. All sites are optional. You can start without a site account or the browser extension.
 
 This wiki explains how to use wLib. To see how the code works, read the [developer docs](https://github.com/kirin-3/wLib/tree/master/docs).
 
@@ -8,7 +10,7 @@ This wiki explains how to use wLib. To see how the code works, read the [develop
 
 1. [[Installing]]: download and install wLib.
 2. [[Getting Started]]: add your first games.
-3. [[Browser Extension]]: install the extension, which in-app downloads need.
+3. [[Browser Extension]] (optional): add games from F95Zone, LewdCorner, DLsite, VNDB, Ryuugames and Steam pages. In-app downloads from thread links need it.
 
 ## Guides
 

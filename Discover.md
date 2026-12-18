@@ -1,6 +1,8 @@
 # Discover
 
-**Discover** shows all games in the wLib game catalog, not only the games in your library. Search the catalog, filter it, look at a game, then add it to your wishlist or download it.
+**Discover** shows catalog games from the sites you enabled. Search the catalog, filter it, look at a game, then add it to your wishlist or download it when a site offers a build.
+
+The catalog combines F95Zone and LewdCorner with DLsite, VNDB, Ryuugames, Steam, itch.io and Anime-Sharing. Discover is optional. You do not need it to keep and launch the games on your computer.
 
 ## Before you start
 
@@ -18,7 +20,7 @@ Click **Discover** in the sidebar.
 
 - **Search** finds titles, original titles (for example Japanese titles) and developers. Press **Ctrl+F** or **/** to go to the search field. **/** does not work while you type in a text field.
 - **Sort** puts the games with the latest update first (**Latest update**). You can also choose **Highest rated**, **Latest release** or **Title A–Z**.
-- **Hide library games** hides the games that are already in your library: installed games and games on your wishlist.
+- **Hide library games** hides every game already in your library, including wishlist games and games you own without a local installation.
 - **Filters** shows or hides the filter pane. In a narrow window, the filters open over the games instead. The bottom of the filters then shows **Show N games** (the number of games that match) and **Clear all**. Click **Show N games** to close the filters and go to the games. You can also click **×**, click outside the filters, or press **Esc** to close them.
 - **Keyboard:** when the filter pane is open, the first **Tab** stops on the Discover page are **Skip to search** and **Skip to games**. Press **Enter** on one of them to go past the filters.
 - **Controller:** press **X** to show or hide the filters. When the filters open over the games, **X** closes them and goes to the games, and **B** closes them. **Y** goes to the search. The button hints at the bottom of the screen tell you what each button does now.
