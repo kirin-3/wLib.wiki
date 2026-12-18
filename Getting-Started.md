@@ -72,9 +72,17 @@ Open the game's thread in your browser and click **Add to wLib**. wLib fills in 
 To add a game offline, open **Add game**, enter a **Game title**, choose **Ownership** and click **Save to library**. You can add links and files later. wLib suggests **Wishlist** for a title alone and **Owned** when you choose an executable. You can also choose **Unknown**. Check the summary under **Ownership** before saving.
 
 1. On the **Library** page, click **Add game** (or press **Ctrl+N**).
-2. Under **Links**, paste the game's F95Zone or LewdCorner thread URL if it has one, or paste a supported URL in **Other site pages**, one per line. If you enter a valid web address for a site wLib does not recognize, wLib asks whether to save it under **Personal bookmarks** instead and saves nothing until you confirm. When the thread is in the catalog, wLib fills in the game details and shows the game's cover, title, developer, latest version, rating and thread status, so you can see that it found the right game. A line under the thread field tells you what it filled. When the thread is not in the catalog, wLib reads the F95Zone thread after you save. If you paste a different thread link, wLib replaces the details it filled for the first one, but keeps what you typed.
-3. Check the **Game title**, or enter it. If you leave **Installed version** and the executable path blank, wLib uses the catalog version when available.
-4. If you have the game files, click **Browse** next to **Path to executable** and choose the file that starts the game (for example `.exe` or `.sh`). When the local catalog is installed, wLib matches the folder name offline against titles and alternate names from all enabled sources, including games listed only on a store. A sure match fills one empty link field with its first site (keeping links you already typed) and loads the catalog preview. Click a site under the link fields to switch between **save** and **partner**. Only sites marked **save** are linked to your game. Choosing another executable clears the earlier suggestions and keeps links you edited. Without a sure match, wLib shows up to three **Possible catalog matches** buttons and says why it is not sure, for example **Several games have this name**. If the matched game is already in your library, wLib tells you under the link fields with an **Open the game** button.
+2. In **Title, game link or code**, start with any of the following.
+   - Type a **title** to search the local catalog. Each result shows the site, developer when known and whether you already have the game. Pick the site you want. If nothing matches or the catalog is off, choose **Use “…” as the title**.
+   - Paste a **game page link** or enter a **game code** such as `RJ123456`, `VJ123456` or `v17` to select that exact work.
+   - For an unfamiliar site, choose **Save as personal bookmark** and confirm the link.
+   - To add more than one link, see [Several links at once](#several-links-at-once).
+
+   Click a suggestion or use the arrow keys and **Enter**. On a controller, use the D-pad and **A**. **Esc** or **Back** closes the suggestions and keeps your draft.
+
+   Check **Selected links**. Click **×** to remove a link before choosing a different one from the same site. wLib can use other sites in the catalog to fill in details. It saves only the links you select.
+3. Check the **Game title**. You can also edit the developer, engine, installed version, tags and cover image URL. When you change a match, wLib keeps your edits, including fields you cleared. **Installed version** comes from you or the game files. **Latest** shows the catalog release. A wishlist entry can use that release as a reference until you install the game.
+4. If you have the game files, click **Browse** next to **Path to executable** and choose the file that starts the game (for example `.exe` or `.sh`). When the local catalog is installed, wLib matches the folder name offline against titles and alternate names from all enabled sources, including games listed only on a store. A sure match selects one site of the game (keeping links you already chose) and loads the catalog preview. Click a site under **Catalog match** to switch between **save** and **partner**. Only sites marked **save** are linked to your game. Choosing another executable clears the earlier suggestions and keeps links you edited. A game you chose in **Title, game link or code** stays when you choose a file; the file then gives only the installed version and other empty details. Without a sure match, wLib shows up to three **Possible catalog matches** buttons and says why it is not sure, for example **Several games have this name**. If the matched game is already in your library, wLib tells you with an **Open the game** button.
 5. To change how the game starts, open **Launch options**. It shows the launch mode (Linux) and the command-line arguments. Most games work with the default.
 6. Click **Save to library** (or press **Enter** in a field, or **Menu** on a controller). If something is missing, a short note above the button tells you what, and wLib moves to that field.
 
@@ -88,9 +96,18 @@ Use **Info** to edit the title, original title, developer, publisher, engine, ve
 
 When you are ready to install or link a title-only game later, use **Set up** (choose an executable or **Install from archive**) or attach links in the **Info** tab. wLib keeps the same library entry, ID, ownership, notes, collections and manual details without creating a duplicate.
 
-If you downloaded the game as an archive, click **Install from archive** at the bottom of the window in place of step 4. wLib unpacks the archive into your library folder and adds the game with the details you entered. See [Install from an archive](Updates-and-Downloads#install-from-an-archive) for the formats.
+If you downloaded the game as an archive, click **Install from archive** at the bottom of the window in place of step 4. wLib unpacks the archive into your library folder and adds the game with the details you entered. Only the links you selected go with it. If you cancel the install, the **Add game** window opens again with your details, and nothing is added. See [Install from an archive](Updates-and-Downloads#install-from-an-archive) for the formats.
 
-If the game is already in your library, wLib tells you under the thread field. Click **Open the game** to go to it. If you close the window after you typed something, wLib asks before it discards your input.
+If the game is already in your library, wLib tells you under **Title, game link or code**. Click **Open the game** to go to it. If you close the window after you typed something, wLib asks before it discards your input.
+
+### Several links at once
+
+Paste game links into **Title, game link or code**, one per line or separated by spaces. Choose **Review N pasted links**. Each row shows any problems, such as a repeated link or a disabled site. Use **Open the game** to see an existing entry. You can choose **Cancel** before confirming to leave the library unchanged.
+
+- Choose **One game** for links that belong together, such as a Steam page and a VNDB entry. Select a single work per site. To keep a personal bookmark, check its box. Choose **Use for this game**, review the draft and select **Save to library**.
+- Choose **Separate games** to add each selected game to your wishlist. Check the titles and fill in any blanks, then choose **Add N games**. Each row shows **Added** or explains the problem. Bookmarks need a game, so they are available only under **One game**.
+
+To correct a link, choose **Edit link**, paste the new address or code and select **Check link**. After a partial import, choose **Retry** to send only the remaining selected rows. Games marked **Added** stay in your library and cannot be submitted again from this list.
 
 ### A folder with many games
 
@@ -127,6 +144,10 @@ To change these choices later, open the game. In **Sources**, turn **Keep local 
 ### From another app
 
 wLib can import your library from F95Checker, Atlas, XLibrary, f69, Game-List, Playnite, F95zone Library and LewdCorner Launcher. Go to **Import / Export > From another app**. See [[Sync and Backup]].
+
+You can also open **From another app** directly from the library. Click the arrow next to **Add game** and choose **Import another library**.
+
+To find new games in the catalog, click the arrow next to **Add game** and choose **Browse catalog**. It shows only while the game catalog is on.
 
 ## 4. Check for updates
 
