@@ -4,21 +4,28 @@ This page tells you how to set up wLib and add your games.
 
 ## First start
 
-The first time you open wLib, a short six-step setup guide opens: **Welcome**, **Game catalog**, **Sources**, **Import from other apps**, **Browser extension**, and **Done**.
+The first time you open wLib, a short setup guide opens. It has three steps: **Welcome**, **Information sources** and **Build your library**.
 
 ![First-run setup, Welcome](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/onboarding-welcome.png)
 
-- **Game catalog**: turn the shared game catalog on or off, with a summary of what it gives and what wLib sends. On a new install, wLib waits to contact the catalog server until you leave this step or finish setup.
-- **Sources**: turn on the sites you want wLib to use: F95Zone, LewdCorner, DLsite, VNDB, Ryuugames, Steam, itch.io and Anime-Sharing. All are on by default. wLib asks before it turns F95Zone off, because F95Zone gives most version checks. You can also choose whether wLib should **Find LewdCorner threads** in the catalog (only while LewdCorner is on).
-- **Import from other apps**: import your existing library from F95Checker, Atlas, XLibrary, f69, Playnite, Game-List, F95zone Library or LewdCorner Launcher right inside setup, or press **Next** to skip it. After you click **Inspect Library**, the main button changes to **Import N games**. Click it to import, or click **Skip import** to go on without importing.
-- **Browser extension**: short install steps for Chrome/Chromium/Edge and Firefox, with a live pairing status that updates as soon as you allow the extension. In Steam Gaming Mode there is no desktop browser, so this step only tells you to set up the extension later in Desktop Mode.
-- **Done**: a summary of your choices. If you did not import games or pair the extension, it says **Setup is finished** and how many things are left for later. Click **Import games** or **Pair now** to go back to that step. If your library already has games, the import counts as done.
+- **Information sources**: choose where wLib gets game details, versions and covers. All choices are on one page:
+  - **Game catalog**: turn the shared game catalog on or off. The page tells you what the catalog gives and what wLib sends to get it. This choice applies to this device only.
+  - **Sites**: one switch for each site: F95Zone, LewdCorner, DLsite, VNDB, Ryuugames, Steam, itch.io and Anime-Sharing. All are on by default. These choices apply to all your devices that sync. wLib asks before it turns F95Zone off, because F95Zone gives most version checks. **Find LewdCorner threads** is under LewdCorner and works only while LewdCorner is on.
+  - **Use different sites on this device**: the eight site switches then apply to this computer only. **Find LewdCorner threads** still syncs across devices.
+  - **Local only**: stop all automatic game network requests on this device. Local games, imports and launching still work.
+- **Build your library**: choose how to add your first games: **Scan a folder**, **Add a game**, **Import from another app**, **Browse the catalog** (only while the catalog is on) or **Start with an empty library**. Setup ends, and your choice opens as usual, so you can cancel it there.
 
-![First-run setup, Game catalog](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/onboarding-catalog.png)
+![First-run setup, Information sources](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/onboarding-sources.png)
+
+On a new install, wLib sends no automatic game request, the catalog included, until you leave **Information sources** with **Next**, or until you finish or skip setup. Each switch saves at once. If a save fails, setup stays on the step and shows **Retry**.
 
 You can press **Back** on any step after Welcome, or **Skip setup** (bottom left) to keep your current choices and go straight to the Library. If you close wLib mid-way, setup resumes on the same step next time.
 
-![First-run setup, Done](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/onboarding-done.png)
+![First-run setup, Build your library](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/onboarding-library.png)
+
+If the browser extension sends a game while setup is open, wLib shows a message. The game opens after setup ends and after the window you chose in **Build your library** closes. If you send several games, they open in order, one window at a time. wLib skips a request if you turned off all its sites.
+
+If you used wLib before this setup existed, wLib does not show the full setup. The Library shows a short note about the new setup one time, and your settings do not change. Click **Dismiss** to hide it, or **Open Sources** to go to **Settings > Sources**.
 
 To open the guide again later, go to **Settings > Advanced** and click **Show setup again**.
 

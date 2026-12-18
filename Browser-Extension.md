@@ -46,6 +46,8 @@ If you installed the extension before wLib 0.3.9, do this one time to get automa
 
 ## Allow the extension
 
+Pairing is optional. You can connect the extension during setup or later from the **Extension** page.
+
 The first time the extension connects, wLib shows **Allow browser extension?** with a code.
 
 1. Open the extension settings: click the wLib icon in the toolbar.
