@@ -108,7 +108,9 @@ After **Add to wishlist**, a message shows with an **Undo** button. Click **Undo
 
 ### Download
 
-The download button shows for games with an F95Zone or LewdCorner thread. It needs the [[Browser Extension]]. Its name tells you what it does:
+**Download** appears when wLib can get a build from an F95Zone or LewdCorner thread, a Ryuugames post, or a purchase on your connected DLsite account. Forum downloads need the [[Browser Extension]]. For games already in your library, Discover uses the same sources as Game Detail. Turning off a source for one game or in **Settings > Sources** also removes it from the download options.
+
+The button label depends on whether the game is installed and whether an update is available.
 
 - **Download game** appears for games you haven’t installed on this computer, including games you own.
 - **Download update** (green): for an installed game when a newer version is known. The line under the buttons shows your version and the new version, for example `0.4 → 0.5`, and **Saves are kept**. It opens the same window as **Download update** in the Library.
@@ -122,7 +124,7 @@ Some LewdCorner threads are for LC Plus members only. LC Plus is the paid LewdCo
 
 If a game does not load, the window tells you why, for example that the game is no longer in the catalog. Click **Try again**.
 
-DLsite, VNDB, Ryuugames, Steam, itch.io and Anime-Sharing games without an F95Zone or LewdCorner thread have no **Download** button. Add them to your wishlist, then get them from the store.
+VNDB, Steam, itch.io and Anime-Sharing can provide information about a game. To download it through wLib, you need another source that offers a build. When you start a new game’s download from DLsite or Ryuugames, wLib saves just that link.
 
 ### Steam, itch.io and Anime-Sharing
 
