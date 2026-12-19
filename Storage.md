@@ -37,6 +37,7 @@ In each group, the action that frees the most space comes first.
 | **Cover cache** | Safe | Cached remote covers and LewdCorner screenshot copies. | Covers you chose yourself. |
 | **BepInEx download cache** | Safe | Cached BepInEx downloads. | BepInEx files installed in game folders. |
 | **Temporary install files** | Safe | wLib's temporary extraction folder. | Installed games and downloads. |
+| **Optional catalog data** | Review | Optional catalog data, such as itch.io screenshot links. wLib turns off **Download optional catalog data**, so it does not come back by itself. | The game catalog, Discover, your covers and your screenshots. |
 | **Finished download archives** | Review | Completed files in wLib's download folder. | Partial downloads, queued or paused downloads, downloads waiting to be installed, open archives, and torrent data. |
 | **Unused Proton builds** | Review | Proton builds in wLib's own Proton folder that no game uses. | Builds that a game or your default runner uses, and Steam, Lutris, or umu builds. |
 | **Data of removed games** | Risky | Sandboxes and built-in player storage that wLib keeps for 30 days after you remove a game. | Active games, their sandboxes, and save backups. |
@@ -69,14 +70,14 @@ After a cleanup, a green message says how much space was freed. If some items we
 
 ## Where the space goes
 
-This card shows total usage by category: games, download archives, torrent data, Proton builds, Wine prefixes, the shared Wine prefix, save backups, built-in player data, sandboxes, data of removed games, the cover cache, other caches, the catalog, and logs/database backups. Wine and Proton categories show only on systems that use them, or when they hold data.
+This card shows total usage by category: games, download archives, torrent data, Proton builds, Wine prefixes, the shared Wine prefix, save backups, built-in player data, sandboxes, data of removed games, the cover cache, other caches, the catalog, optional catalog data, and logs/database backups. Optional catalog data shows only when you turned it on and it holds data. Wine and Proton categories show only on systems that use them, or when they hold data.
 
 - The bar and the list use the same colors. Related categories share one color family:
   - **Games**: magenta.
   - **Downloads** (download archives, torrent data): blue.
   - **Wine and Proton** (Proton builds, Wine prefixes, the shared Wine prefix): orange.
   - **Game data** (save backups, built-in player data, sandboxes, data of removed games): green.
-  - **wLib's own data** (cover cache, other caches, catalog, logs and database backups): purple.
+  - **wLib's own data** (cover cache, other caches, catalog, optional catalog data, logs and database backups): purple.
   - **Other**: grey.
 - Point at a part of the bar to see its name and size. Point at a row, or move the keyboard focus to it, to light up its part of the bar.
 - Small categories go into one row, **Other (n)**. *n* is the number of categories in it. Choose the row to show or hide them.

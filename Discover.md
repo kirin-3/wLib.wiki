@@ -10,6 +10,20 @@ Discover uses the game catalog. The catalog is on by default. To check, go to **
 
 When the catalog is new or updated, Discover prepares it once. This takes a few seconds.
 
+### Optional catalog data
+
+You can download itch.io screenshot links separately. This is off by default. Search, matching and update checks work either way.
+
+1. Go to **Settings > Sources > Game catalog**.
+2. Turn on **Download optional catalog data**.
+
+wLib downloads the links when it checks the catalog. Choose **Check now** to refresh them. The row under the switch shows how many games are covered and how much space the links use. They stay on this device and are excluded from exports, backups and sync.
+
+- In a game's window, an itch.io game then shows its screenshots in **Screenshots** when it has no F95Zone or LewdCorner gallery. Without the data, the window tells you where to turn it on.
+- The data matches one catalog build. After a catalog update, wLib uses it only after it gets the matching data. Until then, the game shows no itch.io screenshots. Nothing else changes.
+- To remove it, click **Remove** under the switch, or turn the switch off. You can also clean it on the **Storage** page. Your covers, your own screenshots and the catalog stay.
+- **Local only** stops automatic downloads. Turning off the catalog deletes the local catalog and its optional data.
+
 ## Find games
 
 Click **Discover** in the sidebar.
