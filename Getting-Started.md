@@ -262,7 +262,7 @@ The **Sources** section on the **Overview** tab lists every site that gives the 
 
 *1: the current primary source. 2: switch the primary source. 3: ignore a catalog-matched source.*
 
-- By default, **Sources** shows the first available site as primary. wLib checks F95Zone, LewdCorner, DLsite, VNDB, Ryuugames, Steam, itch.io and Anime-Sharing in that order. Click **Make primary** on another source to prefer its title, developer, cover, rating, engine, overview, original title and language. wLib remembers your choice if that source becomes unavailable. It fills missing fields from the next available source. DLsite, VNDB and Ryuugames can supply an overview when the catalog has one.
+- By default, **Sources** shows the first available site as primary. wLib checks F95Zone, LewdCorner, DLsite, VNDB, Ryuugames, Steam, itch.io and Anime-Sharing in that order, or in your own order for a field (see [Field sources](#field-sources)). Click **Make primary** on another source to prefer its title, developer, cover, rating, engine, overview, original title and language for this game. wLib remembers your choice if that source becomes unavailable. It fills missing fields from the next available source. DLsite, VNDB and Ryuugames can supply an overview when the catalog has one.
 - wLib checks each field separately. If a newer page gives a different title but leaves out the cover, wLib keeps the previous cover. Reinstalling an older catalog won’t make its details newer.
 - **Ignoring a catalog source**: sources matched automatically from the game catalog show **From catalog**. If a catalog match points to the wrong work, click **Ignore** to hide it and stop using its details. Ignored matches stay collapsed under **Ignored from catalog**, where you can click **Stop ignoring** to bring them back.
 - **Saving a catalog source**: a source from the catalog is not saved with the game. Click **Save to game** to save it. wLib shows this button only when the game has no link for that site yet and no other game in your library has this one.
@@ -289,8 +289,15 @@ The **Sources** section on the **Overview** tab lists every site that gives the 
 - To open a bookmark in your browser, select it on **Overview** or in **Info > Links**. Edit or remove it in **Info > Links**. wLib never visits bookmarks automatically or uses them to match games. Backups and sync include the entire address, so avoid saving signed download links.
 - Open **Info** and click the lock next to a field to keep its current value, even if it’s blank or matches a source. You can still edit it yourself. Locking **Screenshots** keeps the gallery you see, even when the catalog changes. **Overview** also has locks for screenshots, tags and the site rating.
 - Turn on **Lock all metadata** to protect the whole game from automatic changes. Turn it off to return to your individual locks. Update checks, version tracking and play history keep working.
-- **Reset** appears when an edited field differs from its source. Unlock the field first. Unlocking keeps your manual edit. Point at **Reset** to preview the source value, then click it to follow the source again. You can undo the reset.
-- The **Site rating** comes from the primary source, or the next available rating in source order. DLsite, VNDB and Steam ratings use the same five-point scale as F95 and LewdCorner. A Steam rating is the percent of positive reviews divided by 20, so 90% is 4.5. The rating card on **Overview** names the source when wLib knows where the score came from. Any review count shown belongs to that same listing. Other sources show their own ratings in **Sources**. Site ratings are read-only.
+- **Where fields come from** (on **Info**, above **Links**) shows one line per field: where its value comes from and why. Choose **Compare** to see the value of each site, with how and when wLib read it. Then:
+  - **Follow** makes this field use that site for this game only, for example the Steam title with the F95Zone overview. The field shows that site's value at once, and later changes on that site come through.
+  - **Copy** keeps that site's text as your own value. It stays even when the site changes its text later, and even when it is the same text as the site. Site ratings cannot be copied.
+  - **Undo** restores only the field you changed. If you edited it again, wLib keeps your newer edit.
+  - **Inherit** removes the **Follow** choice. The field uses your field order again. A copied or edited value stays until you choose **Reset**.
+  - If a followed site has no value for the field now (for example, you turned the site off), wLib says so and uses the next site. Your choice comes back when the site has a value again.
+  - A locked field cannot follow a site. Unlock it first. **Follow**, **Copy** and **Inherit** can be undone from the toast.
+- **Reset** appears when an edited or copied field differs from its source, and on a copied field even when the text is the same. Unlock the field first. Unlocking keeps your manual edit. Point at **Reset** to preview the source value, then click it to follow the source again. You can undo the reset.
+- The **Site rating** comes from the primary source, or the next available rating in your rating order (see [Field sources](#field-sources)). DLsite, VNDB and Steam ratings use the same five-point scale as F95 and LewdCorner. A Steam rating is the percent of positive reviews divided by 20, so 90% is 4.5. The rating card on **Overview** names the source when wLib knows where the score came from. Any review count shown belongs to that same listing. Other sources show their own ratings in **Sources**. Site ratings are read-only.
 - **Games without a source**: the **Sources** section also shows for a game with no source. Click **Find sources…** to search the game catalog for it. **Keep local only** stops suggested matches for the game, and **Reset** forgets the matches you rejected. See [Suggested matches](#suggested-matches-for-games-without-a-source).
 - **Migrating a game's source**: click **Migrate…** in the **Sources** heading to open the review dialog for that game alone (requires the game catalog to be turned on and ready). You can pick a new catalog match or choose **Unlink only** to remove a thread and keep your other sources. Replacing or unlinking a current (live) thread asks for confirmation first and names the thread being changed.
 - **Undo**: changing the primary source, choosing another listing, migrating or unlinking a thread, ignoring or restoring a catalog source, and resetting a field can each be undone from the toast or by pressing **Ctrl+Z**.
@@ -355,6 +362,27 @@ Turn on **Local only** in **Settings > Sources > Network on this device** when w
 When you ask for something that needs a game site, such as a download or **Check now**, wLib asks **Allow network access once?** first. **Allow once** runs that one action. **Local only** stays on. A retry needs fresh approval, and torrent sharing stays off until you turn off **Local only**. **Cancel** starts nothing.
 
 **Local only** stays on this computer and does not sync. wLib updates and library sync keep their own settings.
+
+## Field sources
+
+Go to **Settings > Sources > Field sources** to choose which site each field comes from first, for every game. For example, put VNDB first for **Overview** and Steam first for **Site rating**, and keep the automatic order for titles.
+
+1. Choose **Change order** next to a field.
+2. Use **Up** and **Down** to move a site. Sites that cannot give this field are not in the list. A site that is off on this computer shows **Off on this device: skipped**.
+3. wLib checks your library and says how many games would change and how many keep your own value. Nothing changes yet.
+4. Choose **Apply**. Choose **Undo** in the toast to go back.
+
+Choose **Use automatic order** and then **Apply** to reset one field. **Reset all to automatic** resets every global order. Both actions offer **Undo** and keep your choices for individual games.
+
+wLib checks these choices in order.
+
+1. Values you typed, copied, cleared or locked. Automatic updates leave them alone.
+2. A site the game follows for this field (**Follow** in **Info > Where fields come from**).
+3. The primary source you chose for the game (**Make primary**).
+4. Your field order.
+5. The automatic order.
+
+Field orders sync with your library and are part of backups. An older wLib keeps using the automatic order and does not remove your orders. Discover and the **Add game** window use your field orders too, but never a choice you made for one game.
 
 ## LewdCorner
 

@@ -69,7 +69,7 @@ While Discover loads new results, the games that you see dim and a small spinner
 
 ### Game cards
 
-One card is one game, also when the game is on more than one site. Under the title, the card shows the developer, the engine and the version.
+One card is one game, also when the game is on more than one site. Under the title, the card shows the developer, the engine and the version. The title, developer, cover and engine follow your [field orders](Getting-Started#field-sources). A choice you made for one game in your library does not change its card.
 
 - The status at the bottom left: **Ongoing**, **Completed**, **On hold** or **Abandoned**.
 - Next to the status, how long ago the game got its last update, for example **3d ago** (3 days), **5w ago** (5 weeks), **4mo ago** (4 months) or **2y ago** (2 years). With the sort **Latest release**, the card shows how long ago the game was released, with a calendar icon. Hover over it to see the full date. On narrow cards, the word "ago" is not shown.

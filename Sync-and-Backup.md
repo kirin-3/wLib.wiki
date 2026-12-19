@@ -69,6 +69,7 @@ Sync carries the following information between computers.
 - series and positions
 - collections, playtime and journal sessions
 - general settings (including whether first-run setup is finished, so other computers skip the setup guide once you finish it; sync and imports never reset a finished setup state)
+- your field orders, and for each game the sites it follows per field and the values you copied (see [Field sources](Getting-Started#field-sources))
 
 An **Owned** game installed on one computer appears as **Owned** and **Not installed** on a new computer. Your manual details, personal bookmarks (including labels, query strings and URL fragments), play status, journal and notes come with it. Avoid saving signed download URLs as personal bookmarks. An older backup or sync file without personal bookmarks keeps the bookmarks already saved on this computer. Choose **Set up** when you want to install it there. Games with the same title keep separate records and histories.
 
@@ -88,6 +89,10 @@ The [privacy policy](https://github.com/kirin-3/wLib/blob/master/PRIVACY.md) lis
 Backups and sync carry both **Lock all metadata** and your individual field locks. Locks protect you from automatic refreshes. A restore or sync can still replace locked values according to your merge choices. If the incoming file omits lock settings, wLib keeps your existing choices.
 
 Older versions cannot enforce locks and may leave them out when saving a backup or sync file.
+
+### Field sources
+
+Backups and sync carry your field orders, the sites each game follows per field, and the fields you copied as your own values. A file from an older wLib does not have them, so wLib keeps the ones on this computer. **Reset all to automatic** also resets global orders on your other devices. It keeps your per-game choices and copied values. A copied value stays yours after a restore, even if it matches the source.
 
 ### Older wLib versions
 
