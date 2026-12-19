@@ -315,7 +315,46 @@ A game gets the tags of all its sources: its F95Zone thread, its LewdCorner thre
 - **Your changes stay**: a tag that you remove stays removed, also when a site gives it again. A tag that you add stays, also when no site gives it.
 - When you ignore a source or remove its link, its tags go away. Tags that another site also gives, or that you added, stay.
 
-To stop these tags, turn off **Settings > Sources > Tags > Add tags from LC, DLsite, VNDB, Steam and itch.io**. Then the game's tags come only from F95Zone and from you. If you turn the switch on again, the tags of these sites come back, also the ones that you removed before. Tags from F95Zone that you removed stay removed. The switch goes with your backups and sync.
+To use only F95Zone tags and your own tags, turn off **Settings > Sources > Tags > Add tags from LC, DLsite, VNDB, Steam and itch.io**. Turning it back on restores tags from those sites, except for tags you removed. This setting travels with backups and sync.
+
+##### Choose tag sources for one game
+
+Open **Info > Where tags come from** in the game’s details.
+
+- **All sources** combines tags from every enabled source. This is the default.
+- **One source first** uses the first site in your list that has tags. Use **Up** and **Down** to change the order.
+- **Only selected sources** limits tags to the sites you select.
+- Under **Tags no source adds**, type a tag and press **Enter** or click **Exclude**. The same exclusion covers “big-tits” and “big tits”. Tags you added yourself stay.
+- **Tags and where they come from** lists the sites behind each tag. **Yours** marks tags you added.
+- **Tags you removed** lists removed tags that a site still provides. Click **Restore** to bring one back.
+- **Use all sources** resets your source choices. Tags you removed stay removed.
+
+Selecting a source again brings its tags back. The switch in Settings still applies to every game. If you lock tags, wLib saves your choices and applies them when you unlock the field. You can undo a change for a few seconds. Backups and sync include your choices.
+
+#### Screenshots and covers
+
+**Overview** shows screenshots from forum threads and saved images. With optional catalog data, you can also see screenshots from Steam, VNDB, itch.io and DLsite. Your own links from **Info > Screenshot URLs** appear first.
+
+Choose how to build a game’s gallery under **Info > Where screenshots come from**.
+
+- **Automatic** uses the first available gallery in this order — F95Zone, LewdCorner, saved screenshots, then store galleries.
+- **One source** uses the site you pick. If it has no images, wLib falls back to forum or saved screenshots.
+- **Combine sources** merges the galleries you select and removes duplicates. Use **Up** and **Down** to change the order.
+- **Use the automatic order** restores the default.
+
+You can undo a change for a few seconds. Locking screenshots freezes the current gallery. Changes to the source order take effect when you unlock it. Backups and sync include your choices.
+
+##### Choose a cover
+
+Under **Info > Cover image**, click **Choose from sources…** to load previews. Steam can also offer header, capsule and library images. The picker shows dimensions when available. Click **Use this cover** to follow a source or **Use the source order** to reset your choice. You can browse alternatives while the cover is locked.
+
+A local file chosen with **Choose image file…** takes priority on this computer. Click **Remove local cover** to reveal the selected remote cover.
+
+##### Hide mature or unrated store images
+
+Under **Settings > Sources > Store artwork**, turn off **Show mature store artwork** or **Show unclassified store artwork**. Steam and VNDB identify some images as mature. Unrated images include itch.io and DLsite screenshots. Hidden images stay hidden even in locked galleries and cached previews. These switches apply only to this computer and leave forum images and personal links unchanged.
+
+wLib checks site settings and **Local only** before loading store previews. Preview copies stay in memory. A cover used in the library can also be saved in the local cover cache.
 
 #### When changes save
 
