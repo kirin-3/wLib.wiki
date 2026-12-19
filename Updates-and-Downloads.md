@@ -15,9 +15,34 @@ wLib checks F95Zone and any LewdCorner thread the game uses. If two sites give a
 
 During a check, wLib also gets the newest title, cover, description, rating and tags of games with a VNDB or Steam link, and the status of VNDB games (finished or cancelled). This does not show updates. wLib reads each game's VNDB or Steam link at most once in 20 hours. For a game with no F95Zone or LewdCorner thread, the VNDB status sets **Completed** or **Abandoned**. To stop these requests, turn off VNDB or Steam in **Settings > Sources**.
 
+You can change where the version and the status come from. See [Choose where updates and status come from](#choose-where-updates-and-status-come-from).
+
 After a check, each game with a new version shows a green **Update** tag with the new version on its cover in the **Library** (and in the **Version** column in list view). Click the **Update** tag — or open the game's right-click / **Menu** actions and choose **Download update** — to start the download directly from the Library. To show only games with updates, click **Updates available** in the **Quick filters** of the filter pane.
 
 Use **Check for updates** in the **⋯** (**More actions**) menu of the game window or **Re-check** in Updates to check one game. In the game window, the result shows under the title. This also works for a Ryuugames-only game. The Updates menu opens or copies the page that supplied the version. Automatic checks skip games marked **Archived**.
+
+### Choose where updates and status come from
+
+By default wLib uses the rules above. You can choose a different site for the version and for the development status (**Completed**, **On hold**, **Abandoned**). For example, follow the LewdCorner thread for updates and VNDB for the status.
+
+- For all games: **Settings > Sources > Update tracking**. Choose **Version** and **Development status**.
+- For one game: open the game, go to **Info > Where updates and status come from**. **Library setting** follows the setting above.
+
+| Choice | What it does |
+|---|---|
+| **Automatic** | The rules above. |
+| **Prefer** a site, **then others** | Uses that site. When it has nothing, wLib uses the next site and marks it **(fallback)**. |
+| **Only** a site | Uses only that site. If you turn the site off, wLib shows its last version as **Last known** until you turn it on again. |
+| **Highest version of all sources** | Compares the sites and uses the highest version. The same version on F95Zone and LewdCorner counts as both. |
+| **Compare all statuses in source order** | Uses the first known status from F95Zone, LewdCorner or VNDB, in that order. Other reports appear alongside it when they disagree. |
+
+- Changing a tracking choice sends no request or notification. The Updates page immediately reflects the selected version. Your installed version, finished version and skipped version stay. A skip of another version does not hide the version you now follow.
+- A release on a site you did not choose is not an update. You still see what each site reported in **Info > Where updates and status come from**.
+- Some versions cannot be compared, for example a Ryuugames build and an F95Zone version, or a chapter name and a number. wLib shows both under **Also reported** and avoids announcing an update just because the source changed.
+- A status alert (for example **1 wishlist game completed**) comes only from the site you chose for the status.
+- These choices are separate from [Field sources](Getting-Started#field-sources). Changing a field source does not change them.
+- A site you turned off on this computer is skipped here and named in Settings.
+- The choices sync with your library and are part of backups. Each computer keeps its own check history. Forum versions and status flags still sync for compatibility. An older wLib uses the automatic rules.
 
 ### Automatic checks and notifications
 

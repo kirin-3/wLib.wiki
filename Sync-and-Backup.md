@@ -70,6 +70,7 @@ Sync carries the following information between computers.
 - collections, playtime and journal sessions
 - general settings (including whether first-run setup is finished, so other computers skip the setup guide once you finish it; sync and imports never reset a finished setup state)
 - your field orders, and for each game the sites it follows per field and the values you copied (see [Field sources](Getting-Started#field-sources))
+- where versions and status come from, for all games and per game (see [Choose where updates and status come from](Updates-and-Downloads#choose-where-updates-and-status-come-from)). Each computer keeps its own check history. Forum versions and status flags still sync for compatibility.
 
 An **Owned** game installed on one computer appears as **Owned** and **Not installed** on a new computer. Your manual details, personal bookmarks (including labels, query strings and URL fragments), play status, journal and notes come with it. Avoid saving signed download URLs as personal bookmarks. An older backup or sync file without personal bookmarks keeps the bookmarks already saved on this computer. Choose **Set up** when you want to install it there. Games with the same title keep separate records and histories.
 

@@ -421,6 +421,8 @@ wLib checks these choices in order.
 4. Your field order.
 5. The automatic order.
 
+Field orders do not change where a game's version and development status come from. Choose those in **Settings > Sources > Update tracking** (see [Choose where updates and status come from](Updates-and-Downloads#choose-where-updates-and-status-come-from)).
+
 Field orders sync with your library and are part of backups. An older wLib keeps using the automatic order and does not remove your orders. Discover and the **Add game** window use your field orders too, but never a choice you made for one game.
 
 ## LewdCorner
