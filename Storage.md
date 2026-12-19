@@ -37,7 +37,7 @@ In each group, the action that frees the most space comes first.
 | **Cover cache** | Safe | Cached remote covers and LewdCorner screenshot copies. | Covers you chose yourself. |
 | **BepInEx download cache** | Safe | Cached BepInEx downloads. | BepInEx files installed in game folders. |
 | **Temporary install files** | Safe | wLib's temporary extraction folder. | Installed games and downloads. |
-| **Optional catalog data** | Review | Optional catalog data, such as itch.io screenshot links. wLib turns off **Download optional catalog data**, so it does not come back by itself. | The game catalog, Discover, your covers and your screenshots. |
+| **Optional catalog data** | Review | Links to itch.io screenshots, Steam artwork and screenshots, and DLsite samples. wLib turns off **Download optional catalog data**, so it does not come back by itself. | The game catalog, Discover, your covers and your screenshots. |
 | **Finished download archives** | Review | Completed files in wLib's download folder. | Partial downloads, queued or paused downloads, downloads waiting to be installed, open archives, and torrent data. |
 | **Unused Proton builds** | Review | Proton builds in wLib's own Proton folder that no game uses. | Builds that a game or your default runner uses, and Steam, Lutris, or umu builds. |
 | **Data of removed games** | Risky | Sandboxes and built-in player storage that wLib keeps for 30 days after you remove a game. | Active games, their sandboxes, and save backups. |
