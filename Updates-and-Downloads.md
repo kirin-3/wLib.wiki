@@ -138,8 +138,41 @@ Each additional file has its own **Download** button (or **Open in browser** for
 
 The download window has a site switch when a game can download from more than one site.
 
-- **DLsite**: shows for a game you bought with the DLsite account you signed in to (see [File host accounts](#file-host-accounts)). wLib downloads the whole work in the app, also a work split into several files (`.part1.exe`, `.part2.rar`, ...). The files download one after another as one row on the **Downloads** page, continue after a pause or restart, and install together. If your sign-in expired, the window says so; sign in again in Settings.
+- **DLsite**: shows for a game you bought with the DLsite account you signed in to (see [File host accounts](#file-host-accounts)). Marking a game **Owned** in your library does not count: wLib needs the purchase in your DLsite purchase list. wLib downloads the whole work in the app, also a work split into several files (`.part1.exe`, `.part2.rar`, ...). The files download one after another as one row on the **Downloads** page, continue after a pause or restart, and install together. If your sign-in expired, the window says so; sign in again in Settings.
 - **Ryuugames**: shows for a game with a Ryuugames link. wLib lists the mirrors of the post and its archive password. Each mirror opens the post in your browser, where you click the mirror yourself. **RyuuCloud** opens its own page. For a wishlisted game, a row under **In your browser** waits for the file, as below.
+
+### Choose where downloads come from
+
+When a game can download from more than one site, wLib chooses the site the window opens on. **Download selected** uses the same choice and gives the same reason. A line under the site switch says why, for example "LewdCorner is the first available site in your download order for this game."
+
+By default, wLib opens the site that has the version it tracks for the game (see [Choose where updates and status come from](#choose-where-updates-and-status-come-from)). When F95Zone and LewdCorner have the same version, F95Zone comes first.
+
+To change this, go to **Settings > Downloads > Download sources**:
+
+- **Download order**: click **Change order**, move the sites with **Up** and **Down**, then click **Apply**. **Use automatic order** goes back to the default.
+- **Prefer verified purchases**: use your DLsite purchase first when wLib can download it (see below).
+
+To change one game, open it, go to the **Info** tab and open **Where downloads come from**. Choose **Custom order for this game**, **Automatic for this game** or the library order, and choose how this game uses purchases. A game's own choice comes before the library setting. The choices are synced with your library. Your DLsite sign-in and purchase list stay on this computer.
+
+wLib still checks the version. It never swaps one version for another by itself:
+
+- A site whose build is not the tracked version gets a tag on its button: **Older**, **Other version**, **Check version** (the site gives no version, as DLsite does) or **Not comparable** (for example a Ryuugames translation with its own numbers). A site that matches comes first, even when your order puts the other site first.
+- When you download from such a site, a note says why and wLib asks you to confirm first.
+- **Download selected** skips such a game. Its row says "Needs review" and why. Open **Download update** on that row to choose.
+- If the first site in your order cannot be used (for example it is turned off in Settings, or the thread needs LC Plus), a line says why. wLib does not turn any site on for you.
+- If the site reports a different version or gives no version for a tracked update, wLib asks you to review the build. Bulk downloads skip that game and continue with the others.
+- If the game’s source or tracked version changes while the picker is open, reload the list before downloading.
+- Downloads already on the **Downloads** page keep their site and build when you change the order.
+
+#### Owned, bought and ready to download
+
+For DLsite, wLib keeps three things apart:
+
+- **Owned in your library**: a mark you set. It does not make a DLsite download appear.
+- **Bought with your DLsite account**: the work is in your DLsite purchase list. wLib offers DLsite for the game only then. **Prefer verified purchases** uses only a purchase of this game's own DLsite link. A purchase that is only a related listing (for example the Japanese edition of a translated game) gets **Check edition** and is never chosen for you.
+- **Ready to download now**: you are signed in and DLsite still offers the files. wLib checks this again when you click **Download**. If your sign-in expired or you signed out, the window says so and nothing is added. Sign in again in **Settings > Downloads > File host accounts**.
+
+A DLsite purchase has no version number. For a first download without a tracked version, wLib can use it. When an update to a known version is waiting, the purchase gets **Check version** and the matching forum build comes first.
 
 ### Download a wishlisted game in your browser
 
