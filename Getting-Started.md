@@ -274,6 +274,12 @@ The **Sources** section on the **Overview** tab lists every site that gives the 
   - Ryuugames can show other names and the original language. Anime-Sharing shows the version and distinguishes the uploader's language label from languages mentioned in the title. Preview images are currently disabled.
   - **DLsite** lists languages, credits, editions, related translations and the store series. **Listing edited** refers to the store page. **File date** and **File size** describe the download.
   - **Steam** shows language support, publisher, franchise, review label, percentage and review count. Upcoming games show the planned date at the precision Steam provides, or the store’s announcement.
+  - **VNDB** shows the languages of the titles, other platforms, the play time (VNDB's average and its vote count), related works and whether the cover is rated safe. With optional catalog data, it also counts screenshots by content rating and summarizes releases by type. **Not classified** means there are too few details to judge whether the image is safe. The line ends with **Data: VNDB**, because VNDB data is shared under the Open Database License.
+  - Each release keeps its own facts. If releases disagree, wLib shows each value with its release instead of choosing one. For example:
+
+    `Releases: 3 (1 complete, 1 partial, 1 trial, 1 patch) · Engines differ: KiriKiri (r200), Unity (r201) · Release languages: ja [r200], ja (trial) [r201], en (machine, unofficial, patch, partial) [r202]`
+
+    Here the trial uses another engine, and the English text is a machine-translated fan patch that covers only part of the game. Your copy may differ. When the selected DLsite or Steam listing has a link that names one release, wLib shows that release's value as **Linked release r200: KiriKiri**.
   - Comparing editions and translations leaves your purchases, installations and personal series assignments unchanged.
   - A missing detail means the catalog has no answer. For example, wLib only shows **Uncensored** when the page explicitly says so. Ignored and disabled pages show no details. LewdCorner Plus details require LC Plus.
 - **Another forum thread** can be opened for comparison without changing your game. To switch F95Zone or LewdCorner threads, choose **Replace thread…** and confirm. This clears the previous thread’s latest version, status and screenshots. You can undo the change.

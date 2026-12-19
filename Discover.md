@@ -12,12 +12,12 @@ When the catalog is new or updated, Discover prepares it once. This takes a few 
 
 ### Optional catalog data
 
-An optional download adds links to itch.io screenshots, DLsite sample images, and Steam screenshots and artwork. This is off by default. Search, matching and update checks work either way.
+An optional download adds links to itch.io screenshots, DLsite sample images, Steam screenshots and artwork, and VNDB screenshots, plus the release list of each VNDB visual novel (languages, engines, publishers and release types). This is off by default. Search, matching and update checks work either way.
 
 1. Go to **Settings > Sources > Game catalog**.
 2. Turn on **Download optional catalog data**.
 
-wLib downloads the links when it checks the catalog. Choose **Check now** to refresh them. The row under the switch shows how many store listings are covered and how much space the links use. They stay on this device and are excluded from exports, backups and sync.
+wLib downloads the links and release details when it checks the catalog. Choose **Check now** to refresh them. The row under the switch shows how many gallery listings and VNDB visual novels are covered and how much space the data uses. These files stay on this device and are excluded from exports, backups and sync.
 
 - If a game has no F95Zone or LewdCorner gallery, wLib looks for screenshots on itch.io, then Steam, then DLsite. Each store uses the listing selected in **Sources**. Steam screenshots appear in store order and can include mature content.
 - After a catalog update, store images appear once matching data is available. Your own screenshots stay visible.
