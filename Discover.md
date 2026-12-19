@@ -10,6 +10,8 @@ Discover uses the game catalog. The catalog is on by default. To check, go to **
 
 When the catalog is new or updated, Discover prepares it once. This takes a few seconds.
 
+When a smaller update is available for your copy, wLib downloads just the changes. If that fails, wLib tries the full catalog once. You can keep using your current catalog while wLib verifies the update. If both downloads fail, **Settings > Sources > Game catalog** shows the error. wLib can check again after 15 minutes.
+
 ### Optional catalog data
 
 An optional download adds links to itch.io screenshots, DLsite sample images, Steam screenshots and artwork, and VNDB screenshots, plus the release list of each VNDB visual novel (languages, engines, publishers and release types). This is off by default. Search, matching and update checks work either way.
