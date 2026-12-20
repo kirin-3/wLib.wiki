@@ -53,6 +53,17 @@ Click **Settings** on the **Updates** page.
 
 ![The Update settings window](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/update-settings.png)
 
+### When a source fails
+
+If a site fails during an update check (for example, F95Zone limits requests, LewdCorner needs a sign-in, or VNDB does not answer), wLib groups the problem into one line per site above the failed checks instead of filling the list with one row per game.
+
+- **Open the affected games**: click the site line (or press Enter / **A** on a controller) to expand or collapse the games that failed because of that site. Problems with a single game (such as a deleted thread) stay outside as their own rows.
+- **Check these games again**: checks only the games affected by that site. If the site asked wLib to wait (rate limit), the button stays disabled until the wait time passes and tells you why.
+- **Silent sources (VNDB, Steam, Ryuugames)**: if a live check fails, wLib shows a note with how many games kept their stored details. Your saved values stay untouched.
+- **Red dot on Updates**: if a background check hits a new site problem while you are on another page, a red dot appears on **Updates** in the sidebar. Opening **Updates** clears the dot. Repeating the same problem does not show the dot again, and the site line stays until a later check succeeds (even after a restart).
+
+You can also see the last recorded failure of each enabled site under its switch in **Settings > Sources**, and a full table of all sources in **Settings > Advanced > Diagnostics**. See [[Troubleshooting]] if a source keeps failing.
+
 ### What to do with an update
 
 Each game row has an arrow next to its main button (**More update actions**). It lists the other actions for that game, and **Open** and **Copy link** for the page of the site that has the new version, for example **Open LC thread** and **Copy LC thread link**. Paste a copied link into a private (incognito) browser window to read the page there.

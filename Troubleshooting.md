@@ -46,6 +46,11 @@ Update wLib. Extension 1.3.1 and later need wLib 1.2.0 or later. See [[Installin
 **An F95Zone challenge blocks update checks.**
 Keep the extension installed and sign in to F95Zone in that browser. The extension retries the request with your browser's sign-in.
 
+**A site keeps failing during update checks.**
+- Open **Updates** to see one line per failed site, why it failed, and **Check these games again**. See [When a source fails](Updates-and-Downloads#when-a-source-fails).
+- Open **Settings > Sources** to see the last recorded failure and its time directly under each enabled site's switch.
+- Open **Settings > Advanced > Diagnostics** to view the **Sources** table (whether each site is on, off, or in Local only mode, its last success, and any recorded failure) without sending test requests. **Copy report** includes this table with affected game counts only (no game titles or URLs).
+
 ## Games
 
 **A Windows game shows a black screen on Linux.**
