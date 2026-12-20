@@ -21,7 +21,17 @@ Each group has a **Help** link to its part of this page. Each option saves on it
 
 ## Executables
 
-A game can have more than one executable, for example a 32-bit and a 64-bit version. One executable is the default for **Play**. Set it in **Executable path** at the top of the **Launch** tab. To add another executable, click **+ Add launch target**.
+A game can have more than one executable, for example a 32-bit and a 64-bit version, or another installed version of the same game. One executable is the default for **Play**. Set it in **Executable path** at the top of the **Launch** tab. To add another executable, click **+ Add launch target**.
+
+### Version targets
+
+An additional launch target can also store a version number so one library entry can hold several versions on disk:
+
+- **Mark a target as a version**: in **Game Detail > Launch**, enter a **Version** when adding or editing a launch target. wLib detects its install folder and shows it before you save. Setting a version does not move or delete files.
+- **Unmark a version**: edit the target and click **Not a version**. This clears its version and install folder and turns it back into an ordinary target without touching any files.
+- **Library selector**: when a game has version targets, the launch selector lists the default target first (shown as `v<version> (default)` when unnamed), then version targets (newest version first, or newest added first when versions have no clear order), then a separator and any ordinary targets.
+- **Playtime and updates**: a version target launches with the game's launch settings, adds to total playtime, and records its own version in the play journal without changing the game's last played version. Version targets are never chosen as update destinations and are never started automatically if the default executable is missing.
+- **Backups and sync**: version targets are included in the launch targets section of JSON backups and stay local to each computer during [[Sync and Backup]].
 
 wLib detects these engines: Ren'Py, Unity, Unreal, Godot, RPG Maker (XP to MZ), Wolf RPG and native Linux games.
 
