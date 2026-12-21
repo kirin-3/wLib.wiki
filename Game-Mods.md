@@ -56,10 +56,12 @@ When two mods that are on give the same file, the mod **lower in the list** wins
 ## Edit and remove
 
 - Click the name or **Made for** of a mod to change it. It saves when you leave the field.
-- **Made for 0.5, game is 0.6** shows when the mod was made for a different game version.
+- **Made for 0.5, game is 0.6** shows when the mod was made for a different version than the game version shown on the tab. It is a note only and does not stop you from turning the mod on.
 - Click the trash icon to remove a mod. wLib deletes the mod's files and puts the game's own files back.
 
 ## When the game updates
+
+Before you confirm an update, the install window lists the mods that are on and whose **Made for** version differs from the new version. The list shows next to the choice to remove or keep the old version. It does not stop the update. To keep playing with those mods, choose **Keep as previous version** (see [[Updates and Downloads]]).
 
 When wLib installs an update of the game, it turns **all mods off** first. Then:
 
@@ -67,7 +69,7 @@ When wLib installs an update of the game, it turns **all mods off** first. Then:
 - The **Mods** tab shows a dot until you open it.
 - Each mod that was on shows **Turned off after the update to …**.
 - **Replaces N files that the update changed** shows when the update changed a game file that the mod replaces. Old versions of these files can break the game.
-- Click **Turn the same mods on** to turn on the mods that were on before. When a mod replaces changed files, wLib asks first.
+- Click **Turn the same mods on** to turn on the mods that were on before. When a mod replaces changed files or was made for another version, wLib asks first and names each mod with its reason.
 
 ## Install recipes
 
