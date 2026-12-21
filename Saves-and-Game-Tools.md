@@ -100,6 +100,6 @@ These actions are in the menu of the game window. You can also right-click an in
 
 For a game with multiple versions, **Move…** lists all the folders and keeps their names in the new location. If any name is taken, choose a different destination. **Uninstall…** removes all listed versions.
 
-To keep the default and remove just one older build, choose **Uninstall this version** beside its launch target or under **Other versions** in [[Storage]]. Check the folder, back up saves if offered and confirm. You have a few seconds to choose **Undo**. If folders overlap, wLib warns you and hides the separate uninstall action.
+To keep the default and remove just one older build, choose **Uninstall this version** beside its launch target or under **Other versions** in [[Storage]]. Check the folder, back up saves if offered and confirm. You have a few seconds to choose **Undo**. If folders overlap, wLib warns you and hides the separate uninstall action. A version folder inside the default folder is removed or moved together with the default when you uninstall or move the whole game.
 
 On Linux, wLib names the programs it finds using the game folder. Close a running game before moving or uninstalling it. If a file manager or terminal is using the folder, you can choose **Uninstall anyway** or **Move anyway**. After you close a program, select **Check again** to refresh the dialog.
