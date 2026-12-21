@@ -26,6 +26,15 @@ Choose **Keep all**, a preset, or **Custom…**. For a custom limit, enter a who
 
 When wLib installs an update, it moves your saves to the new version. When you uninstall a game, you can make a save backup first.
 
+### Automatic backup before a version switch
+
+When you launch a different version of a game than the one from its most recent play session (see [[Launching Games]]), wLib backs up the effective saves folder first if it has files. This protects shared saves outside the game folder when you switch between versions. When each version keeps its saves in its own folder, wLib backs up the saves of the version that you launch.
+
+- While the backup runs, the launch button shows **Backing up saves…**.
+- The **Save backups to keep per game** limit applies, and the new backup appears at the top of the **Backups** list.
+- If the backup fails, the game does not start. wLib shows the reason with **Launch anyway** and **Cancel**. In headless launches from [[Steam and Steam Deck]], wLib does not start the game, writes the error to the log, and sends a desktop notification. To start the game without a backup, launch it from wLib and select **Launch anyway**.
+- To turn this off, go to **Settings > Library > Back up saves before a version switch**. It is on by default and syncs with your general settings.
+
 ## Ren'Py
 
 - **Developer console**: turns the Ren'Py console on or off. **Also enable developer mode** adds a small script to the `game` folder. Developer mode changes how some games behave.
