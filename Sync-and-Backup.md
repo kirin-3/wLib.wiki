@@ -76,7 +76,7 @@ An **Owned** game installed on one computer appears as **Owned** and **Not insta
 
 The following items stay on each computer.
 
-- executable paths, additional launch targets and launch options, including launch commands and the EasyRPG Player choice (they stay on each computer)
+- executable paths, additional launch targets and launch options, including launch commands, the EasyRPG Player choice and **Previous versions to keep per game** (they stay on each computer; **Back up saves before a version switch** syncs with general settings)
 - version history events in the **Journal** tab (install, keep, add, make default and remove dates belong to this computer; play sessions still sync)
 - install recipes
 - the one-time legacy ownership review state (each upgraded computer tracks its own review dismissal locally)
@@ -98,7 +98,7 @@ Backups and sync carry your field orders, the sites each game follows per field,
 
 ### Older wLib versions
 
-Older versions ignore fields they don't recognize, such as publisher, release date, translation status, personal development status, screenshot links and personal bookmarks. Versions without ownership support show games without an executable as wishlist entries.
+Older versions ignore fields they don't recognize, such as publisher, release date, translation status, personal development status, screenshot links and personal bookmarks. Versions without ownership support show games without an executable as wishlist entries. Older versions show version targets as ordinary launch targets and launch them normally; an update or uninstall in an older version may leave an extra version folder on disk without a record, and this version still reads what is left when you reopen the library (see [[Game Versions]]).
 
 If an older version writes a file without these fields, importing or syncing that file preserves existing values on an up-to-date computer. A new computer can receive the missing details after an up-to-date computer syncs them again.
 

@@ -8,6 +8,7 @@
 **Guides**
 - [[Discover]]
 - [[Updates and Downloads]]
+- [[Game Versions]]
 - [[What's new]]
 - [[Launching Games]]
 - [[Saves and Game Tools]]
