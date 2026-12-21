@@ -298,7 +298,7 @@ The **Sources** section on the **Overview** tab gives a short summary first. It 
 - To open a bookmark in your browser, select it on **Overview** or in **Info > Links**. Edit or remove it in **Info > Links**. wLib never visits bookmarks automatically or uses them to match games. Backups and sync include the entire address, so avoid saving signed download links.
 - Open **Info** and click the lock next to a field to keep its current value, even if it’s blank or matches a source. You can still edit it yourself. Locking **Screenshots** keeps the gallery you see, even when the catalog changes. **Overview** also has locks for screenshots, tags and the site rating.
 - Turn on **Lock all metadata** to protect the whole game from automatic changes. Turn it off to return to your individual locks. Update checks, version tracking and play history keep working.
-- **Where fields come from** (on **Info**, above **Links**) shows one line per field: where its value comes from and why. Choose **Compare** to see the value of each site, with how and when wLib read it. Then:
+- **Where fields come from** (on **Info**, above **Links**) shows one line per field: where its value comes from and why. Choose **Compare** to see the value of each site, with how and when wLib read it. For the cover, Compare also shows a small image of each site's cover. Then:
   - **Follow** makes this field use that site for this game only, for example the Steam title with the F95Zone overview. The field shows that site's value at once, and later changes on that site come through.
   - **Copy** keeps that site's text as your own value. It stays even when the site changes its text later, and even when it is the same text as the site. Site ratings cannot be copied.
   - **Undo** restores only the field you changed. If you edited it again, wLib keeps your newer edit.
@@ -344,7 +344,7 @@ Selecting a source again brings its tags back. The switch in Settings still appl
 
 **Overview** shows screenshots from forum threads and saved images. With optional catalog data, you can also see screenshots from Steam, VNDB, itch.io and DLsite. Your own links from **Info > Screenshot URLs** appear first.
 
-Choose how to build a game’s gallery under **Info > Where screenshots come from**.
+Choose how to build a game’s gallery under **Info > Where screenshots come from**. Each site shows up to four of its screenshots, so you can compare them before you switch. Click one to see it large. **Show only these** uses only that site’s screenshots. LewdCorner screenshots have no preview, and **Local only** hides all previews.
 
 - **Automatic** uses the first available gallery in this order — F95Zone, LewdCorner, saved screenshots, then store galleries.
 - **One source** uses the site you pick. If it has no images, wLib falls back to forum or saved screenshots.
