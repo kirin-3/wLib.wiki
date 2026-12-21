@@ -4,6 +4,8 @@ Open an installed game and go to the **Mods** tab. Here you add mods, patches an
 
 ![The Mods tab with three mods](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/mods.png)
 
+If you have several versions installed, choose **Version** on the **Mods** tab before adding a mod or applying a recipe. Each version has its own list. The tab starts on the default version each time you open the game window.
+
 ## Add a mod
 
 1. Click **Add mod from file** (a `.zip`, `.7z`, `.rar` or other archive) or **Add mod from folder**.
