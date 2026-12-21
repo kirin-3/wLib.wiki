@@ -283,7 +283,7 @@ When you choose **Update this game**, wLib moves your saves to the new version a
 To keep two builds of the same game, open the game and choose **Launch → Install another version…**. Pick the archive. You can also choose **Install update** on a finished download or **Install from file** in Updates, then switch from **Update this game** to **Add as another version**.
 
 1. Check **Version** and enter a **Version name**. The name starts as the version number with a `v` prefix. You can change it to something like `Japanese` or `Supporter`.
-2. Check **Installs to**. If the game already uses the folder `1.0`, for example, wLib suggests `1.0 (Japanese)`, then `1.0 (Japanese) 2` if that folder also exists.
+2. Check **Installs to**. If the game already uses the folder `1.0`, or that folder already exists, wLib suggests `1.0 (Japanese)`, then `1.0 (Japanese) 2` if that folder also exists.
 3. Choose **Install version**. The new build gets its own folder. Your default version and update tracking stay the same. wLib leaves your saves and mods in place. Builds may still share saves stored outside the game folder.
 
 Choose **Make default** in the notification to switch now, or select the build later under **Launch** in [[Launching Games]]. The limit for previous versions does not apply to builds you add this way.
