@@ -264,7 +264,7 @@ With **Local only** on (see [Use only local data](Getting-Started#use-only-local
 
 ## Install from an archive
 
-You can install a new game or an update from an archive that you downloaded yourself.
+You can use an archive to install a new game, update a game, or add another version alongside it.
 
 - New game: click the arrow next to **Add game** on the **Library** page, then choose **Install from archive**, or click **Install from archive** in the **Add game** window.
 - Update: open the game and choose **Install update** next to **Play** (or in the arrow menu next to **Download update**).
@@ -276,7 +276,17 @@ Supported formats:
 
 `.7z` and `.rar` need extra software. See [Optional software](Installing#optional-software).
 
-wLib moves your saves to the new version and removes the old version by default, or keeps it as a previous version if you choose. It also finds matching archives in your **Browser downloads folder**.
+When you choose **Update this game**, wLib moves your saves to the new version and removes the old version by default, or keeps it as a previous version if you choose. It also finds matching archives in your **Browser downloads folder**.
+
+### Install another version
+
+To keep two builds of the same game, open the game and choose **Launch → Install another version…**. Pick the archive. You can also choose **Install update** on a finished download or **Install from file** in Updates, then switch from **Update this game** to **Add as another version**.
+
+1. Check **Version** and enter a **Version name**. The name starts as the version number with a `v` prefix. You can change it to something like `Japanese` or `Supporter`.
+2. Check **Installs to**. If the game already uses the folder `1.0`, for example, wLib suggests `1.0 (Japanese)`, then `1.0 (Japanese) 2` if that folder also exists.
+3. Choose **Install version**. The new build gets its own folder. Your default version and update tracking stay the same. wLib leaves your saves and mods in place. Builds may still share saves stored outside the game folder.
+
+Choose **Make default** in the notification to switch now, or select the build later under **Launch** in [[Launching Games]]. The limit for previous versions does not apply to builds you add this way.
 
 ### Keep previous versions
 
