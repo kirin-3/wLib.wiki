@@ -33,6 +33,8 @@ To open the guide again later, go to **Settings > Advanced** and click **Show se
 
 **Settings > Advanced** also has **Graphics rendering**: **Automatic** (the GPU, the default) or **Software** (slower, but works without a working graphics driver). A change applies after you restart wLib. If wLib crashes in the GPU, it switches to **Software** by itself; see [[Troubleshooting]].
 
+Under **Settings > Advanced**, **Open links in** lets you pick which installed browser opens game threads and external links on this computer without changing your system default browser (Linux and Windows). **Open in a private window** opens game threads and web pages in a private window when wLib knows how for the chosen browser (or for the system default). Download links and account links (sync sign-in and file-host account pages) always open in a normal window. If the chosen browser is uninstalled or does not support private windows, wLib shows an error and does not open the link in another browser or a normal window. Both settings stay on this computer and are never synced or backed up.
+
 ## The main pages
 
 The sidebar has these pages:

@@ -191,7 +191,7 @@ A DLsite purchase has no version number. For a first download without a tracked 
 2. Choose a mirror and click **Open in browser**. The picker closes and a row appears under **In your browser** on the **Downloads** page.
 3. Press **Continue** if F95Zone shows its download page. Download the archive in your browser and return to wLib. If the archive is in your **Browser downloads folder** and matches the game, the row moves to **Ready to install**. Click **Install game** to open the dialog with the file, version and any password from the thread.
 
-When the extension opens the window for a browser download, it closes the window once wLib finds the archive or after 30 minutes. If the extension cannot open it, wLib uses your default browser.
+When a connected [[Browser Extension]] supports it (extension 1.3.4 and later for all mirrors, or older extensions for F95Zone `/dl/` links), wLib opens the mirror in a focused window in the extension's browser and closes that window once wLib finds the archive or after 30 minutes. Without such an extension, or if the extension cannot open the window, wLib opens the mirror in the browser you chose in **Settings > Advanced > Open links in** (or your system default), always in a normal window even when **Open in a private window** is on.
 
 If wLib needs to confirm a file, the row moves to **Needs you** and asks whether the file is for your game. Choose **Use this file** or **Not this one**. If you saved it elsewhere or turned off detection, use **Choose file…** to select it.
 
