@@ -77,6 +77,7 @@ An **Owned** game installed on one computer appears as **Owned** and **Not insta
 The following items stay on each computer.
 
 - executable paths, additional launch targets and launch options, including launch commands and the EasyRPG Player choice (they stay on each computer)
+- version history events in the **Journal** tab (install, keep, add, make default and remove dates belong to this computer; play sessions still sync)
 - install recipes
 - the one-time legacy ownership review state (each upgraded computer tracks its own review dismissal locally)
 - save backups, local cover files, cached covers and attached files

@@ -242,7 +242,7 @@ Click a game to open its window. It has these tabs:
 | Tab | What it has |
 |---|---|
 | **Overview** | Rating, playtime, the game description (**About this game**, four lines until **Show more**), sources, screenshots, status and the Play button. |
-| **Journal** | Playtime and your play sessions for each version. |
+| **Journal** | Playtime, play sessions, and this computer's version history (when each version was installed, kept, added, made default, or removed) grouped by version, with **Default**, **On disk**, and **Not played** marks. |
 | **Launch** | What starts: executable and launch targets, command-line arguments, and **Integrations** (Steam, custom tools, launch commands). See [[Launching Games]]. |
 | **Compatibility** | How it runs: runtime mode, Wine / Proton runner and prefix, sandbox, **No internet**, and **Advanced** options. See [[Launching Games]]. |
 | **Info** | Game details: title, developer, overview, original title, aliases, languages, engine and cover. **Links** at the end holds the F95Zone and LewdCorner thread URLs, other site pages, personal bookmarks and developer links. |

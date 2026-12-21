@@ -304,6 +304,10 @@ On Windows, and on Linux drives that reject Windows-unsafe names (such as exFAT 
 
 ![The Install update window](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/install-archive.png)
 
+### Version history
+
+The game's **Journal** tab shows when each version was installed, kept, added, made the default, or removed on this computer. Each version group shows **Default** for the version that runs when you select Play, and **On disk** for other versions that are still installed. A version that you installed but never started shows **Not played**. This history starts when you update wLib, and it stays on this computer: backups and sync do not include it.
+
 ### Password-protected archives
 
 wLib reads the password from the first post of the thread. It shows the password with a **Copy** button and uses it for the install.
