@@ -5,11 +5,11 @@ wLib checks your games for new versions. It can then download the new version an
 ## Check for updates
 
 1. Go to **Updates**.
-2. Click **Check All Games**.
+2. Click **Check all games**.
 
 ![The Updates page](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/updates.png)
 
-*1: Check All Games. 2: Settings. 3: the buttons for the selected games (they show when you select a game). 4: Download update for one game.*
+*1: Check all games. 2: Update settings. 3: the buttons for the selected games (they show when you select a game). 4: Download update for one game.*
 
 wLib checks F95Zone and any LewdCorner thread the game uses. If two sites give a version, wLib picks the higher one. When the versions cannot be ordered, the newer post wins. wLib also reads Ryuugames for games that use a Ryuugames link and no thread. This works with the catalog on or off. If Ryuugames cannot be reached, wLib uses the catalog version when the catalog is on.
 
@@ -256,7 +256,7 @@ Go to **Settings > Downloads > Torrents**.
 
 ## The Downloads page
 
-**Downloads** shows file-host downloads, torrents, and browser download rows in one queue. Browser rows wait for the archive without using a download slot.
+**Downloads** shows file-host downloads, torrents, and browser download rows in one queue. Each row shows the cover of its game, or the initials of its title when it has no cover. Browser rows wait for the archive without using a download slot.
 
 - Change the order, or start a download now.
 - **Pause all** and **Resume all**.
