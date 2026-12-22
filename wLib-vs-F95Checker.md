@@ -98,7 +98,7 @@ Checked on 2026-12-12 for wLib 1.2.0 and F95Checker 11.2.2 (beta, last app commi
 | Feature | wLib | F95Checker |
 |---|---|---|
 | Library update check | ✅ | ✅ through the cache server; on a schedule in background mode |
-| Skip / pin a version | ✅ skip | ⚠️ "Archived" mutes all updates of a game |
+| Skip / pin a version | ✅ skip one version or use **Stop checking for updates** without changing play status | ⚠️ "Archived" mutes all updates of a game |
 | Install updates | ✅ one click downloads the update and installs it over the old version; saves move to it. You start it | ❌ |
 | Desktop notifications | ✅ (Linux) | ✅ Windows, Linux, macOS |
 | In-app downloads | ✅ via extension: MEGA, Pixeldrain, Gofile, Buzzheavier, Mediafire, Mixdrop +4; F95 and LewdCorner links | ⚠️ F95Zone Donor DDL only (needs an F95 donor account). Other links open in the browser |

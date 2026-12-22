@@ -134,7 +134,7 @@ The button label depends on whether the game is installed and whether an update 
 - **Download update** (green): for an installed game when a newer version is known. The line under the buttons shows your version and the new version, for example `0.4 → 0.5`, and **Saves are kept**. It opens the same window as **Download update** in the Library.
 - **Download again**: for an installed game with no known update. The line under the buttons shows **Up to date** and your version, or **Installed** and your version when wLib cannot tell if a newer version exists. Use it to get another build, for example for another platform.
 
-wLib uses the update check from your library first. A skipped version, or a game with the **Archived** play status, shows no update, the same as in the Library. When the catalog has a clearly newer version than the one you installed, wLib shows the update also before your library checks the game.
+wLib uses the update check from your library first. A skipped version, an **Archived** game or a game with **Update checks off**, shows no update, the same as in the Library. When the catalog has a clearly newer version than the one you installed, wLib shows the update also before your library checks the game.
 
 For a game that is not in your library, the text under the buttons says **Adds the game to your library once the download starts.** wLib adds the game to your wishlist and opens the download window. Choose a build and click **Download**. See [[Updates and Downloads]] for the download window. If you close the download window and start no download, wLib removes the game from your library again.
 

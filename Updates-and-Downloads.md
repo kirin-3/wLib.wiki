@@ -21,6 +21,16 @@ After a check, each game with a new version shows a green **Update** tag with th
 
 Use **Check for updates** in the **⋯** (**More actions**) menu of the game window or **Re-check** in Updates to check one game. In the game window, the result shows under the title. This also works for a Ryuugames-only game. The Updates menu opens or copies the page that supplied the version. Automatic checks skip games marked **Archived**.
 
+### Stop checking one game
+
+Right-click a game in the Library or open **More actions** in its window and choose **Stop checking for updates**. For several games, select them and use **Updates**. You can undo the change. Your play status and skipped version stay the same.
+
+Automatic checks, **Check all games** and checks after sync or import leave these games out. You can still check one game or a selection to see the latest version. Update badges, Downloads folder offers and alerts about completion or abandonment stay hidden. The catalog still fills in details.
+
+Use the **Update checks off** quick filter to find these games. Choose **Resume update checks** in the game window to see known updates immediately, unless the game is **Archived** or you skipped that version. Archived games also get no Downloads folder offers.
+
+Backups and sync keep this choice. An older wLib on a synced computer still checks the game and may show more games in a smart collection that uses this filter.
+
 ### Choose where updates and status come from
 
 By default wLib uses the rules above. You can choose a different site for the version and for the development status (**Completed**, **On hold**, **Abandoned**). For example, follow the LewdCorner thread for updates and VNDB for the status.

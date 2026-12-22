@@ -211,6 +211,7 @@ Press **Ctrl+F** to search titles, aliases, developers, tags or engines. Press *
 
 Click **Filters** to show the filter pane. In a window narrower than about 1080 pixels, the filters open as a panel over your games. Press **Esc** or click outside the panel to close it.
 
+- To keep a game’s play status and hide all its updates, right-click it and choose **Stop checking for updates**. Use the **Update checks off** quick filter to find it again. See [[Updates and Downloads]].
 - Under **Quick filters**, the number beside **Updates available** shows how many games have an update. **New since finished** compares the current version with the one you finished. **Unplayed update** finds games whose installed version differs from the one you last played.
 - **Ownership** (**Owned**, **Wishlist**, **Unknown**) and **Install state** (**Installed**, **Not installed**) are separate filter sections, with **Ownership** first. You can combine them freely, for example **Owned** and **Not installed** to find games you own that are not on this computer yet. Saved filter presets and smart collections from older wLib versions convert their old Wishlist install filter into the **Wishlist** ownership filter automatically.
 - Every filter value is a button. Click it to show only games that match. Click it again to remove it.
