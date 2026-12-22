@@ -37,6 +37,10 @@ When you launch a different version of a game than the one from its most recent 
 - If the backup fails, the game does not start. wLib shows the reason with **Launch anyway** and **Cancel**. In headless launches from [[Steam and Steam Deck]], wLib does not start the game, writes the error to the log, and sends a desktop notification. To start the game without a backup, launch it from wLib and select **Launch anyway**.
 - To turn this off, go to **Settings > Library > Back up saves before a version switch**. It is on by default and syncs with your general settings.
 
+## SugarCube 2
+
+Press **F10** in the built-in HTML player to edit live story variables. Go to another passage before saving. See [[Edit SugarCube variables|Launching Games#edit-sugarcube-variables]].
+
 ## Ren'Py
 
 - **Developer console**: turns the Ren'Py console on or off. **Also enable developer mode** adds a small script to the `game` folder. Developer mode changes how some games behave.

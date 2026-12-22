@@ -224,6 +224,14 @@ wLib plays HTML and Flash (`.swf`) games in its own player window. Flash runs th
 - **F12** opens DevTools. If a game uses F12, turn off **Web player DevTools (F12)** in **Settings > Advanced**.
 - The player cannot play some videos (H.264, H.265, AAC). wLib warns you and can convert the videos with `ffmpeg`.
 
+### Edit SugarCube variables
+
+In a SugarCube 2 HTML game, press **F10** or right-click and choose **Edit variables** once the game has started. Search for a name, a path like `$player.money`, or a value. Expand an object or array to see its entries. Double-click a value to edit a number, single line of text or True/False flag. Press **Enter** to confirm or **Escape** to cancel.
+
+**Go to another passage before saving.** The edit changes the running game immediately, but the current passage stays on screen as it was. Saving or reloading too soon can lose your change. The game can also set the value again.
+
+Press **F10** again to hide the list. This works with DevTools turned off. Flash games and other story formats keep their usual controls.
+
 ## Custom tools
 
 Add your own tools in **Settings > Running games > Custom tools**. You can then open them from the menu of a running game. To show or hide a tool for one game, use **Custom tools** in **Launch > Integrations** of that game.
