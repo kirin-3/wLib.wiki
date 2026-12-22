@@ -6,12 +6,27 @@ If you do not use multiple versions, every screen, dialog and update works the s
 
 ## Keep the previous version on update
 
-When you update a game's default executable into a new folder, the **Install update** window offers:
+When you update a game's default executable into a new folder, the **Install update** window offers three choices:
 
-- **Remove old version** (selected by default): removes the old folder after the update, as before.
-- **Keep as previous version**: leaves the old folder on disk and adds it as a launchable version target (for example `v0.8`, or `Previous version` if the version was blank). Mods that were on in the old folder are on there again after the update succeeds. The new version starts with mods off.
+- **Remove old version** (preselected by default): removes the old folder after the update, as before.
+- **Keep until I've tried the new version**: keeps the old folder as a launchable previous version and remembers to ask later whether the new version works.
+- **Keep as previous version**: leaves the old folder on disk as a launchable version target (for example `v0.8`, or `Previous version` if the version was blank), without opening the trial question. Mods that were on in the old folder are on there again after the update succeeds. The new version starts with mods off.
 
-In **Settings > Library**, **Previous versions to keep per game** defaults to `1` (**Keep all** or `1`–`99`). This limit applies only to versions kept by updates and stays on this computer. When keeping a new previous version goes over the limit, wLib names the oldest kept folder that will be removed before you confirm. Versions you installed or marked on purpose are never removed by the limit. See [[Updates and Downloads]].
+In **Settings > Library**:
+
+- **Old version after an update** chooses which option is preselected (**Remove it**, **Keep it until I've tried the new version**, or **Keep it as a previous version**). You can still pick another choice for any individual update. This setting stays on this computer.
+- **Previous versions to keep per game** defaults to `1` (**Keep all** or `1`–`99`). This limit applies only to versions kept by updates and stays on this computer. When keeping a new previous version goes over the limit, wLib names the oldest kept folder that will be removed before you confirm. If that folder is the version an open trial question refers to, the window warns that the installed version is not confirmed yet and notes that **Remove old version** keeps the older version instead. Versions you installed or marked on purpose are never removed by the limit. See [[Updates and Downloads]].
+
+## Try an update before removing the old version
+
+When you choose **Keep until I've tried the new version**:
+
+- **Answer any time in Game Detail**: the top of the **Overview** tab shows the question right after the update finishes (even if the new version crashes at start) with three answers:
+  - **Remove \<old version\>…**: opens the normal Uninstall window for the kept version (with save backup, safety checks, and Undo).
+  - **Go back to \<old version\>**: makes the kept version the default again (with Undo). When the version you left is the game's latest version, is not skipped yet, and update checks are on, the confirmation message also offers **Skip v\<version\>**. Saves created inside the new version's folder stay in that folder and do not move back.
+  - **Keep both**: closes the question and leaves the old version as a normal kept version.
+- **One reminder after five minutes**: once you have played the new version for five minutes on this computer (across one or more sessions), wLib shows a notification when the game closes with an **Open game** button. Play time on the kept version does not count, and wLib never deletes the old version automatically.
+- **Later updates**: if another update arrives before you answer and you remove or replace the untested version, the question follows the newest version (counting play time from zero). If you keep the untested version as well, the older question closes.
 
 ## Install another version side by side
 
@@ -57,7 +72,7 @@ The **Journal** tab groups play sessions and this computer's version history (**
 
 ## Backups, sync and older wLib versions
 
-- **JSON backups**: version targets travel in the launch targets section; **Back up saves before a version switch** travels in general settings. **Previous versions to keep per game** and Journal version events stay on this computer.
+- **JSON backups**: version targets travel in the launch targets section; **Back up saves before a version switch** travels in general settings. **Old version after an update**, **Previous versions to keep per game**, open update-trial questions, and Journal version events stay on this computer. Importing a backup on the same computer preserves open trial questions whose executables match.
 - **Library sync**: launch targets stay local to each computer. Because a game's installed version syncs, rolling back with **Make default** on one computer updates the installed version shown on your other synced computers.
 - **Older wLib versions**: an older wLib opens the database or imports a backup normally and treats version targets as ordinary launch targets. When this version opens the database again, it keeps the version data of every target the older release did not delete. If an older wLib updates or uninstalls the game, it may leave an extra version folder on disk without a record; this version still reads what is left.
 
