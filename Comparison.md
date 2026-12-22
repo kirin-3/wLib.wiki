@@ -12,7 +12,7 @@ How wLib compares with other game managers for F95Zone and LewdCorner games. Eac
 
 ## Overview
 
-Checked on 2026-12-22 for F95zone Library 1.11.20, on 2026-12-12 for wLib 1.2.0, LewdCorner Launcher 1.2.0, XLibrary 3.21.2 and F95Checker 11.2.2 (beta), and on 2026-11-23 for Atlas 0.9.15 (nightly) and f69 0.15.24.
+Checked on 2026-12-23 for wLib 2.0.0, LewdCorner Launcher 1.3.2, F95zone Library 1.11.20, XLibrary 3.25.2 and Atlas 0.9.18 (nightly), on 2026-12-12 for F95Checker 11.2.2 (beta), and on 2026-11-23 for f69 0.15.24.
 
 | | wLib | XLibrary | Atlas | f69 | F95Checker | F95zone Library | LewdCorner Launcher |
 |---|---|---|---|---|---|---|---|
@@ -22,8 +22,8 @@ Checked on 2026-12-22 for F95zone Library 1.11.20, on 2026-12-12 for wLib 1.2.0,
 | Platforms | Linux, Windows | Windows, Linux, macOS | Windows, Linux | Linux, Windows | Windows, Linux, macOS | Windows, Linux | Windows, Linux, macOS, Android |
 | In-app update downloads | Yes | Yes | Yes | Yes | F95 Donor DDL only | No (installs a file you downloaded) | Yes (a few each day for free members) |
 | Torrents (RPDL) | Yes | Yes | No | Yes | Opens in your torrent client | No | No |
-| Proton / umu-launcher | Yes | Yes | Manual | No | Manual | Yes | Manual |
-| Sandbox and per-game internet block | Yes | Yes (sandbox Windows only) | No | Sandbox only | No | Partial (sandbox Windows only, internet block Linux only) | Yes |
+| Proton / umu-launcher | Yes | Yes | Partial (nightly only, you install both) | No | Manual | Yes | Manual |
+| Sandbox and per-game internet block | Yes | Yes (sandbox Windows only) | No | Sandbox only | No | Partial (sandbox Windows only, internet block Linux only) | Yes (sandbox Windows only) |
 | Controller / Steam Deck UI | Yes | Yes | No | No | No | Yes | No |
 | Add games to Steam | Yes (Linux) | Yes | No | No | No | Yes | No |
 | Ren'Py and RPG Maker tools | Yes | No | No | Yes | No | Yes | Yes |
@@ -37,6 +37,6 @@ Checked on 2026-12-22 for F95zone Library 1.11.20, on 2026-12-12 for wLib 1.2.0,
 | Machine translation | No | Yes | No | No | No | No | Partial (Unity games) |
 | Import from other apps | 8 apps | 4 apps | 2 apps | 2 apps | None | 5 apps (+ CSV) | None |
 
-\* Tested on 2026-12-14 and 2026-12-15 on Linux (KDE Plasma 6.8, Wayland) with empty libraries, using XLibrary 3.21.2, Atlas 0.9.15, f69 0.14.1, F95Checker 11.2.1, F95zone Library 1.9.17, LewdCorner Launcher 1.2.0, and wLib 1.3.0. The number is the median memory that the app and all its processes made for themselves over 4 minutes. [[Performance Comparison]] gives PSS and CPU numbers and the full test method.
+\* Tested on 2026-12-14 and 2026-12-15 on Linux (KDE Plasma 6.8, Wayland) with empty libraries, using XLibrary 3.21.2, Atlas 0.9.15, f69 0.14.1, F95Checker 11.2.1, F95zone Library 1.9.17, LewdCorner Launcher 1.2.0, and wLib 1.3.0. The number is the median memory that the app and all its processes made for themselves over 4 minutes. [[Performance Comparison]] gives PSS and CPU numbers and the full test method. wLib 2.0.0, LewdCorner Launcher 1.3.2, F95zone Library 1.11.20, XLibrary 3.25.2 and Atlas 0.9.18 were not measured.
 
 If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).

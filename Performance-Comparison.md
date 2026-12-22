@@ -30,6 +30,7 @@ Tested on 2026-12-14 and 2026-12-15 on Linux, with the same method for every app
 ## Notes
 
 - Each app started with a new, empty profile. Work that an app does only at its first start (for example a catalog download) can be part of the numbers.
+- wLib 2.0.0, LewdCorner Launcher 1.3.2, F95zone Library 1.11.20, XLibrary 3.25.2 and Atlas 0.9.18 were not measured. The numbers are from the older versions in the table.
 - The f69 that was tested (0.14.1) is older than the f69 on the [[wLib vs f69]] page (0.15.24). The F95Checker that was tested (11.2.1) is older than the one on the [[wLib vs F95Checker]] page (11.2.2 beta).
 - wLib ran from its native Linux package (`wlib-bin`). f69 and F95Checker ran from their release archives. XLibrary, Atlas, F95zone Library and LewdCorner Launcher ran as AppImages. An AppImage adds a small helper process of a few MiB.
 - These numbers are from Linux. Numbers on Windows can be different.

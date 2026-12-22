@@ -2,7 +2,7 @@
 
 XLibrary is a closed-source Electron app for Windows, Linux and macOS. It shows ads for CharTale, a paid AI roleplay service from the XLibrary developer: CharTale has its own page in the sidebar and in **Settings**.
 
-Checked on 2026-12-12 for wLib 1.2.0 and XLibrary 3.21.2. If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).
+Checked on 2026-12-23 for wLib 2.0.0 and XLibrary 3.25.2. If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).
 
 ✅ supported · ⚠️ partial or limited · ❌ not found
 
@@ -11,15 +11,16 @@ Checked on 2026-12-12 for wLib 1.2.0 and XLibrary 3.21.2. If something here is o
 **XLibrary has, wLib does not:**
 
 - Community reviews and similar-game picks in the game catalog (Showcase)
-- A Home page with shelves you arrange: continue playing, updates, play stats, catalog picks for you
+- A Home page with widgets you arrange and resize: last game, updates, downloads, play stats, shelves, catalog picks for you
+- Save backups after you exit a game, which can also go to Google Drive
 - More game sites (about 20), for example GOG, Getchu, Kagura Games and JAST Store
 - A Steam page: install, update and start the games of your Steam account
-- Machine translation of Ren'Py, RPG Maker, Twine and Unity games, and translations that other players share. Reviews and game descriptions can be translated too
+- Machine translation of Ren'Py, RPG Maker, Twine and Unity games, and translations that other players share. Reviews and game descriptions can be translated too, also for free with no key (Google, Yandex)
 - xdelta patches and patch programs, with one-click undo
 - Game locale for Chinese and Korean games, not only Japanese
 - Install game updates with no click, and restore your saves when you roll back to an older version
 - Game parts (seasons, books, patched builds), each with its own versions
-- About 20 file hosts, itch.io purchases and a JDownloader hand-off
+- More file hosts: Mediafire and Google Drive in the app, about 17 others in an app window, itch.io purchases and a JDownloader hand-off
 - Quick hide: one shortcut hides the app and the running game. Also a PIN lock, hidden games and blurred 18+ covers
 - Plugins and a plugin catalog
 - A local MCP server, so that AI agents can read and change your library
@@ -35,11 +36,11 @@ Checked on 2026-12-12 for wLib 1.2.0 and XLibrary 3.21.2. If something here is o
 - Save editors for RPG Maker MV/MZ and XP/VX/VX Ace, and an MV/MZ plugin manager
 - Ren'Py `.rpa` extract and RPG Maker decryption
 - Winecfg, Winetricks, GameMode, MangoHud and gamescope
-- Collections, custom play statuses, tag colors, and a wishlist that alerts you when a game is completed
+- Custom play statuses, tag colors, and a wishlist that alerts you when a game is completed
 - Sync to a folder or Dropbox, not only Google Drive
 - A bubblewrap sandbox on Linux (the XLibrary sandbox is Sandboxie, on Windows only)
 - Windows RPG Maker XP to MZ games run natively on Linux (RPGM runner, mkxp-z)
-- BepInEx installer, a Unity decensor helper and Cheat Engine (Lunar Engine)
+- BepInEx installer for your own mods (XLibrary adds BepInEx only for its translations), a Unity decensor helper and Cheat Engine (Lunar Engine)
 - Install recipes: share a game's mod setup and apply it in one step
 - Import from more apps (8 against 4)
 
@@ -64,24 +65,24 @@ Checked on 2026-12-12 for wLib 1.2.0 and XLibrary 3.21.2. If something here is o
 | Feature | wLib | XLibrary |
 |---|---|---|
 | Library views | Grid, list, compact, banner | Grid, list; group by update date or play status |
-| Collections | ✅ | ⚠️ custom tags only |
-| Smart collections | ✅ | ✅ presets |
-| Wishlist | ✅ (alerts when completed) | ❌ (favorites only) |
-| Personal ratings | ✅ per category: graphics, story, fappability, gameplay | ✅ story, graphics, gameplay, fappability + community reviews |
+| Collections | ✅ | ✅ each collection is a custom tag; drag games onto it |
+| Smart collections | ✅ | ✅ presets, also as shelves on Home |
+| Wishlist | ✅ (alerts when completed); owned and installed are tracked separately | ❌ (favorites only) |
+| Personal ratings | ✅ per category: graphics, story, fappability, gameplay | ✅ overall, story, graphics, gameplay, fappability (+ filter by your rating) + community reviews |
 | Tag colors | ✅ | ❌ |
 | Custom play statuses | ✅ | ❌ (7 fixed statuses) |
-| Notes | ✅ Markdown, PDF/TXT/MD attachments, links | ✅ |
+| Notes | ✅ Markdown, PDF/TXT/MD attachments, links; personal bookmarks | ✅ |
 | Playtime tracking | ✅ | ✅ |
-| Per-version play journal | ✅ | ✅ |
+| Per-version play journal | ✅ (+ when each version was installed, kept or removed) | ✅ |
 | Multiple executables per game | ✅ | ✅ |
 | Game parts (seasons, books) | ⚠️ series: the games of one series in order, each its own game | ✅ each part has its own versions |
-| Bulk folder import | ✅ | ✅ (with undo) |
-| Thread screenshots | ✅ | ✅ (+ custom screenshots) |
-| Browse full catalog (not just library) | ✅ Discover: search, filters (site, status, F95 rating, engine, tags), sort; one card per game across sites | ✅ Showcase, similar games, community reviews |
-| Search by other-language title or typo | ❌ | ✅ local semantic search |
+| Bulk folder import | ✅ (+ matches the games with the catalog, offline) | ✅ (with undo) |
+| Thread screenshots | ✅ (+ your own screenshot links; optional screenshots from Steam, DLsite, VNDB and itch.io) | ✅ (+ custom screenshots) |
+| Browse full catalog (not just library) | ✅ Discover: search, filters (site, status, F95 rating, engine, tags), sort, hide games you have; one card per game across sites | ✅ Showcase, similar games, community reviews |
+| Search by other-language title or typo | ⚠️ finds original titles and other names; no typo search | ✅ local semantic search |
 | Hide games | ⚠️ tag filters | ✅ hidden games, "Always hidden" tags |
 | Quick hide and PIN lock | ❌ | ✅ one shortcut hides the app and the game; PIN lock; blurred 18+ covers |
-| Home page | ❌ (the Library opens) | ✅ shelves you arrange: Continue, Favorites, Updates are out, play stats, catalog shelves and picks by the tags of your favorite games |
+| Home page | ❌ (the Library opens) | ✅ widgets you arrange and resize: last game, updates, downloads, play stats, shelves with your own filters and sorting, and catalog picks by the tags of your favorite games |
 | Gamepad / Steam Deck UI | ✅ controller navigation, TV mode | ✅ controller mode, Deck mode, button glyphs, haptics |
 | Themes | Light, dark, system; accent color; 80–150% scale | Light, dark, system; accent color (presets or any color), tinted background |
 
@@ -94,7 +95,7 @@ Checked on 2026-12-12 for wLib 1.2.0 and XLibrary 3.21.2. If something here is o
 | DLsite / VNDB | ✅ (+ Ryuugames); sign in to DLsite to import your purchases and download the works you own | ✅ (+ Ryuugames) |
 | Other game sites | ⚠️ Steam, itch.io, Anime-Sharing | ✅ Steam, GOG, itch.io, Getchu, Anime-Sharing, Kimochi Gaming, Kagura Games, JAST Store and more |
 | Steam / GOG / itch library | ❌ (Steam and itch.io game data, not the games of your account) | ✅ Steam page (install, update, start); add installed Steam games; Playnite import brings Steam/GOG links |
-| Shared metadata catalog | ✅ catalog.db | ✅ catalog packages |
+| Shared metadata catalog | ✅ catalog.db, from 8 sites; choose which site each detail comes from, and lock details you want to keep | ✅ catalog packages |
 | Translated game titles | ❌ | ✅ |
 | In-app F95 login | ❌ (uses extension's session) | ⚠️ via plugins |
 | Import F95 bookmarks | ✅ Watched and Bookmarked, through the extension | ✅ Watched and Bookmarked, through the extension |
@@ -103,16 +104,16 @@ Checked on 2026-12-12 for wLib 1.2.0 and XLibrary 3.21.2. If something here is o
 
 | Feature | wLib | XLibrary |
 |---|---|---|
-| Library update check | ✅ | ✅ (with change notes) |
-| Skip / pin a version | ✅ skip | ✅ skip |
-| Install updates | ✅ one click downloads the update and installs it over the old version; saves move to it. You start it | ✅ automatic, next to the old version, with saves copied |
-| Keep or roll back to older versions | ✅ (2.0.0 and later) keep the old version on update, install another build next to it, and switch back with **Make default**; see [[Game Versions]] | ✅ keep a number of old versions; roll back and restore saves |
+| Library update check | ✅ weekly, monthly or off by itself; any time by hand; you choose which site gives the version | ✅ (with change notes) |
+| Skip / pin a version | ✅ skip a version, or stop update checks for a game | ✅ skip |
+| Install updates | ✅ downloads the update, then installs it when you click **Install update**; saves move to the new version, and the old one is removed or kept | ✅ automatic for all games or for single games, next to the old version, with saves copied |
+| Keep or roll back to older versions | ✅ keep the old version on update (you set how many), install another build next to it, and switch back with **Make default**; see [[Game Versions]] | ✅ keep none, some or all old versions; roll back and restore saves |
 | Desktop notifications | ✅ (Linux) | ✅ |
 | Patches and extras from the thread | ✅ Get mod from thread (Mods tab) or Additional files in the Download update window: downloads them and adds them as mods, which you can turn off | ✅ downloads them and offers to apply them, with a backup first |
 | Older versions and other builds from the thread | ✅ older versions, other platforms, compressed builds, other builds and episodes, each in its own group | ✅ older versions, compressed builds, other builds and episodes |
-| In-app downloads | ✅ via extension: MEGA, Pixeldrain, Gofile, Buzzheavier, Mediafire, Mixdrop +4; F95 and LewdCorner links | ✅ through plugins: ~20 hosts, itch.io purchases, JDownloader hand-off; host order you set |
-| Downloads queue | ✅ one queue: reorder, start now, pause/resume, shared speed limit, pause while playing or on battery | ✅ one queue: reorder, start now, shared speed limit, pause while playing or on battery, free-space check |
-| File host accounts | ✅ MEGA, Pixeldrain | ✅ MEGA, Pixeldrain |
+| In-app downloads | ✅ MEGA, Pixeldrain and Buzzheavier links from F95 and LewdCorner threads (through the extension), and your DLsite purchases. Other hosts (Gofile, Mediafire, Mixdrop and more) open in the browser, and wLib finds the file in your Downloads folder | ✅ through plugins: Pixeldrain, MEGA, Buzzheavier, Mediafire and Google Drive in the app; about 17 more (Gofile, Mixdrop, 1fichier and others) in an app window after a captcha or timer; itch.io purchases; JDownloader hand-off; host order you set |
+| Downloads queue | ✅ one queue: reorder, start now, pause/resume, shared speed limit, pause while playing or on battery, free-space check | ✅ one queue: reorder, start now, shared speed limit, pause while playing or on battery, free-space check |
+| File host accounts | ✅ MEGA, Pixeldrain, DLsite | ✅ MEGA, Pixeldrain |
 | Torrents / RPDL | ✅ RPDL, with seeding, in the same Downloads queue; export .torrent/magnet or send to a client's watch folder | ✅ RPDL plugin |
 | Install from archive, keep saves | ✅ (+ archive password read from the thread) | ✅ (+ unpacks game installers) |
 | App self-update | ✅ download and install (AppImage, Windows, deb, rpm); other installs show how to update | ✅ |
@@ -121,15 +122,15 @@ Checked on 2026-12-12 for wLib 1.2.0 and XLibrary 3.21.2. If something here is o
 
 | Feature | wLib | XLibrary |
 |---|---|---|
-| Save backup / restore | ✅ | ✅ finds saves by engine; backup after you exit a game |
+| Save backup / restore | ✅ any time; by itself before you start a different version, edit a save or restore a backup | ✅ finds saves by engine; backup after you exit a game, on this computer, Google Drive or both |
 | Apply patches, with rollback | ✅ Mods tab: mods and patches from an archive or folder, on or off at any time, the game's own files come back; mods move to a new game version (no xdelta) | ✅ xdelta patches and patch programs, file snapshots |
 | Ren'Py `.rpa` extract, dev console | ✅ (+ URM toggle) | ❌ |
 | RPG Maker decryption | ✅ MV/MZ (+ XP/VX/VX Ace archive extraction) | ❌ |
 | RPG Maker plugin manager | ✅ MV/MZ: plugins on or off, backup and one-click restore, checks for missing files and duplicates; MZ dependency and load-order checks | ❌ |
 | Save editor | ✅ RPG Maker MV/MZ and XP/VX/VX Ace: gold, items, actors, switches, variables, raw save data; backup before each change | ❌ |
-| Unity BepInEx | ✅ installer (+ best-effort decensor packs) | ❌ |
+| Unity BepInEx | ✅ installer (+ best-effort decensor packs) | ⚠️ only as part of a Unity translation |
 | Mod recipes / universal mods | ⚠️ install recipes for one game: mod files, checksums and where they go; share one and apply it in one step. No universal mods | ❌ |
-| Machine translation | ❌ | ✅ Ren'Py, RPG Maker, Twine, Unity (experimental for IL2CPP); translates reviews and game descriptions; DeepL, Google, OpenRouter, Venice, Ollama, LM Studio, OpenAI-compatible; share translations; MTool |
+| Machine translation | ❌ | ✅ Ren'Py, RPG Maker, Twine, Unity (experimental for IL2CPP); translates reviews and game descriptions; Google and Yandex free with no key; with a key DeepL, Google, Azure, Yandex, OpenRouter, Venice, OpenAI-compatible; Ollama and LM Studio on your computer; share translations; MTool |
 | Cheat Engine | ✅ Lunar Engine | ❌ |
 | Disk usage page | ✅ Storage: size on disk of games, save backups, Wine prefixes, downloads, torrents and caches; cleanup with a preview, marked Safe, Review or Risky | ✅ size of games, downloads, caches and backups, with cleanup |
 
@@ -163,6 +164,6 @@ Checked on 2026-12-12 for wLib 1.2.0 and XLibrary 3.21.2. If something here is o
 | Browser extension | ✅ Chrome, Firefox (F95, LewdCorner, DLsite, VNDB, Ryuugames, Steam) | ✅ Chrome, Firefox |
 | Diagnostics page / logs | ✅ | ✅ |
 
-\* Tested on 2026-12-14 and 2026-12-15 on Linux (KDE Plasma 6.8, Wayland) with an empty library, using XLibrary 3.21.2 and wLib 1.3.0. Each app ran alone for a 1-minute warm-up, then 4 minutes of samples every 5 seconds. RAM is the median memory that the app and all its processes made for themselves. [[Performance Comparison]] has all apps, PSS and CPU numbers, and the full test method.
+\* Tested on 2026-12-14 and 2026-12-15 on Linux (KDE Plasma 6.8, Wayland) with an empty library, using XLibrary 3.21.2 and wLib 1.3.0. Each app ran alone for a 1-minute warm-up, then 4 minutes of samples every 5 seconds. RAM is the median memory that the app and all its processes made for themselves. [[Performance Comparison]] has all apps, PSS and CPU numbers, and the full test method. wLib 2.0.0 and XLibrary 3.25.2 were not measured.
 
 Other apps: [[Comparison]].

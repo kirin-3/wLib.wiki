@@ -4,7 +4,7 @@ F95zone Library is the official, closed-source game library app of F95zone. It i
 
 F95zone Library does not download games. It opens the thread's download page in your browser, then finds the file in your Downloads folder and installs it. wLib can also download, install and update your games in the app.
 
-Checked on 2026-12-22 for wLib 1.3.0 and F95zone Library 1.11.20. Features that come with wLib 2.0.0 say so. If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).
+Checked on 2026-12-23 for wLib 2.0.0 and F95zone Library 1.11.20. If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).
 
 ✅ supported · ⚠️ partial or limited · ❌ not found
 
@@ -13,7 +13,7 @@ Checked on 2026-12-22 for wLib 1.3.0 and F95zone Library 1.11.20. Features that 
 **F95zone Library has, wLib does not:**
 
 - Sign in with your F95zone account (in your browser, so the app never sees your password)
-- Watched threads come into the app by themselves; watch or unwatch a thread and pick its alerts in the app; F95 bookmark labels as tags; threads you ignore on F95 are hidden
+- Watched threads come into the app by themselves; watch or unwatch a thread and pick its alerts in the app; F95 bookmarks and their labels, which you can change in the app; threads you ignore on F95 are hidden
 - Play time sent to your F95 profile and added up across your PCs, and achievements that also unlock F95 trophies
 - Your F95 alerts and the number of unread conversations in the app, and reviews that you write in the app and post on F95
 - Facts from F95 on a game's page: when the next update is expected, how long players take to finish it, and whether it runs on Linux and Steam Deck
@@ -22,7 +22,10 @@ Checked on 2026-12-22 for wLib 1.3.0 and F95zone Library 1.11.20. Features that 
 - Update checks as often as every 20 minutes (wLib checks weekly or monthly by itself, or when you click), download numbers from F95, and alerts when a game's download links change but its version stays the same
 - "Since you last played": the changelogs of the versions you missed, and a warning when a changelog says old saves won't work
 - PIN lock (or Windows Hello), with the library encrypted on your PC and the key in the system password store
-- Private mode, a quick hide key, and (Windows) hiding the app in screen sharing
+- Private mode, a quick hide key, blurred covers, and (Windows) hiding the app in screen sharing
+- Hide single games from the library, and rows on the Library page that you arrange (continue playing, news, shelves)
+- An "Open in F95zone Library" button and "In your library" marks on F95zone itself, with no browser extension
+- Copying folders you name (for example `mods`) from the old version to the new one
 - A virus scan of new games and versions with Windows Defender or ClamAV before you play
 - A Ren'Py save editor, a values panel in Ren'Py games, and Ren'Py switches (skip unread text, rollback with the mouse wheel, developer menu, quick save and load keys)
 - A cheat menu (F7), game speed and fast text built into RPG Maker MV/MZ games, with no extra tool (wLib has Cheat Engine on Linux and save editors)
@@ -38,8 +41,8 @@ Checked on 2026-12-22 for wLib 1.3.0 and F95zone Library 1.11.20. Features that 
 
 - Less RAM when idle (about 170 MiB against 201 MiB)
 - Download games and updates in the app, with your saves moved to the new version
-- LewdCorner, DLsite, VNDB, Ryuugames, Steam and itch.io
-- Downloads from file hosts (MEGA, Pixeldrain, Gofile and more) in one queue
+- LewdCorner, DLsite, VNDB, Ryuugames, Steam, itch.io and Anime-Sharing, and you choose which site each detail comes from
+- Downloads from file hosts (MEGA, Pixeldrain and Buzzheavier) in one queue
 - RPDL torrents that download in the app, with seeding
 - No ads
 - Open source
@@ -77,22 +80,24 @@ Checked on 2026-12-22 for wLib 1.3.0 and F95zone Library 1.11.20. Features that 
 | Library views | Grid, list, compact, banner | Grid (tall or wide cards), list; or a Steam-style layout with your games down the left; group by engine, status, developer, year and more |
 | Collections | ✅ | ✅ shelves; drag games onto a shelf |
 | Smart collections | ✅ | ✅ smart shelves, with groups of rules |
-| Wishlist | ✅ (alerts when completed) | ⚠️ games you track without them on your PC, and watched F95 threads; alerts when a game on your lists is completed, abandoned or on hold |
+| Wishlist | ✅ (alerts when completed); owned and installed are tracked separately | ⚠️ games you track without them on your PC, and watched F95 threads; alerts when a game on your lists is completed, abandoned or on hold |
 | Personal ratings | ✅ | ✅ stars, for sorting, filters and smart shelves (+ F95 review scores; you can post a review on F95 from the app) |
 | Tag colors | ✅ | ✅ your own tags with colors; hide games with chosen F95 tags or prefixes |
 | Custom play statuses | ✅ | ❌ fixed lists: Playing, Waiting for update, Play next (in your own order), Completed, On hold |
-| Notes | ✅ Markdown, PDF/TXT/MD attachments, links | ✅ Markdown and links |
+| Notes | ✅ Markdown, PDF/TXT/MD attachments, links; personal bookmarks | ✅ Markdown and links |
 | Playtime tracking | ✅ | ✅ (+ sent to your F95 profile if you turn it on) |
-| Per-version play journal | ✅ | ⚠️ version history, and an "I played this version" mark |
+| Per-version play journal | ✅ (+ when each version was installed, kept or removed) | ⚠️ an activity list for each game, the games you played by day, and an "I played this version" mark |
 | Multiple executables per game | ✅ | ✅ "More ways to play" |
-| Games from other sites | ✅ | ⚠️ games that are not linked to F95 stay in the library with no updates |
-| Bulk folder import | ✅ | ✅ (+ watches your games folders for new games) |
-| Games in parts | ✅ Series | ✅ parts of one game as one card |
-| Thread screenshots | ✅ | ✅ up to 16 pictures from the thread |
+| Games from other sites | ✅ details from 8 sites; a game with no site needs only a title | ⚠️ games that are not linked to F95 stay in the library with no updates |
+| Bulk folder import | ✅ (+ matches the games with the catalog, offline) | ✅ (+ watches your games folders for new games) |
+| Games in parts | ⚠️ series: the games of one series in order, each its own game | ✅ parts of one game as one card |
+| Hide games | ⚠️ tag filters | ✅ hide single games, or games with chosen F95 tags or prefixes |
+| Home page | ❌ (the Library opens) | ✅ rows on the Library page that you arrange: continue playing, Play next, news, shelves |
+| Thread screenshots | ✅ (+ your own screenshot links; optional screenshots from Steam, DLsite, VNDB and itch.io) | ✅ up to 16 pictures from the thread |
 | Screenshots while you play | ❌ | ✅ screenshot key, gallery on the game's page |
-| Browse full catalog (not just library) | ✅ Discover: search, filters (site, status, F95 rating, engine, tags), sort; one card per game across sites; no sign-in | ✅ Discover: F95's Trending, Top rated, Most played this week and more, and recommendations from your library; search with up to 5 tags a game must have and 5 it must not; hide tags and games. You must sign in |
+| Browse full catalog (not just library) | ✅ Discover: search, filters (site, status, F95 rating, engine, tags), sort, hide games you have; one card per game across sites; no sign-in | ✅ Discover: F95's Trending, Top rated, Most played this week and more, and recommendations from your library; search with up to 5 tags a game must have and 5 it must not; hide tags and games. You must sign in |
 | Gamepad / Steam Deck UI | ✅ controller navigation, TV mode | ✅ Controller mode; opens by itself in Steam Gaming Mode |
-| Themes | Light/dark, accent, 80–150% scale | Forum colors, true black, Midnight, Warm, high contrast, light, follow the PC; accent, interface size, fonts, density, your own background |
+| Themes | Light, dark, system; accent color; 80–150% scale | Forum colors, true black, Midnight, Warm, high contrast, light, follow the PC; accent, interface size, fonts, density, your own background |
 
 ## Sources and metadata
 
@@ -102,25 +107,26 @@ Checked on 2026-12-22 for wLib 1.3.0 and F95zone Library 1.11.20. Features that 
 | LewdCorner | ✅ (Plus detection, update checks, downloads) | ❌ |
 | DLsite / VNDB | ✅ (+ Ryuugames); sign in to DLsite to import your purchases and download the works you own | ❌ |
 | Steam / GOG / itch library | ❌ (Steam and itch.io game data, not the games of your account) | ❌ |
-| Shared metadata catalog | ✅ catalog.db | ✅ F95zone's own app service |
+| Shared metadata catalog | ✅ catalog.db, from 8 sites; choose which site each detail comes from, and lock details you want to keep | ✅ F95zone's own app service |
 | In-app F95 login | ❌ (uses extension's session) | ✅ in your browser; the app never sees your password |
-| Import F95 bookmarks | ✅ Watched and Bookmarked, through the extension | ✅ watched threads come in by themselves; bookmark labels as tags; watch and unwatch threads in the app |
+| Import F95 bookmarks | ✅ Watched and Bookmarked, through the extension | ✅ watched threads come in by themselves; bookmark labels as tags; watch, unwatch and bookmark threads in the app |
 | Threads you ignore on F95 | ❌ | ✅ hidden from Discover and Latest Updates |
 
 ## Updates and downloads
 
 | Feature | wLib | F95zone Library |
 |---|---|---|
-| Library update check | ✅ weekly, monthly or off by itself; any time by hand | ✅ every 20 minutes by default; also spots changed download links with the same version |
+| Library update check | ✅ weekly, monthly or off by itself; any time by hand; you choose which site gives the version | ✅ every 20 minutes by default; also spots changed download links with the same version |
 | Changelogs | ❌ | ✅ the versions you missed since you last played, with a warning when old saves won't work |
-| Skip / pin a version | ✅ skip; turn off update checks for a game (2.0.0 and later) | ✅ skip, or remind in 3 days; turn off update alerts for a game |
-| Install updates | ✅ one click downloads the update and installs it over the old version; saves move to it. You start it | ⚠️ from a file you downloaded: it finds it in your Downloads folder, carries the saves over and keeps or removes the old version |
-| Keep older versions | ✅ (2.0.0 and later) keep the old version on update, install another build next to it, and switch back with **Make default**; see [[Game Versions]] | ✅ (+ removes them after the new version started twice, if you like) |
-| Wait for mods | ❌ | ✅ an update can wait until your mods support it |
+| Skip / pin a version | ✅ skip a version, or stop update checks for a game | ✅ skip, or remind in 3 days; turn off update alerts for a game |
+| Install updates | ✅ downloads the update, then installs it when you click **Install update**; saves move to the new version, and the old one is removed or kept | ⚠️ from a file you downloaded: it finds it in your Downloads folder, carries the saves over and keeps or removes the old version |
+| Keep older versions | ✅ keep the old version on update (you set how many), install another build next to it, and switch back with **Make default**; see [[Game Versions]] | ✅ asks, keeps or removes the old version, as you choose (+ removes them after the new version started twice, if you like) |
+| Your own files after an update | ⚠️ mods from the **Mods** tab move to the new version | ✅ copies the folders you name to the new version |
+| Wait for mods | ⚠️ before an update, names the mods made for another version; you can keep the old version with its mods on | ✅ an update can wait until your mods support it |
 | Desktop notifications | ✅ (Linux) | ✅ Windows, Linux |
-| In-app downloads | ✅ via extension: MEGA, Pixeldrain, Gofile, Buzzheavier, Mediafire, Mixdrop +4; F95 and LewdCorner links | ❌ opens the download page in your browser |
+| In-app downloads | ✅ MEGA, Pixeldrain and Buzzheavier links from F95 and LewdCorner threads (through the extension), and your DLsite purchases. Other hosts (Gofile, Mediafire, Mixdrop and more) open in the browser, and wLib finds the file in your Downloads folder | ❌ opens the download page in your browser |
 | Downloads queue | ✅ one queue: reorder, start now, pause/resume, shared speed limit, pause while playing or on battery | ❌ |
-| File host accounts | ✅ MEGA, Pixeldrain | ❌ |
+| File host accounts | ✅ MEGA, Pixeldrain, DLsite | ❌ |
 | Torrents / RPDL | ✅ RPDL, with seeding, in the same Downloads queue; export .torrent/magnet or send to a client's watch folder | ❌ |
 | Install from archive, keep saves | ✅ (+ archive password read from the thread) | ✅ zip, 7z, rar; asks for an archive password |
 | Virus scan before you play | ❌ | ✅ Windows Defender or ClamAV |
@@ -129,7 +135,7 @@ Checked on 2026-12-22 for wLib 1.3.0 and F95zone Library 1.11.20. Features that 
 
 | Feature | wLib | F95zone Library |
 |---|---|---|
-| Save backup / restore | ✅ | ✅ after you play, encrypted; the last 5 per game, or as many as you choose; notes on backups; export all backups to one .zip |
+| Save backup / restore | ✅ any time; by itself before you start a different version, edit a save or restore a backup | ✅ after you play, encrypted; the last 5 per game, or as many as you choose; notes on backups; export all backups to one .zip |
 | Apply patches, with rollback | ✅ Mods tab: mods and patches from an archive or folder, on or off at any time, the game's own files come back; mods move to a new game version (no xdelta) | ✅ mods from an archive or folder, on or off, the game's own files come back; after an update they go off (and it asks) or back on. Two mods that change the same file can't be on together. Also lists F95 mods and watches their threads |
 | Ren'Py `.rpa` extract, dev console | ✅ (+ URM toggle) | ⚠️ console, developer menu, skip unread text, mouse-wheel rollback, quick save keys; your own Ren'Py files (like URM) go into new Ren'Py games. No `.rpa` extraction |
 | RPG Maker decryption | ✅ MV/MZ (+ XP/VX/VX Ace archive extraction) | ❌ |
@@ -139,6 +145,7 @@ Checked on 2026-12-22 for wLib 1.3.0 and F95zone Library 1.11.20. Features that 
 | Unity BepInEx | ✅ installer (+ best-effort decensor packs) | ❌ |
 | Mod recipes / universal mods | ⚠️ install recipes for one game: mod files, checksums and where they go; share one and apply it in one step. No universal mods | ❌ |
 | Machine translation | ❌ | ❌ |
+| Disk usage page | ✅ Storage: games, save backups, Wine prefixes, downloads, torrents and caches; cleanup with a preview | ✅ Storage: games, old versions, unpacked archives, save backups and cover pictures, with cleanup |
 
 ## Launching
 
@@ -164,7 +171,8 @@ Checked on 2026-12-22 for wLib 1.3.0 and F95zone Library 1.11.20. Features that 
 | App lock | ❌ | ✅ PIN; Windows Hello on Windows |
 | Library encrypted on your PC | ❌ (backups and sync files can be encrypted) | ✅ key in the system password store |
 | Private mode | ❌ | ✅ records no play time and no recently played |
-| Quick hide key | ❌ | ✅ (+ minimizes the game on Windows) |
+| Quick hide key | ❌ | ✅ (+ minimizes the game on Windows; on Linux, X11 desktops only) |
+| Blur covers | ❌ | ✅ |
 | Hide in screen sharing | ❌ | ✅ Windows only |
 
 ## Data and integration
@@ -174,9 +182,9 @@ Checked on 2026-12-22 for wLib 1.3.0 and F95zone Library 1.11.20. Features that 
 | Import from other apps | F95Checker, Atlas, XLibrary, f69, Game-List, Playnite, F95zone Library, LewdCorner Launcher | F95Checker, XLibrary, wLib (encrypted exports too), Playnite, Atlas, CSV |
 | Export / backup | ✅ JSON, optional passphrase | ✅ JSON: games, lists, shelves, notes and play time (+ all save backups as a .zip) |
 | Cloud sync | ✅ folder, Dropbox, Google Drive (encrypted) | ⚠️ an encrypted file in a folder that another program syncs (Syncthing, Dropbox, Google Drive and others); no account sign-in |
-| Browser extension | ✅ Chrome, Firefox (F95, LewdCorner, DLsite, VNDB, Ryuugames, Steam) | ❌ |
+| Browser extension | ✅ Chrome, Firefox (F95, LewdCorner, DLsite, VNDB, Ryuugames, Steam) | ⚠️ none, but F95zone itself has an "Open in F95zone Library" button and marks the games in your library |
 | Diagnostics page / logs | ✅ | ✅ diagnostics page, log folder, and a start log for Wine and Proton |
 
-\* Tested on 2026-12-14 and 2026-12-15 on Linux (KDE Plasma 6.8, Wayland) with an empty library, using F95zone Library 1.9.17 and wLib 1.3.0. Each app ran alone for a 1-minute warm-up, then 4 minutes of samples every 5 seconds. RAM is the median memory that the app and all its processes made for themselves. [[Performance Comparison]] has all apps, PSS and CPU numbers, and the full test method.
+\* Tested on 2026-12-14 and 2026-12-15 on Linux (KDE Plasma 6.8, Wayland) with an empty library, using F95zone Library 1.9.17 and wLib 1.3.0. Each app ran alone for a 1-minute warm-up, then 4 minutes of samples every 5 seconds. RAM is the median memory that the app and all its processes made for themselves. [[Performance Comparison]] has all apps, PSS and CPU numbers, and the full test method. wLib 2.0.0 and F95zone Library 1.11.20 were not measured.
 
 Other apps: [[Comparison]].
