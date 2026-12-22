@@ -6,6 +6,7 @@ The wLib extension works in Chrome, Firefox and other Chromium browsers (Brave, 
 - Reads the download links in a thread for in-app update downloads.
 - Opens browser-download mirrors in a focused window in the extension's browser (extension 1.3.4 and later open any `http`/`https` download mirror; older extensions open F95Zone `/dl/` links) and closes the window when wLib finds the archive or after 30 minutes. See [[Updates and Downloads]].
 - Retries a request with your browser's sign-in when F95Zone blocks wLib with a challenge.
+- Reads LewdCorner's update lists during an update check, when you turned LewdCorner on in the extension. Extension 1.3.5 and later also reads the lists of AI games. With an older extension, updates of AI games come from the game catalog and can show up some hours later.
 - Reads your F95Zone **Watched** and **Bookmarked** lists for an import.
 
 After you click **Wishlist**, **Open in wLib** appears right away. If you use **Add to wLib**, it appears when you return to the page after saving the game in wLib.
