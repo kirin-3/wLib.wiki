@@ -45,7 +45,8 @@ See [[Saves and Game Tools]].
 
 ## Files, storage and mods per version
 
-- **Uninstall one version**: click **Uninstall this version** beside a version target in **Game Detail > Launch** or under **Other versions** in [[Storage]]. Only that version's folder is removed (with an Undo offer); the default version stays installed.
+- **Uninstall one version**: click **Uninstall this version…** beside a version target in **Game Detail > Launch** or under **Other versions** in [[Storage]]. Only that version's folder is removed (with an Undo offer); the default version stays installed.
+- **Forget one version, but keep its files**: click **Remove from list** beside the version in **Game Detail > Launch**. wLib tells you where the files stay. It does not delete them.
 - **Uninstall or Move the whole game**: **Uninstall…** lists and removes every version folder of the game; **Move…** moves every version folder together.
 - **Storage**: expand **Other versions** under a game row on the [[Storage]] page to see each extra version's disk size.
 - **Mods**: when a game has more than one version, the **Mods** tab shows a **Version** selector (starting on the default each time you open the game). Each version has its own mod list, and **Made for** checks follow the shown version. Before an update, the install window also lists the mods that are on and were made for another version so you can choose **Keep as previous version** if you want to keep playing with them. See [[Game Mods]].

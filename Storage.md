@@ -90,7 +90,7 @@ This card lists your 10 largest games, largest first. Choose **Show all (n)** to
 
 Each game row shows the game's parts: game folder, save backups, built-in player data, sandbox, and the game's own Wine prefix. Torrent data has its own line and is not added into the game's total. wLib deletes it when the game is installed and seeding has stopped.
 
-On Linux and Windows, expand **Other versions** to see how much space each additional version uses. The game total already includes these sizes. Choose **Open folder** to inspect a version or **Uninstall this version** to review the folder and save backup options. The default stays installed. See [[Saves and Game Tools]].
+On Linux and Windows, expand **Other versions** to see how much space each additional version uses. The game total already includes these sizes. Choose **Open folder** to inspect a version or **Uninstall this version…** to review the folder and save backup options. The default stays installed. See [[Saves and Game Tools]].
 
 ### Row actions
 

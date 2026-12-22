@@ -12,11 +12,13 @@ Changes on this tab apply immediately.
 
 wLib finds the saves folder of the game. If it cannot find the folder, click **Choose folder…**. wLib does not use the game's own folder by itself, because it can hold other files too. If your saves are there, click **Use this** next to it.
 
-- **Backup**: makes a backup of the saves now.
+- **Back up**: makes a backup of the saves now.
 - **Import…**: adds saves from a different folder to the current saves.
 - **Restore**: merges a backup from the **Backups** list into the saves folder.
 
-**Restore** and **Import…** add to your current saves. wLib backs up the current saves first.
+**Restore** and **Import…** replace saves that have the same file name and keep the others. wLib backs up your current saves first.
+
+Each backup in the list shows its date and why wLib made it, for example **Made by you · version 0.9** or **Before the switch from version 0.9 to 0.8**. Backups from older wLib versions show only their date. Click **Open folder** to see the files of a backup.
 
 Save backups stay on this computer. They are never part of backup files or sync.
 
@@ -71,7 +73,7 @@ The backup also shows in the **Backups** list above the save editor. Undo save b
 
 ## Unity
 
-- **BepInEx**: installs, updates or removes BepInEx 5 or BepInEx 6, with a backup. **Also remove plugins and config** removes your mods too. **Restore** returns the backup.
+- **BepInEx**: installs, updates or removes BepInEx 5 or BepInEx 6, with a backup. **Also remove plugins and config** removes your mods too. **Restore** returns the backup. You see these options only when BepInEx is installed or there is a backup.
 - **Decensor (best effort)**: for Windows Unity games. See [Unity decensor](#unity-decensor).
 
 ### Unity decensor
@@ -109,6 +111,6 @@ These actions are in the menu of the game window. You can also right-click an in
 
 For a game with multiple versions, **Move…** lists all the folders and keeps their names in the new location. If any name is taken, choose a different destination. **Uninstall…** removes all listed versions.
 
-To keep the default and remove just one older build, choose **Uninstall this version** beside its launch target or under **Other versions** in [[Storage]]. Check the folder, back up saves if offered and confirm. You have a few seconds to choose **Undo**. If folders overlap, wLib warns you and hides the separate uninstall action. A version folder inside the default folder is removed or moved together with the default when you uninstall or move the whole game.
+To keep the default and remove just one older build, choose **Uninstall this version…** beside its launch target or under **Other versions** in [[Storage]]. Check the folder, back up saves if offered and confirm. You have a few seconds to choose **Undo**. If folders overlap, wLib warns you and hides the separate uninstall action. A version folder inside the default folder is removed or moved together with the default when you uninstall or move the whole game.
 
 On Linux, wLib names the programs it finds using the game folder. Close a running game before moving or uninstalling it. If a file manager or terminal is using the folder, you can choose **Uninstall anyway** or **Move anyway**. After you close a program, select **Check again** to refresh the dialog.

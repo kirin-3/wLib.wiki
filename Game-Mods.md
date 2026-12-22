@@ -63,6 +63,8 @@ When two mods that are on give the same file, the mod **lower in the list** wins
 
 Before you confirm an update, the install window lists the mods that are on and whose **Made for** version differs from the new version. The list shows next to the choice to remove or keep the old version. It does not stop the update. To keep playing with those mods, choose **Keep as previous version** (see [[Updates and Downloads]]).
 
+The game window and the **Download update** window show how many mods the update turns off.
+
 When wLib installs an update of the game, it turns **all mods off** first. Then:
 
 - The mods move to the new version of the game.

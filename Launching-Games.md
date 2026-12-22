@@ -21,7 +21,9 @@ Each group has a **Help** link to its part of this page. Each option saves on it
 
 ## Executables
 
-A game can have more than one executable, for example a 32-bit and a 64-bit version, or another installed version of the same game. One executable is the default for **Play**. Set it in **Executable path** at the top of the **Launch** tab. To add another executable, click **+ Add launch target**.
+A game can have more than one executable, for example a 32-bit and a 64-bit version, or another installed version of the same game. One executable is the default for **Play**. Set it in **Executable path** at the top of the **Launch** tab. To add another executable, click **+ Add launch target**. **Remove from list** takes one away again. It does not delete files.
+
+If wLib cannot find the game file, the game window shows **Choose executable…** in place of **Play** and says **The game file was not found**. The file was moved or deleted, or its drive is not connected. Correct the path in the **Launch** tab, or open the arrow menu to download or install the game again. When the file is back, **Play** returns.
 
 ### Version targets
 
@@ -112,7 +114,7 @@ In the **Runtime** group of the **Compatibility** tab:
 
 In the **Advanced** group of the **Compatibility** tab:
 
-- **Auto-Launch & Inject Cheat Engine**: starts Cheat Engine (Lunar Engine) with the game.
+- **Start Cheat Engine with the game**: opens Cheat Engine (Lunar Engine) right after the game and connects it to the game.
 - **Run with Japanese locale**: for games that need a Japanese system locale.
 
 ### Runtime installers
@@ -208,7 +210,7 @@ Notes:
 
 - The sandbox gives each game its own profile storage. Saves in the game folder still go to the game folder.
 - A sandboxed Wine or Proton game uses its own prefix, unless you set a custom prefix.
-- A sandboxed Proton game makes a temporary runtime copy at each start. This uses more disk space and time. Cheat Engine auto-injection does not work for these games.
+- A sandboxed Proton game makes a temporary runtime copy at each start. This uses more disk space and time. Cheat Engine does not start with these games.
 
 ## No internet
 

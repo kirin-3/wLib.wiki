@@ -19,7 +19,16 @@ You can change where the version and the status come from. See [Choose where upd
 
 After a check, each game with a new version shows a green **Update** tag with the new version on its cover in the **Library** (and in the **Version** column in list view). Click the **Update** tag — or open the game's right-click / **Menu** actions and choose **Download update** — to start the download directly from the Library. To show only games with updates, click **Updates available** in the **Quick filters** of the filter pane.
 
-Use **Check for updates** in the **⋯** (**More actions**) menu of the game window or **Re-check** in Updates to check one game. In the game window, the result shows under the title. This also works for a Ryuugames-only game. The Updates menu opens or copies the page that supplied the version. Automatic checks skip games marked **Archived**.
+Use **Check for updates** in the **⋯** (**More actions**) menu of the game window or **Re-check** in Updates to check one game. In the game window, you can also click the round arrow next to the version. This also works for a Ryuugames-only game. The Updates menu opens or copies the page that supplied the version. Automatic checks skip games marked **Archived**.
+
+In the window of an installed game, the text next to the version shows what the last check found:
+
+- **Up to date**: the last check read every site, and your version is the newest. The text also shows when wLib checked.
+- `0.8.2 → 0.9.1`: your version and the new version.
+- **No update check yet**: wLib has not checked this game on this computer.
+- **Last check failed**: wLib could not read the site. Check again later.
+- **Partly checked**: one site gave an answer and another site failed.
+- **no version to compare**: the game or the site has no version number.
 
 ### Stop checking one game
 
@@ -133,7 +142,7 @@ The card shows **Latest release** (it opens the release page) when:
 
 ## Download an update
 
-You can start **Download update** from the green **Update** tag or the right-click / **Menu** actions in the **Library**, from a row on the **Updates** page, or from the green button next to **Play** at the bottom of the game window (your saves are kept). **Download update** needs the [[Browser Extension]]. The extension reads the links in the thread, and wLib chooses a build for your system. wLib can download from MEGA, Pixeldrain and Buzzheavier. For mirrors such as Gofile and MediaFire, choose **Open in browser**.
+You can start **Download update** from the green **Update** tag or the right-click / **Menu** actions in the **Library**, from a row on the **Updates** page, or from the green button next to **Play** at the bottom of the game window (your saves are kept). In the game window you can also press **Alt+U**, or **Y** and then **A** on a controller. Next to this button you see how many mods the update turns off. You also see why the button is off: the game runs, or its download is not finished. Click the download progress there to open **Downloads**. When the new version is already downloaded, the button says **Install update** and installs it. **Download update** needs the [[Browser Extension]]. The extension reads the links in the thread, and wLib chooses a build for your system. wLib can download from MEGA, Pixeldrain and Buzzheavier. For mirrors such as Gofile and MediaFire, choose **Open in browser**.
 
 For an F95Zone mirror that uses F95's download page, press **Continue** in the browser window that opens and complete any check. For in-app downloads, the extension closes the window after the hand-off and wLib transfers the file.
 
@@ -197,7 +206,7 @@ A DLsite purchase has no version number. For a first download without a tracked 
 
 ### Download a wishlisted game in your browser
 
-1. Open a wishlisted game from your library and click **Download game**.
+1. Open a wishlisted game from your library and click **Download game** at the bottom of the window.
 2. Choose a mirror and click **Open in browser**. The picker closes and a row appears under **In your browser** on the **Downloads** page.
 3. Press **Continue** if F95Zone shows its download page. Download the archive in your browser and return to wLib. If the archive is in your **Browser downloads folder** and matches the game, the row moves to **Ready to install**. Click **Install game** to open the dialog with the file, version and any password from the thread.
 
@@ -277,7 +286,7 @@ With **Local only** on (see [Use only local data](Getting-Started#use-only-local
 You can use an archive to install a new game, update a game, or add another version alongside it.
 
 - New game: click the arrow next to **Add game** on the **Library** page, then choose **Install from archive**, or click **Install from archive** in the **Add game** window.
-- Update: open the game and choose **Install update** next to **Play** (or in the arrow menu next to **Download update**).
+- Update: open the game and choose **Install update from archive…** next to **Play** (or in the arrow menu next to **Download update**).
 
 Supported formats:
 
