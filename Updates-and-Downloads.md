@@ -87,6 +87,23 @@ You can also see the last recorded failure of each enabled site under its switch
 
 Each game row has an arrow next to its main button (**More update actions**). It lists the other actions for that game, and **Open** and **Copy link** for the page of the site that has the new version, for example **Open LC thread** and **Copy LC thread link**. Paste a copied link into a private (incognito) browser window to read the page there.
 
+### View a game's changelog
+
+When an update comes from an F95Zone or LewdCorner thread, you can read the game's own changelog before you download it:
+
+- On the **Updates** page, click **Changelog** under the game's title.
+- In a game's window, open **More update actions** next to **Download update** and choose **Changelog**.
+- In the **Download update** window, expand the **Changelog** section (it starts closed and uses the page the window already loaded).
+
+wLib reads the changelog only when you ask, through the connected [[Browser Extension]]. F95Zone hides changelogs from signed-out visitors, so F95Zone needs a signed-in browser with the wLib extension connected. Without the extension (or if you are signed out), wLib tells you what to do and offers **Open F95 thread** or **Open LC thread**. Changelogs are shown as plain text without links or images, and stay in memory only (for up to 30 minutes).
+
+wLib shows entries newer than your installed version first, and puts older entries behind **Show older entries**. If nothing is newer than your version, it says so. When the thread's changelog is incomplete or does not use version headings, wLib shows a note above the text instead of guessing:
+
+- **The changelog has no entry for \<version\>.** The thread's changelog has not been updated to the new version yet.
+- **The changelog does not name version \<installed\>. Showing the newest entry.** wLib could not match your installed version in the changelog, so it shows only the newest entry with content.
+- **Could not tell which changes belong to the update. Showing the changelog as written.** The changelog had no version headings to split on.
+- **This changelog was longer than 200,000 characters, so the rest was left out.** Only the first 200,000 characters of a very long changelog are shown.
+
 To bring a selection over from the Library, select your games and choose **Updates > Review downloads in Updates**. On small screens, open **Actions** first. wLib checks the games it can download, including selected games hidden by your filters. Games already running, downloading or ready to install stay unchecked.
 
 Review the checked games and adjust your selection. Downloads start only when you choose **Download selected**. If you installed the new version yourself, choose **Mark updated** instead.
