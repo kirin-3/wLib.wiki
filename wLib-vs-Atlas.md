@@ -13,11 +13,10 @@ Checked on 2026-12-12 for wLib 1.2.0, and on 2026-11-23 for Atlas 0.9.15 (nightl
 - A blacklist and an "only new titles" filter when you browse the catalog
 - Import your Steam games (owned and installed) and your GOG Galaxy games
 - Sign in to F95Zone and LewdCorner in the app
-- Keep more than one version of a game: a new download can replace a version or go next to it
 - Stable and nightly update channels for the app
 - Portable mode on Windows: data next to the app (the wLib .zip keeps its data in your user folder)
 - Theme builder, banner editor and a tree view
-- Ratings per category (story, graphics, fappability and more)
+- More rating categories (8 against 4): also characters, sound, writing, polish and replayability
 - Folder import that reads title, creator and version with a folder pattern you set (wLib guesses them from the folder name)
 
 **wLib has, Atlas does not:**
@@ -59,7 +58,7 @@ Checked on 2026-12-12 for wLib 1.2.0, and on 2026-11-23 for Atlas 0.9.15 (nightl
 | Collections | ✅ | ✅ (+ tag a whole collection at once) |
 | Smart collections | ✅ | ✅ |
 | Wishlist | ✅ (alerts when completed) | ✅ (+ add from Browse) |
-| Personal ratings | ✅ | ✅ per category: story, writing, characters, graphics, sound, gameplay, polish, replayability, fappability |
+| Personal ratings | ✅ per category: graphics, story, fappability, gameplay | ✅ per category: story, graphics, gameplay, characters, sound, writing, polish, replayability |
 | Tag colors | ✅ | ❌ (tag highlights in the browser extension only) |
 | Custom play statuses | ✅ | ❌ (5 fixed statuses, set per version) |
 | Notes | ✅ Markdown, PDF/TXT/MD attachments, links | ✅ plain text |
@@ -93,7 +92,7 @@ Checked on 2026-12-12 for wLib 1.2.0, and on 2026-11-23 for Atlas 0.9.15 (nightl
 | Skip / pin a version | ✅ skip | ❌ |
 | Install updates | ✅ one click downloads the update and installs it over the old version; saves move to it. You start it | ✅ download, then confirm the install in a dialog (the dialog can open by itself) |
 | Library folder layout for installs | ✅ pattern you set, for example `{creator}/{title}/{version}` | ✅ pattern you set, for example `{creator}/{title}/{version}` |
-| Keep older versions | ❌ | ✅ a new download replaces the version you pick, or goes next to it |
+| Keep older versions | ✅ (1.4.0 and later) keep the old version on update, install another build next to it, and switch back with **Make default**; see [[Game Versions]] | ✅ a new download replaces the version you pick, or goes next to it |
 | Desktop notifications | ✅ (Linux) | ❌ |
 | In-app downloads | ✅ via extension: MEGA, Pixeldrain, Gofile, Buzzheavier, Mediafire, Mixdrop +4; F95 and LewdCorner links | ✅ MEGA, Pixeldrain, Gofile, Buzzheavier; F95 and LewdCorner links (masked links open in a window when a captcha shows) |
 | Downloads queue | ✅ one queue: reorder, start now, pause/resume, shared speed limit, pause while playing or on battery | ✅ reorder, pause/resume, 2 at a time, one automatic retry |

@@ -17,7 +17,7 @@ Checked on 2026-12-12 for wLib 1.2.0 and XLibrary 3.21.2. If something here is o
 - Machine translation of Ren'Py, RPG Maker, Twine and Unity games, and translations that other players share. Reviews and game descriptions can be translated too
 - xdelta patches and patch programs, with one-click undo
 - Game locale for Chinese and Korean games, not only Japanese
-- Install game updates with no click, keep older versions, and roll back to an older version
+- Install game updates with no click, and restore your saves when you roll back to an older version
 - Game parts (seasons, books, patched builds), each with its own versions
 - About 20 file hosts, itch.io purchases and a JDownloader hand-off
 - Quick hide: one shortcut hides the app and the running game. Also a PIN lock, hidden games and blurred 18+ covers
@@ -67,7 +67,7 @@ Checked on 2026-12-12 for wLib 1.2.0 and XLibrary 3.21.2. If something here is o
 | Collections | ✅ | ⚠️ custom tags only |
 | Smart collections | ✅ | ✅ presets |
 | Wishlist | ✅ (alerts when completed) | ❌ (favorites only) |
-| Personal ratings | ✅ | ✅ story, graphics, gameplay, fappability + community reviews |
+| Personal ratings | ✅ per category: graphics, story, fappability, gameplay | ✅ story, graphics, gameplay, fappability + community reviews |
 | Tag colors | ✅ | ❌ |
 | Custom play statuses | ✅ | ❌ (7 fixed statuses) |
 | Notes | ✅ Markdown, PDF/TXT/MD attachments, links | ✅ |
@@ -106,7 +106,7 @@ Checked on 2026-12-12 for wLib 1.2.0 and XLibrary 3.21.2. If something here is o
 | Library update check | ✅ | ✅ (with change notes) |
 | Skip / pin a version | ✅ skip | ✅ skip |
 | Install updates | ✅ one click downloads the update and installs it over the old version; saves move to it. You start it | ✅ automatic, next to the old version, with saves copied |
-| Keep or roll back to older versions | ❌ | ✅ keep a number of old versions; roll back and restore saves |
+| Keep or roll back to older versions | ✅ (1.4.0 and later) keep the old version on update, install another build next to it, and switch back with **Make default**; see [[Game Versions]] | ✅ keep a number of old versions; roll back and restore saves |
 | Desktop notifications | ✅ (Linux) | ✅ |
 | Patches and extras from the thread | ✅ Get mod from thread (Mods tab) or Additional files in the Download update window: downloads them and adds them as mods, which you can turn off | ✅ downloads them and offers to apply them, with a backup first |
 | Older versions and other builds from the thread | ✅ older versions, other platforms, compressed builds, other builds and episodes, each in its own group | ✅ older versions, compressed builds, other builds and episodes |

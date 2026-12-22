@@ -24,7 +24,7 @@ Checked on 2026-12-12 for wLib 1.2.0 and F95zone Library 1.9.17. If something he
 - A Ren'Py save editor, a values panel in Ren'Py games, and Ren'Py switches (skip unread text, rollback with the mouse wheel, developer menu, quick save and load keys)
 - A cheat menu (F7), game speed and fast text built into RPG Maker MV/MZ games, with no extra tool (wLib has Cheat Engine on Linux and save editors)
 - A screenshot key with a gallery on each game's page
-- Keeping older versions of a game, and removing them after the new version started twice
+- Removing older versions of a game by itself after the new version started twice
 - 11 interface languages
 - Tray icon, desktop notifications on Windows and Linux, and start with the PC
 - Proxy support (HTTP, HTTPS, SOCKS5)
@@ -113,7 +113,7 @@ Checked on 2026-12-12 for wLib 1.2.0 and F95zone Library 1.9.17. If something he
 | Changelogs | ❌ | ✅ the versions you missed since you last played, with a warning when old saves won't work |
 | Skip / pin a version | ✅ skip | ✅ skip, or remind in 3 days; turn off update alerts for a game |
 | Install updates | ✅ one click downloads the update and installs it over the old version; saves move to it. You start it | ⚠️ from a file you downloaded: it finds it in your Downloads folder, carries the saves over and keeps or removes the old version |
-| Keep older versions | ❌ | ✅ (+ removes them after the new version started twice, if you like) |
+| Keep older versions | ✅ (1.4.0 and later) keep the old version on update, install another build next to it, and switch back with **Make default**; see [[Game Versions]] | ✅ (+ removes them after the new version started twice, if you like) |
 | Wait for mods | ❌ | ✅ an update can wait until your mods support it |
 | Desktop notifications | ✅ (Linux) | ✅ Windows, Linux |
 | In-app downloads | ✅ via extension: MEGA, Pixeldrain, Gofile, Buzzheavier, Mediafire, Mixdrop +4; F95 and LewdCorner links | ❌ opens the download page in your browser |

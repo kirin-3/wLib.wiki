@@ -13,7 +13,7 @@ Checked on 2026-12-12 for wLib 1.2.0, and on 2026-11-23 for f69 0.15.24, read fr
 - Less RAM when idle (about 10 MiB against 170 MiB)
 - Kanban view
 - Sign in to F95Zone in the app (password, 2FA code or browser cookie)
-- Install updates with no click after a scheduled check, and keep each version in its own folder
+- Install updates with no click after a scheduled check
 - Pin a version
 - Universal mods: one mod for many games, with presets for Ren'Py, RPG Maker MV/MZ and Unity
 - Native Linux runs with mkxp-z, the Ren'Py SDK and NW.js conversion, plus Ren'Py and Unity fixes
@@ -91,7 +91,7 @@ Checked on 2026-12-12 for wLib 1.2.0, and on 2026-11-23 for f69 0.15.24, read fr
 | Library update check | ✅ | ✅ indexer, RSS feed or your watched-threads feed; on a schedule |
 | Skip / pin a version | ✅ skip | ✅ pin |
 | Install updates | ✅ one click downloads the update and installs it over the old version; saves move to it. You start it | ✅ automatic after "Sync all" or a scheduled check; on or off per game |
-| Keep older versions | ❌ | ✅ each version in its own folder; delete old ones yourself |
+| Keep older versions | ✅ (1.4.0 and later) keep the old version on update, install another build next to it, and switch back with **Make default**; see [[Game Versions]] | ✅ each version in its own folder; delete old ones yourself |
 | Desktop notifications | ✅ (Linux) | ✅ (Linux) |
 | In-app downloads | ✅ via extension: MEGA, Pixeldrain, Gofile, Buzzheavier, Mediafire, Mixdrop +4; F95 and LewdCorner links | ✅ aria2: Pixeldrain, Google Drive, Mediafire, F95 attachments and masked links, donor DDL; MEGA with MEGAcmd. Other hosts open in the browser, and f69 takes the file from your Downloads folder |
 | Downloads queue | ✅ one queue: reorder, start now, pause/resume, shared speed limit, pause while playing or on battery | ✅ download slots, speed and upload limits, pause/resume all, automatic retry |
