@@ -120,7 +120,7 @@ Checked on 2026-12-12 for wLib 1.2.0 and LewdCorner Launcher 1.2.0. If something
 | Install updates | ✅ one click downloads the update and installs it over the old version; saves move to it. You start it | ✅ one click downloads the update and installs it next to the old version. Saves move to it 💲 (free members: only with a free automatic download) |
 | Patch updates (only the changed files) | ❌ | ✅ from LewdCorner's build cache, Windows builds only 💲 |
 | Update all / overnight updates | ❌ | ✅ modded games are left out unless you change that 💲 |
-| Keep older versions | ✅ (1.4.0 and later) keep the old version on update, install another build next to it, and switch back with **Make default**; see [[Game Versions]] | ✅ switch back to one; unchanged files are shared between versions (same drive) |
+| Keep older versions | ✅ (2.0.0 and later) keep the old version on update, install another build next to it, and switch back with **Make default**; see [[Game Versions]] | ✅ switch back to one; unchanged files are shared between versions (same drive) |
 | Your own files after an update | ⚠️ mods from the **Mods** tab move to the new version | ✅ lists the files you added to the old version and copies the ones you pick |
 | Desktop notifications | ✅ (Linux) | ✅ |
 | In-app downloads | ✅ via extension: MEGA, Pixeldrain, Gofile, Buzzheavier, Mediafire, Mixdrop +4; F95 and LewdCorner links | ✅ Pixeldrain, MEGA, MediaFire, Google Drive and Catbox by themselves; other hosts open in an app window. Free members get a few automatic downloads each day |

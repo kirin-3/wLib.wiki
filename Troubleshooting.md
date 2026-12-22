@@ -41,7 +41,7 @@ Earlier wLib versions could stay open in the background after you closed the win
 3. Make sure that you allowed the extension. See [Allow the extension](Browser-Extension#allow-the-extension).
 
 **The extension says that wLib is out of date.**
-Update wLib. Extension 1.3.1 and later need wLib 1.2.0 or later. See [[Installing]].
+Update wLib. Extension 1.3.4 needs wLib 2.0.0 or later. See [[Installing]].
 
 **An F95Zone challenge blocks update checks.**
 Keep the extension installed and sign in to F95Zone in that browser. The extension retries the request with your browser's sign-in.
@@ -69,6 +69,9 @@ Turn on **Run with Japanese locale** in **Advanced** on the **Compatibility** ta
 
 **An HTML game does not play its videos.**
 The built-in player cannot play H.264, H.265 or AAC. Install `ffmpeg` and let wLib convert the videos, or open the game in your browser.
+
+**wLib says "Not enough memory to unpack this archive" (Linux).**
+The archive needs more memory than your computer has free. Close other programs and games, then install again. More swap space also helps.
 
 ## Logs
 

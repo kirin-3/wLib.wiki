@@ -92,7 +92,7 @@ Checked on 2026-12-12 for wLib 1.2.0, and on 2026-11-23 for Atlas 0.9.15 (nightl
 | Skip / pin a version | ✅ skip | ❌ |
 | Install updates | ✅ one click downloads the update and installs it over the old version; saves move to it. You start it | ✅ download, then confirm the install in a dialog (the dialog can open by itself) |
 | Library folder layout for installs | ✅ pattern you set, for example `{creator}/{title}/{version}` | ✅ pattern you set, for example `{creator}/{title}/{version}` |
-| Keep older versions | ✅ (1.4.0 and later) keep the old version on update, install another build next to it, and switch back with **Make default**; see [[Game Versions]] | ✅ a new download replaces the version you pick, or goes next to it |
+| Keep older versions | ✅ (2.0.0 and later) keep the old version on update, install another build next to it, and switch back with **Make default**; see [[Game Versions]] | ✅ a new download replaces the version you pick, or goes next to it |
 | Desktop notifications | ✅ (Linux) | ❌ |
 | In-app downloads | ✅ via extension: MEGA, Pixeldrain, Gofile, Buzzheavier, Mediafire, Mixdrop +4; F95 and LewdCorner links | ✅ MEGA, Pixeldrain, Gofile, Buzzheavier; F95 and LewdCorner links (masked links open in a window when a captcha shows) |
 | Downloads queue | ✅ one queue: reorder, start now, pause/resume, shared speed limit, pause while playing or on battery | ✅ reorder, pause/resume, 2 at a time, one automatic retry |

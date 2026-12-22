@@ -4,7 +4,7 @@ F95zone Library is the official, closed-source game library app of F95zone. It i
 
 F95zone Library does not download games. It opens the thread's download page in your browser, then finds the file in your Downloads folder and installs it. wLib can also download, install and update your games in the app.
 
-Checked on 2026-12-22 for wLib 1.3.0 and F95zone Library 1.11.20. Features that come with wLib 1.4.0 say so. If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).
+Checked on 2026-12-22 for wLib 1.3.0 and F95zone Library 1.11.20. Features that come with wLib 2.0.0 say so. If something here is out of date, [open an issue](https://github.com/kirin-3/wLib/issues).
 
 ✅ supported · ⚠️ partial or limited · ❌ not found
 
@@ -113,9 +113,9 @@ Checked on 2026-12-22 for wLib 1.3.0 and F95zone Library 1.11.20. Features that 
 |---|---|---|
 | Library update check | ✅ weekly, monthly or off by itself; any time by hand | ✅ every 20 minutes by default; also spots changed download links with the same version |
 | Changelogs | ❌ | ✅ the versions you missed since you last played, with a warning when old saves won't work |
-| Skip / pin a version | ✅ skip; turn off update checks for a game (1.4.0 and later) | ✅ skip, or remind in 3 days; turn off update alerts for a game |
+| Skip / pin a version | ✅ skip; turn off update checks for a game (2.0.0 and later) | ✅ skip, or remind in 3 days; turn off update alerts for a game |
 | Install updates | ✅ one click downloads the update and installs it over the old version; saves move to it. You start it | ⚠️ from a file you downloaded: it finds it in your Downloads folder, carries the saves over and keeps or removes the old version |
-| Keep older versions | ✅ (1.4.0 and later) keep the old version on update, install another build next to it, and switch back with **Make default**; see [[Game Versions]] | ✅ (+ removes them after the new version started twice, if you like) |
+| Keep older versions | ✅ (2.0.0 and later) keep the old version on update, install another build next to it, and switch back with **Make default**; see [[Game Versions]] | ✅ (+ removes them after the new version started twice, if you like) |
 | Wait for mods | ❌ | ✅ an update can wait until your mods support it |
 | Desktop notifications | ✅ (Linux) | ✅ Windows, Linux |
 | In-app downloads | ✅ via extension: MEGA, Pixeldrain, Gofile, Buzzheavier, Mediafire, Mixdrop +4; F95 and LewdCorner links | ❌ opens the download page in your browser |
