@@ -129,7 +129,7 @@ All of these are optional.
 - **RPGMaker RTP (VX Ace, VX, XP, 2003)**: the RTP (Run Time Package) has the graphics, sounds and fonts that older RPG Maker games expect. wLib downloads and checks the official packages.
 - **Cheat Engine (Lunar Engine)**: changes values in a running game, such as money. wLib can start it with a game.
 
-The Winetricks fix and the RTP install keep running when you leave **Settings**. You cannot cancel them.
+The Winetricks fix and the RTP install keep running when you leave **Settings**. To stop one, click **Cancel**. The Wine prefix can then be partly changed. To finish the install, click **Install again**.
 
 ![Settings, Tools](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/settings-tools.png)
 
