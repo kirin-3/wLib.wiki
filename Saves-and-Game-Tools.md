@@ -18,15 +18,63 @@ wLib finds the saves folder of the game. If it cannot find the folder, click **C
 
 **Restore** and **Import…** replace saves that have the same file name and keep the others. wLib backs up your current saves first.
 
-Each backup in the list shows its date and why wLib made it, for example **Made by you · version 0.9** or **Before the switch from version 0.9 to 0.8**. Backups from older wLib versions show only their date. Click **Open folder** to see the files of a backup.
+Each backup in the list shows its date and why wLib made it, for example **Made by you · version 0.9**, **After playing · version 0.9** or **Before the switch from version 0.9 to 0.8**. Backups from older wLib versions show only their date. Click **Open folder** to see the files of a backup.
 
-Save backups stay on this computer. They are never part of backup files or sync.
+wLib does not upload save backups, and they are never part of its backup files or sync. To copy them to another place, choose your own [save backup folder](#choose-the-save-backup-folder).
 
-To set how many backups wLib keeps for each game, go to **Settings > Library > Save backups to keep per game**. After a new backup succeeds, wLib removes older backups beyond your limit.
+To set how many backups wLib keeps for each game, go to **Settings > Library > Save backups to keep per game**. After a new backup succeeds, wLib removes older backups beyond your limit. Backups made after playing have [their own limit](#automatic-backup-after-playing).
 
 Choose **Keep all**, a preset, or **Custom…**. For a custom limit, enter a whole number from 1 to 99 and press Enter or leave the field. Opening **Custom…** or entering an invalid number leaves your previous limit in place. Press Escape to cancel the edit.
 
 When wLib installs an update, it moves your saves to the new version. When you uninstall a game, you can make a save backup first.
+
+### Automatic backup after playing
+
+wLib can back up your saves each time you close a game. It is off by default. To turn it on, go to **Settings > Library > Back up saves after playing**. The setting syncs with your general settings.
+
+- wLib makes a backup only when a save changed since the last backup.
+- It also works for games that you start from Steam and for games that you close with **Stop**.
+- If you close wLib while the game runs, wLib makes the backup the next time you start the game. The launch button then shows **Backing up saves…**.
+- If you start the game again at once, wLib waits until the backup is done.
+- The backup is done before your [After exit command](Launching-Games#launch-commands) starts, so that command can copy it.
+- wLib keeps the newest 5 automatic backups for each game. Change this in **Automatic backups to keep per game**. wLib never removes backups that you made to make room for automatic ones.
+- If a backup fails, wLib shows a message with the reason. For a game started from Steam you get a desktop notification.
+
+wLib cannot make these backups for:
+
+- games that open in your normal web browser, because wLib cannot see when you close them
+- games without a known saves folder. The **Saves** tab tells you. Choose the folder there.
+- games that have no saves yet
+
+### Choose the save backup folder
+
+wLib keeps save backups in its data folder. To keep them on another drive, or in a folder that a sync tool copies, go to **Settings > Library > Save backup folder**. This setting stays on each computer.
+
+1. Click **Browse** and choose a folder. It cannot be inside a library folder, a game folder or wLib's data folder.
+2. wLib shows how many backups it will move and how big they are. Click **Move**.
+3. wLib copies the backups, checks each copy, and only then deletes the old ones. You can click **Cancel move** while it copies.
+
+You can start games while the move runs, but you cannot back up, import or restore saves until it ends. To move the backups back to wLib's data folder, clear the field.
+
+In your folder, wLib makes a folder **wLib save backups**. Each computer gets its own folder in it, named after the computer plus a random ID. The folder of a game shows its number and title. wLib does not touch your other files.
+
+**If the folder is missing**, for example because the drive is not connected, wLib says **Save backup folder not available**. New backups then fail with this message. wLib does not save them in another place. Connect the drive and everything works again. If the drive is lost, choose another folder. wLib then asks if you want to switch without the old backups.
+
+### Copy save backups with Syncthing
+
+You can use Syncthing, a NAS or a cloud drive to copy your save backups.
+
+- You can use the same shared folder on all computers. Each computer writes only to its own folder in **wLib save backups** and shows only its own backups.
+- In Syncthing, share the folder of each computer as **Send Only** on that computer. Then a change on another computer cannot change or delete your backups.
+- Do not copy wLib's whole data folder to a second computer. Both would then use the same backup folder.
+
+To use a save from another computer:
+
+1. Open the game on this computer and go to the **Saves** tab.
+2. Click **Import…**.
+3. In **wLib save backups**, open the folder of the other computer, then the folder of the game, and choose the backup with the date you want.
+
+wLib backs up your current saves first.
 
 ### Automatic backup before a version switch
 

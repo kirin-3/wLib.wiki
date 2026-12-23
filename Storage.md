@@ -41,7 +41,7 @@ In each group, the action that frees the most space comes first.
 | **Finished download archives** | Review | Completed files in wLib's download folder. | Partial downloads, queued or paused downloads, downloads waiting to be installed, open archives, and torrent data. |
 | **Unused Proton builds** | Review | Proton builds in wLib's own Proton folder that no game uses. | Builds that a game or your default runner uses, and Steam, Lutris, or umu builds. |
 | **Data of removed games** | Risky | Sandboxes and built-in player storage that wLib keeps for 30 days after you remove a game. | Active games, their sandboxes, and save backups. |
-| **Old save backups** | Risky | Save backups beyond your **Save backups to keep per game** setting. | The newest backups for each game. |
+| **Old save backups** | Risky | Save backups beyond your **Save backups to keep per game** and **Automatic backups to keep per game** settings. | The newest backups of each kind for each game, and the backups of other computers. |
 
 **Unused Proton builds** shows only on systems that use Wine and Proton (Linux), or when there is something to free.
 
@@ -50,7 +50,7 @@ Each row shows:
 - the size it can free, or **Nothing to free**.
 - a yellow warning when the files can hold something you may want. For example: "Removed game sandboxes and built-in player storage can hold game saves." The warning goes away when there is nothing to free.
 - what stays. When an action frees only part of a category, the row says so. For example: "Frees 1.1 GB of the 2.4 GB in Proton builds."
-- why it cannot run now, if it cannot. For example: an archive install is running, the RPG Maker runner is being set up, a game started by wLib is running, or a BepInEx install or update is running. **Old save backups** cannot run when the setting is **Keep all**.
+- why it cannot run now, if it cannot. For example: an archive install is running, the RPG Maker runner is being set up, a game started by wLib is running, or a BepInEx install or update is running. **Old save backups** cannot run when both settings are **Keep all**, while save backups are being moved, or when the save backup folder is not available.
 
 ### Confirming a cleanup
 

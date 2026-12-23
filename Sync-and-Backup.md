@@ -80,7 +80,7 @@ The following items stay on each computer.
 - version history events in the **Journal** tab (install, keep, add, make default and remove dates belong to this computer; play sessions still sync)
 - install recipes
 - the one-time legacy ownership review state (each upgraded computer tracks its own review dismissal locally)
-- save backups, local cover files, cached covers and attached files
+- save backups and the **Save backup folder** setting (see [how to copy save backups yourself](Saves-and-Game-Tools#choose-the-save-backup-folder)), local cover files, cached covers and attached files
 - logins, passwords and file host accounts, including your DLsite sign-in and DLsite purchase list
 - **Local only** and **Use different sites on this device** (see [Choose your sites](Getting-Started#choose-your-sites)). Sync changes the shared **Sites** list, but a computer with its own list keeps using it until you click **Use shared sites**.
 
