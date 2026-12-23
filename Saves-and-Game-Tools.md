@@ -56,7 +56,10 @@ Press **F10** in the built-in HTML player to edit live story variables. Go to an
 - **Save editor**: edits gold, items, actors, switches, variables or the raw save data. It is below the save backups. See [RPG Maker save editor](#rpg-maker-save-editor).
 
 ![The RPG Maker save editor](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/save-editor.png)
-- **Plugins**: turns plugins on or off, with a backup and a one-click restore. The list warns you about missing files and duplicates. For MZ games, it also checks the dependencies and load order. A game update does not keep your plugin changes.
+- **Plugins**: turns plugins on or off, adds `.js` plugin files, and removes plugins that wLib added, with a backup (`js/plugins.js.wlib-backup`) and a one-click restore. The list warns you about missing files and duplicates, and for MZ games it also checks declared dependencies and load order.
+  - **Add plugin**: choose a `.js` file or pick a plugin you added before from your device-local **Plugin shelf**. wLib shows a preview with the plugin's name, description, declared engine, number of settings, and any warnings before changing any file. New entries use the plugin's default settings; to change a plugin's settings, edit `js/plugins.js` by hand.
+  - **After a game update**: before wLib installs an update, it saves the current entries of plugins you added here (including settings you changed by hand in `js/plugins.js`). After the update, or after restoring the plugin list, the card names those plugins and offers **Add again** (or **Dismiss**).
+  - **Remove**: takes a plugin that wLib added out of `js/plugins.js` and deletes its file if wLib wrote it. The copy on your plugin shelf stays.
 
 ## RPG Maker XP, VX and VX Ace
 
