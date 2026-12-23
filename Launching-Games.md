@@ -146,6 +146,25 @@ These tools are optional. Install them with your system's package manager. A too
 
 **Gamescope** can scale small games to your screen. Scaling needs **Fullscreen** or an **Output resolution**. When gamescope is on for a game, **Advanced** also shows the gamescope options for that game. Empty fields use the values from **Settings**.
 
+## GOverlay (Linux)
+
+[GOverlay](https://github.com/benjamimgois/goverlay) sets up tools such as MangoHud, OptiScaler and ReShade for your games. GOverlay 2.1 or newer finds wLib games through their Steam shortcuts, so you do not need to add game folders by hand.
+
+1. In wLib, go to **Settings > Steam**. Under **Games in Steam**, choose **All installed games** or **Only marked games**. See [[Steam and Steam Deck]].
+2. Close Steam, so that wLib can add the shortcuts.
+3. Open GOverlay and select the game on the **Games** page. Choose **Custom** at the top right to give this game its own settings.
+4. Set the options, click **Apply**, then **Copy**.
+5. In wLib, open the game and paste the command into **Command-line arguments** on the **Launch** tab. Type a space and `%command%` after it:
+
+   `/home/you/.local/share/goverlay/bgmod/bgmod %command%`
+
+You can now start the game from wLib or from Steam. The command is the same for every game, and later changes in GOverlay do not need a new one.
+
+- **Do not leave out `%command%`.** GOverlay does not add it for these games. Without it, the game starts but the GOverlay settings do nothing.
+- **Paste the command in wLib, not in Steam.** wLib uses the launch options of its Steam shortcuts to recognize them.
+- **Turn off Run in sandbox for the game.** GOverlay's files are not available in the sandbox, so the game does not start.
+- **Display server:** the **Tweaks** switch in GOverlay can make the game use Wayland, whatever you chose in wLib. Turn it off if the game has display problems.
+
 ## EasyRPG Player (RPG Maker 2000 and 2003)
 
 [EasyRPG Player](https://easyrpg.org) plays RPG Maker 2000 and 2003 games (the games with `RPG_RT.exe`) without Wine.
