@@ -148,17 +148,27 @@ These tools are optional. Install them with your system's package manager. A too
 
 ## GOverlay (Linux)
 
-[GOverlay](https://github.com/benjamimgois/goverlay) sets up tools such as MangoHud, OptiScaler and ReShade for your games. GOverlay 2.1 or newer finds wLib games through their Steam shortcuts, so you do not need to add game folders by hand.
+[GOverlay](https://github.com/benjamimgois/goverlay) sets up tools such as MangoHud, OptiScaler and ReShade for your games. It works with wLib games with or without Steam. You need GOverlay 2.1 or newer.
 
-1. In wLib, go to **Settings > Steam**. Under **Games in Steam**, choose **All installed games** or **Only marked games**. See [[Steam and Steam Deck]].
-2. Close Steam, so that wLib can add the shortcuts.
-3. Open GOverlay and select the game on the **Games** page. Choose **Custom** at the top right to give this game its own settings.
-4. Set the options, click **Apply**, then **Copy**.
-5. In wLib, open the game and paste the command into **Command-line arguments** on the **Launch** tab. Type a space and `%command%` after it:
+### Add your games to GOverlay
+
+Choose one way:
+
+- **Without Steam:** on the **Games** page of GOverlay, click **+ Add Folder** and choose the folder that holds the game's folder. wLib normally installs games as `developer/game/version`, so choose the developer's folder. GOverlay then shows each game in it, and keeps your settings when wLib installs a new version there. If you choose your whole library folder, GOverlay shows one entry per developer instead of one per game.
+- **With Steam shortcuts:** in wLib, go to **Settings > Steam** and set **Games in Steam** to **All installed games** or **Only marked games**. Then close Steam, so that wLib can add the shortcuts. See [[Steam and Steam Deck]]. If you start a game from its Steam shortcut, your Steam friends can see its name.
+- **Same settings for all games:** add nothing. Set up **Global config** in GOverlay, and it applies to every game that has the command below.
+
+GOverlay does not need to know which `.exe` is the right one. It gets that from wLib when the game starts.
+
+### Turn it on for a game
+
+1. In GOverlay, select the game on the **Games** page. Choose **Custom** at the top right to give this game its own settings.
+2. Set the options, click **Apply**, then **Copy**.
+3. In wLib, open the game and paste the command into **Command-line arguments** on the **Launch** tab. Type a space and `%command%` after it:
 
    `/home/you/.local/share/goverlay/bgmod/bgmod %command%`
 
-You can now start the game from wLib or from Steam. The command is the same for every game, and later changes in GOverlay do not need a new one.
+Then start the game from wLib as usual. The command is the same for every game, and later changes in GOverlay do not need a new one.
 
 - **Do not leave out `%command%`.** GOverlay does not add it for these games. Without it, the game starts but the GOverlay settings do nothing.
 - **Paste the command in wLib, not in Steam.** wLib uses the launch options of its Steam shortcuts to recognize them.
