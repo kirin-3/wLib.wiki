@@ -2,6 +2,8 @@
 
 Click **Play** to start a game. In the Library, **Play** is on the cover: point to the game or move focus to it (on a touch screen it always shows). The game window has **Play** at the bottom. wLib records your playtime while the game runs. While running, **Play** changes to a red **Stop** button and asks for confirmation before stopping the game so unsaved progress is not lost by mistake.
 
+You can close wLib while you play. Choose **Keep running** when it asks, and it still records your playtime and makes the automatic save backup. It quits after the game closes. If you choose **Quit now**, the game goes on, but wLib no longer records your playtime. See [Close wLib during a download](Updates-and-Downloads#close-wlib-during-a-download) for all choices.
+
 You set the launch options for each game on two tabs of its window. Global defaults are in **Settings**.
 
 The **Launch** tab tells what starts:

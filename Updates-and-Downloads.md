@@ -68,7 +68,7 @@ By default wLib uses the rules above. You can choose a different site for the ve
 Click **Settings** on the **Updates** page.
 
 - **Automatic checks**: Weekly, Monthly or Off.
-- **Desktop notifications**: a notification after automatic checks, or after a manual check that ends while you are away (Linux).
+- **Desktop notifications**: a notification after automatic checks, or after a manual check that ends while you are away. On Windows, click the notification to open **Updates**.
 
 ![The Update settings window](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/update-settings.png)
 
@@ -294,9 +294,39 @@ Click **Settings** on the page, or go to **Settings > Downloads**, to set:
 - one speed limit for file hosts and torrents together, in KiB/s (Settings also shows it in MB/s)
 - whether downloads wait while you play a game, or while the computer runs on battery
 
+- **Download notifications**: a desktop notification when a download is ready to install or needs you, while you are not looking at wLib. On Windows, click it to open **Downloads**. This is on by default and syncs with your library.
+- **Keep the computer awake while downloading**: your computer does not go to sleep by itself while a download runs. The screen still turns off, and you can still choose Sleep yourself. This is off by default and does nothing on battery power.
+
 If a game is running, wLib waits. It tells you to close the game before it installs the update.
 
 With **Local only** on (see [Use only local data](Getting-Started#use-only-local-data)), downloads wait and keep their partial files. The page says **Downloads wait because Local only is on**. Choose **Download now**, **Resume** or **Retry** on a download and then **Allow once** to run that one download. It does not retry by itself, and a finished torrent does not seed: you can install it at once. Torrents that were seeding stop until you turn **Local only** off.
+
+### Close wLib during a download
+
+When you close the window while a download runs, wLib asks what to do:
+
+![The question when you close wLib](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/close-question.png)
+
+- **Keep running**: the window closes and wLib finishes the download. Then it quits by itself.
+- **Quit now**: wLib quits. The download continues the next time you start wLib. A few hosts, such as MEGA, cannot continue a download: it then starts over, and the question says so.
+- **Cancel**: the window stays open.
+
+wLib asks the same for installs, imports, save backups and running games. If nothing runs, it quits without a question. It does not ask for update checks, sync, or the download of Proton and other tools.
+
+To set an answer for every time, select **Remember my choice**, or go to **Settings > Advanced > When I close the window**:
+
+| Choice | What happens |
+|---|---|
+| **Ask if something is running** | wLib asks. This is the default. |
+| **Finish the work, then quit** | The window closes. wLib quits when the work is done. |
+| **Always keep in the tray** | The window closes and wLib stays in the tray until you quit it there. |
+| **Always quit** | wLib quits and stops the work. Downloads continue or start over at the next start. |
+
+### The tray icon
+
+While wLib runs without its window, its icon is in the system tray (on Windows, it can be behind the **^** arrow). Click the icon to open the window. Its menu shows what runs, and has **Pause all downloads**, **Recent games** to start a game, and **Quit wLib**.
+
+Some desktops, such as GNOME, have no tray. See [Troubleshooting](Troubleshooting#wlib).
 
 ## Install from an archive
 

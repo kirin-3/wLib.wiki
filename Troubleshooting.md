@@ -44,6 +44,16 @@ An earlier wLib has not closed yet. When you start wLib again, it waits up to 45
 2. If the message comes back, stop wLib in the Task Manager (Windows) or the system monitor (Linux). Then start wLib.
 3. If this happens often, send the app log in a bug report. See [Logs](#logs).
 
+**I closed wLib, but it still runs.**
+It finishes a download, an install or another job, or it waits for your game to close. Then it quits by itself.
+1. Click the wLib icon in the tray to open the window. On Windows, it can be behind the **^** arrow.
+2. To stop it at once, right-click the icon and choose **Quit wLib**.
+3. To change what closing does, go to **Settings > Advanced > When I close the window**.
+
+**There is no tray icon (GNOME).**
+GNOME has no tray by default. wLib then shows a notification when it keeps running without its window. Start wLib again to open the window. **Always keep in the tray** is not available in this case.
+To get a tray, install the GNOME extension **AppIndicator and KStatusNotifierItem Support**. Then restart wLib.
+
 **wLib says "Port 42001 is in use".**
 wLib shows its window through port 42001 on your computer. An earlier wLib that did not close may still use this port, or another program uses it.
 1. Stop all wLib processes in the Task Manager (Windows) or the system monitor (Linux), then start wLib.
