@@ -19,6 +19,25 @@ wLib stays on software rendering until you change it. To try the GPU again, for 
 3. If wLib crashes again, it switches back to software rendering at the next start.
 On Linux, wLib also uses software rendering when it finds no usable GPU, or when you start it with `LIBGL_ALWAYS_SOFTWARE=1`. **Diagnostics** shows this reason too. The details are in `renderer-diagnostics.log` in the data folder.
 
+**wLib says "wLib's data folder is missing".**
+You chose a data folder on another drive, and wLib cannot find your library there. wLib does not make a new library in its place.
+1. Connect the drive and wait until your system shows it.
+2. Click **Retry**.
+If the drive is lost, click **Choose another folder…** or **Use default folder**. wLib asks before it starts with a new library. To get your games back, import a [backup file](Sync-and-Backup#backup-file) or use Sync.
+
+**My library is empty after I installed an older wLib.**
+Versions 2.0.0 and older do not know the **Data folder** setting. They open the default folder. Your library is still in the folder that you chose. Install the newer version again, and it opens your library.
+
+**My library is empty after I deleted the default data folder.**
+That folder holds `data-location.json`, the file that names your data folder. Your library is still in the folder that you chose. Go to **Settings > Advanced > Data folder**, choose that folder again, and click **Use it and restart**.
+
+**wLib says "wLib is moving its data".**
+wLib copies its data to the folder that you chose. It starts again by itself when that is done. If you start a game from Steam at that time, wait and start it again.
+
+**wLib could not delete some old files after a move.**
+Your library is complete in the new folder. **Settings > Advanced > Data folder** shows where the old files are. wLib tries again at each start.
+If another wLib used the old folder in the meantime, wLib leaves that folder as it is.
+
 **wLib says that another wLib is still running or closing.**
 An earlier wLib has not closed yet. When you start wLib again, it waits up to 45 seconds for the earlier wLib to close. Then it opens normally.
 1. Wait a moment and start wLib again.
@@ -87,6 +106,8 @@ Data folder:
 |---|---|
 | Linux | `~/.local/share/wLib` |
 | Windows | `%LOCALAPPDATA%\wLib` |
+
+If you chose another folder in **Settings > Advanced > Data folder**, the data is there. **Diagnostics** shows the path.
 
 ## Report a bug
 

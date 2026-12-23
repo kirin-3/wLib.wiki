@@ -117,3 +117,29 @@ A game row can show these flags. The line under the path tells you what to do.
 ## Optional recount after game changes
 
 In **Settings → Library**, you can turn on **Count a game's size again after install, update or move** (off by default, stored on this device only). When enabled, wLib recounts only that changed game in the background at low priority when on mains power (never on battery or while a game runs).
+
+## Change the data folder
+
+wLib keeps its library, settings, covers, save backups, the Wine prefix, Proton builds and downloads in one data folder. You can move this folder to another drive, on Linux and Windows.
+
+1. Go to **Settings > Advanced > Data folder**.
+2. Click **Browse** and choose a folder. If the folder already has other files in it, wLib makes a `wLib` folder inside it.
+3. Read the question. It shows the size of the data and the final path. Click **Move and restart**.
+
+wLib closes, shows the progress, and starts again. You can click **Cancel** while it copies. wLib checks the copy first and deletes the old one only after your library has opened in the new folder. If something goes wrong, for example a power cut, your complete library stays in use, and wLib tells you what happened.
+
+To go back, click **Use default folder**.
+
+Good to know:
+
+- **Games stay where they are.** Only wLib's own data moves. Games in your library folders do not.
+- **The folder already has a wLib library?** wLib asks if you want to use it. It copies and merges nothing. Use this after you installed your system again.
+- **wLib waits for running work.** Close your games and let installs finish first. Paused downloads continue after the move.
+- **Network drives do not work.** The library can be damaged there. To use wLib on more than one computer, use [Sync](Sync-and-Backup#sync).
+- **Linux: use a drive with a Linux file system** (for example ext4 or btrfs). exFAT cannot hold a Wine prefix.
+- **Your saved logins are in this folder.** wLib warns you when other users of the computer may be able to read the new folder.
+- **Steam shortcuts and the browser extension still work.** Their files stay in the default folder.
+- **Keep the default folder, also when it looks almost empty.** It holds the small file `data-location.json`, which tells wLib where your data is.
+- If you start wLib with the variable `WLIB_DATA_DIR`, wLib uses that folder and you cannot change it in Settings.
+
+If the drive is not connected when you start wLib, see [Troubleshooting](Troubleshooting#wlib).

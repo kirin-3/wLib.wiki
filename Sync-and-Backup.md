@@ -56,6 +56,8 @@ Go to **Sync**. Choose a **Sync location**:
 
 Do the same on each computer.
 
+> **Do not share one data folder between computers.** Do not put wLib's [data folder](Storage#change-the-data-folder) in a folder that Dropbox, Syncthing or a similar program copies, and do not put it on a network drive. That can damage your library. Use Sync: each computer keeps its own data folder, and only the sync file is shared.
+
 ![The Sync page](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/sync.png)
 
 *1: Sync location. 2: Restore an earlier library.*

@@ -16,9 +16,18 @@ Download wLib from the [Releases](https://github.com/kirin-3/wLib/releases) page
 ## Windows
 
 - **Installer** (`wLib-<version>-windows-x64.msi`): installs for your user account and adds a Start Menu shortcut. wLib can update itself (see [Update wLib](#update-wlib)). You can also install a new version over the old one.
+  - On a first install, the setup asks for the **Data folder**. Keep the default, or choose a folder on another drive of your computer. If you already have a library, the setup does not ask and your library stays where it is.
 - **Portable** (`wLib-<version>-windows-x64-portable.zip`): extract it to any folder and run `wLib.exe`. Put the folder where your user can write (not in `Program Files`), so wLib can update itself.
 
 You do not need Python, Wine or other software.
+
+To install without questions and with another data folder, run this in a terminal:
+
+```powershell
+msiexec /i wLib-<version>-windows-x64.msi /qn WLIBDATAFOLDER="D:\wLib"
+```
+
+wLib checks the folder at its first start. If it cannot use the folder, it says why and lets you choose another one. If you already have a library, wLib ignores the option.
 
 The builds are not signed yet. The first time, Windows shows **Windows protected your PC**. Click **More info**, then **Run anyway**. Each download has a SHA-256 checksum, so you can check the file.
 
@@ -111,6 +120,8 @@ On Windows, and on Linux drives that do not allow characters such as `<>:"|?*` (
 | Windows | `%LOCALAPPDATA%\wLib` |
 
 All Linux formats use the same folder. You can change from one format to another (for example, from AppImage to Flatpak) and keep your library.
+
+You can put the data on another drive. See [Change the data folder](Storage#change-the-data-folder).
 
 ## Next step
 
