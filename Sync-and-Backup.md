@@ -69,6 +69,7 @@ Sync carries the following information between computers.
 - series and positions
 - collections, playtime and journal sessions
 - general settings (including whether first-run setup is finished, so other computers skip the setup guide once you finish it; sync and imports never reset a finished setup state)
+- the [Hidden list](Discover#hide-games) of Discover. A restore, an import or **Merge once** adds the entries of the file and removes none of yours. A sync that uses a newer file makes your list the same as the file, so an entry you removed on one computer is removed on the others too. A file from wLib 2.0 or older has no Hidden list, so your list stays as it is
 - your field orders, and for each game the sites it follows per field and the values you copied (see [Field sources](Getting-Started#field-sources))
 - where versions and status come from, for all games and per game (see [Choose where updates and status come from](Updates-and-Downloads#choose-where-updates-and-status-come-from)). Each computer keeps its own check history. Forum versions and status flags still sync for compatibility.
 

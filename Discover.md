@@ -50,11 +50,11 @@ Click **Discover** in the sidebar.
 | **Status** | Ongoing, Completed, On hold or Abandoned. For a visual novel with no F95Zone or LewdCorner thread, the status comes from VNDB: finished is Completed and cancelled is Abandoned. The number next to each status counts the whole catalog, not the games that your other filters show. |
 | **F95 rating** | A minimum rating: **3.5+**, **4.0+** or **4.5+**. Click the picked rating again to clear it. It uses the same number as the star on each card: the weighted rating, or the F95 rating when the number of reviews is not known yet. |
 | **Engines** | Ren'Py, RPGM, Unity and others. Click an engine to show only its games. You cannot exclude an engine. |
-| **Tags** | F95Zone and LewdCorner tags. Click a tag to require it. Click it again to clear it. Exclude a tag to hide the games with it. Use the **All of** / **Any of** switch next to the heading to match games with every included tag (**All of**, default) or at least one included tag (**Any of**). Excluded tags always hide matching games. |
+| **Tags** | F95Zone and LewdCorner tags. Click a tag to require it. Click it again to clear it. Exclude a tag to hide the games with it. Use the **All of** / **Any of** switch next to the heading to match games with every included tag (**All of**, default) or at least one included tag (**Any of**). Excluded tags always hide matching games. An excluded tag is a filter that **Clear all** removes. To leave a tag out for good, [hide it](#hide-games). |
 
 Click a section name, for example **Tags**, to close or open that section. wLib remembers which sections are open. The words beside a section name tell how its values combine: **any of** or **one of** (and **Tags** has the **All of** / **Any of** switch). A section with filters on shows **×** beside its name: click it to clear only that section. **Clear all** resets **Tags** back to **All of**.
 
-**Tags** shows the 12 tags with the most games. Click **Show all** to see every tag, and **Show fewer** to go back. Tags that you included or excluded always show. **Search all tags** searches every tag, also the ones that show only after **Show all**.
+**Tags** shows the 12 tags with the most games. Click **Show all** to see every tag, and **Show fewer** to go back. Tags that you included or excluded always show. **Search all tags** searches every tag, also the ones that show only after **Show all**. A tag on your [Hidden list](#hide-games) shows only in a search or after **Show all**, with a crossed-out eye. You cannot use it as a filter: click it to open the Hidden list.
 
 The **Sources** and **Tags** pills work as in the Library filter pane:
 
@@ -63,7 +63,7 @@ The **Sources** and **Tags** pills work as in the Library filter pane:
 
 The active filters show as chips below the number of games. An excluded filter shows a minus sign, for example **−NTR**. Click the **×** on a chip to remove that filter. Click **Clear all** next to the chips, or **Clear all** in the filter pane (at the top, or at the bottom when the filters open over the games), to remove all filters.
 
-If no game matches, Discover tells you the search text and the filters that are on. Click **Clear search** to remove the search text, or **Clear filters** to remove the filters.
+If no game matches, Discover tells you the search text and the filters that are on. Click **Clear search** to remove the search text, or **Clear filters** to remove the filters. If hidden games match, it also tells you how many. Click **Show hidden** to see them.
 
 While Discover loads new results, the games that you see dim and a small spinner shows next to the number of games. If Discover cannot search the catalog, it shows a message instead of the games. Click **Try again**. Your search and filters stay.
 
@@ -91,8 +91,39 @@ Right-click a card to see its actions. With the keyboard, select the card and pr
 | **Open in library** | Shows for a game that is in your library or on your wishlist, in place of **Add to wishlist**. |
 | **Open F95 thread** / **Open LC thread** | Opens the thread in your browser. Shows only when the game has that thread. |
 | **Copy F95 thread link** / **Copy LC thread link** | Copies the thread link. Shows only when the game has that thread. |
+| **Hide this game** | Leaves the game out of Discover. See [Hide games](#hide-games). |
+| **Hide developer “…”** | Leaves out every game with this developer. Shows only when the card has a developer. |
+| **Unhide this game** / **Unhide developer “…”** / **Unhide tag “…”** | Shows for a hidden game, one for each entry that hides it. |
 
 Press **Esc** (or **B** on a controller) to close the menu.
+
+### Hide games
+
+You can hide games, developers and tags that you do not want to see. Discover leaves them out of every search, filter and sort, also after a restart. **Clear filters** and **Clear all** do not bring them back.
+
+Hiding changes only Discover. Your Library, update checks, downloads and **Add game** work as before, also for a hidden game.
+
+- **A game:** open the [card menu](#card-menu) and choose **Hide this game**. Or open the game and click **Hide…**. The game stays hidden when a later catalog finds it on more sites.
+- **A developer:** choose **Hide developer** in the same menus. This hides every game that has this name as a developer on one of its sites. Upper and lower case, accents and punctuation do not matter, but the whole name must match: "Miel" does not hide a game by "Norn/Miel/Cybele".
+- **A tag:** open a game, click one of its **Tags** and choose **Hide tag**. This hides every game with that F95Zone or LewdCorner tag. With the keyboard, press **Tab** to go to the tags and the arrow keys to move between them. A game without a forum thread has no such tags, so a hidden tag does not hide it.
+
+A message tells you what is hidden and, for a developer or a tag, how many games that is. Click **Undo** to take it back.
+
+Some developers use more than one name, for example a Japanese and an English one. If you still see games of a hidden developer, add the other name in the Hidden list.
+
+**See hidden games.** The number of hidden games that match shows next to the number of games, for example **88 games · 12 hidden**. Click **Show hidden** to see them too. Their covers are dim, and a label says why each game is hidden. Open the card menu, or click **Unhide…** in the game window, to unhide a game. **Show hidden** is off again after you restart wLib.
+
+**Change the list.** Click **Hidden list** above the games.
+
+![The Hidden list window](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/discover-hidden.png)
+
+*1: the hidden games, developers and tags. 2: search. 3: remove an entry from the list. 4: hide a developer or tag from the catalog.*
+
+- Type in the search to find an entry. On **Developers** and **Tags**, the search also lists names from the catalog with their number of games. Click **Hide** to add one.
+- Click **Remove** to show the games again. **Undo** puts the entry back.
+- On a controller, press **LB** and **RB** to change the tab. After a change, press **X** to undo it.
+
+The list is part of your general settings, so exports, backups and [sync](Sync-and-Backup#what-syncs) include it.
 
 ## Look at a game
 
@@ -100,9 +131,9 @@ Click a card to open the game.
 
 ![A game in Discover](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/discover-preview.png)
 
-*1: Add to wishlist. 2: Download game.*
+*1: Add to wishlist. 2: Download game. 3: hide the game or its developer.*
 
-The title, the buttons and the close button stay at the top of the window when you scroll. Under the title, one line shows the status, the version, the date of the last update and the engine, for example **Ongoing · v0.8.1 · Updated 2026-07-30 · Ren'Py**. For an installed game, the version is on the line under the buttons instead. Below them are the cover, the screenshots, the tags (and, for DLsite games, the DLsite genres under their own label), the overview and the details, such as developer, version and status. A long overview shows its first lines only. Click **Show more** to read all of it, and **Show less** to fold it again. **Found on** lists each site with the game. When a site uses a different title, for example the Japanese title on DLsite, that title shows under the site name. Click **Open** to open that page in your browser. Click the copy button next to **Open** to copy the link of that page. **Open** and the copy button are at the right side of each row.
+The title, the buttons and the close button stay at the top of the window when you scroll. Under the title, one line shows the status, the version, the date of the last update and the engine, for example **Ongoing · v0.8.1 · Updated 2026-07-30 · Ren'Py**. For an installed game, the version is on the line under the buttons instead. Below them are the cover, the screenshots, the tags (click one to [hide it](#hide-games); and, for DLsite games, the DLsite genres under their own label), the overview and the details, such as developer, version and status. A long overview shows its first lines only. Click **Show more** to read all of it, and **Show less** to fold it again. **Found on** lists each site with the game. When a site uses a different title, for example the Japanese title on DLsite, that title shows under the site name. Click **Open** to open that page in your browser. Click the copy button next to **Open** to copy the link of that page. **Open** and the copy button are at the right side of each row.
 
 wLib opens links in a normal browser window. Your browser does not let other apps open a link in a private (incognito) window. To read a thread in a private window, copy its link and paste it into that window.
 
