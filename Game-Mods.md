@@ -73,6 +73,19 @@ When wLib installs an update of the game, it turns **all mods off** first. Then:
 - **Replaces N files that the update changed** shows when the update changed a game file that the mod replaces. Old versions of these files can break the game.
 - Click **Turn the same mods on** to turn on the mods that were on before. When a mod replaces changed files or was made for another version, wLib asks first and names each mod with its reason.
 
+### Files you added by hand
+
+Did you copy files into the game folder yourself, for example a translation or a patch? wLib finds them when you update the game:
+
+- The **Install update** window lists the files that you added. **Keep the added files** is ticked.
+- After the update, the files are a mod with the name **Added files from …** in the **Mods** tab. The mod is off. Turn it on when you want the files back in the game, or remove it.
+- The window also lists game files that you changed. wLib does not keep these changes.
+- Links, and files outside the folder of the game's launcher, cannot be in a mod. The window lists them, and they are not kept.
+
+wLib knows the original files only for versions that it installed from an archive, a download or a torrent. For other versions the window says that it cannot tell which files you added. If you added files there, choose **Keep as previous version**.
+
+Saves, logs, caches and files from wLib's own tools do not count as added.
+
 ## Install recipes
 
 A recipe is a small file that lists the mod files of a game setup (for example "English translation + uncensor"), their checksums, and where each one goes. It holds no game or mod files. You download the files yourself, and wLib puts them in the right place in one step.
