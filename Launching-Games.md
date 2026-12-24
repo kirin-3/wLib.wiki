@@ -27,6 +27,10 @@ A game can have more than one executable, for example a 32-bit and a 64-bit vers
 
 If wLib cannot find the game file, the game window shows **Choose executable…** in place of **Play** and says **The game file was not found**. The file was moved or deleted, or its drive is not connected. Correct the path in the **Launch** tab, or open the arrow menu to download or install the game again. When the file is back, **Play** returns.
 
+### Seasons, episodes and other parts
+
+A launch target can also be a part of the game, for example **Season 2**. The launch selector lists parts right after the default one, in order. **Play** starts the default part. Choose **Make default** in the **Launch** tab to start another one. To turn a launch target into a part, choose **Edit** and then **Mark as part**. See [[Game Versions]].
+
 ### Version targets
 
 An additional launch target can also store a version number so one library entry can hold several versions on disk:

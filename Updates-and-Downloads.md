@@ -185,7 +185,7 @@ wLib reads the thread's download area and sorts the builds:
 
 - **First**: the builds for your system. The normal (full) build comes first. A **Compressed** build is a smaller download of the same version, usually with lighter images and video. Patches come last.
 - **Other platforms**: builds for Mac, Android or iOS. Closed at the start.
-- **Other builds and episodes**: other editions (for example a 4K edition) and other episodes or chapters. Closed at the start. When a thread lists several episodes, the episode that matches the thread's version is the normal build.
+- **Other builds and episodes**: other editions (for example a 4K edition) and other episodes or chapters. Closed at the start. When a thread lists several episodes, the episode that matches the thread's version is the normal build. You can install another episode or season beside it, see [[Game Versions]].
 - **Older versions**: builds in an "Old versions" spoiler or under an "Old versions" line. Each shows its section and label, for example "Old versions · v0.5". Closed at the start.
 - **Additional files**: mods, cheats, walkthroughs, save files, translations, soundtracks and other extras from the thread. Closed at the start. Shows only for an installed game. For a wishlisted game, a line says to install the game first to add mods.
 
@@ -290,6 +290,7 @@ Go to **Settings > Downloads > Torrents**.
 - Change the order, or start a download now.
 - **Pause all** and **Resume all**.
 - If a download fails, wLib tells you why and what to do next.
+- You can download several seasons or episodes of one game at the same time. Each row shows its part, and a part you do not have yet shows **Install part** when it is ready.
 - A mod download shows **Add as mod** when it is ready, not **Install update**. See [[Game Mods]].
 
 After a restart, Pixeldrain and MEGA downloads can reuse their saved address. If a download needs a new F95Zone link, choose **Continue in browser** on the row, then press **Continue** on the F95Zone page.
@@ -373,6 +374,14 @@ Supported formats:
 `.7z` and `.rar` need extra software. See [Optional software](Installing#optional-software).
 
 When you choose **Update this game**, wLib moves your saves to the new version and removes the old version by default, or keeps it as a previous version if you choose. It also finds matching archives in your **Browser downloads folder**.
+
+### Install another season or episode
+
+When a thread has several seasons, episodes or parts, one library game can hold them all. Choose **Install part** on the finished download, or **Install update from archive…** for a file you have, and check that **Add as another part** is chosen. wLib asks you to choose when it cannot tell which part a file is.
+
+For a part that you download in your browser, wLib looks for a file that names the same part. If the file has only the game's name, wLib asks on the **Downloads** page whether it is the download for that part.
+
+See [[Game Versions]] for the steps.
 
 ### Install another version
 

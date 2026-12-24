@@ -31,7 +31,7 @@ Checked on 2026-12-23 for wLib 2.0.0 and LewdCorner Launcher 1.3.2. If something
 - Machine translation of Unity games
 - A hide key (on Windows it also hides the taskbar button, even while a game is in front) and plain mode (no pictures)
 - Search games and actions with **Ctrl+K**
-- Games in parts: pick the seasons, episodes or specials to download, each with its own **Play**, status and play time under one game
+- A status and play time for each season or episode of a game in parts (wLib shares them between the parts)
 - Group the library by status, engine, developer, tag and more, a table with the columns you choose, and saved views
 - Hide single games from the library, and a Home page
 - Portable mode on Windows: data next to the app (the wLib .zip keeps its data in your user folder)
@@ -96,7 +96,7 @@ Checked on 2026-12-23 for wLib 2.0.0 and LewdCorner Launcher 1.3.2. If something
 | Multiple executables per game | ✅ | ⚠️ one program per game, or one for each part of a game in parts |
 | Games from other sites | ✅ details from 8 sites; a game with no site needs only a title | ⚠️ games that are not linked to LewdCorner stay in the library with no updates |
 | Bulk folder import | ✅ (+ matches the games with the catalog, offline) | ✅ (+ finds the game by its files; can put games in collections named after their folder) |
-| Games in parts | ⚠️ series: the games of one series in order, each its own game | ✅ seasons, episodes and specials under one game; each part has its own **Play**, version, status and play time |
+| Games in parts | ⚠️ seasons, episodes and other parts in one game, each with its own **Play** and version; play status and play time are shared | ✅ seasons, episodes and specials under one game; each part has its own **Play**, version, status and play time |
 | Hide games | ⚠️ tag filters | ✅ hide single games; a filter shows them again |
 | Home page | ❌ (the Library opens) | ✅ continue playing, play stats, updates, suggestions; you choose the page it starts on |
 | Thread screenshots | ✅ (+ your own screenshot links; optional screenshots from Steam, DLsite, VNDB and itch.io) | ✅ |

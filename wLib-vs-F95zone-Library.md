@@ -90,7 +90,7 @@ Checked on 2026-12-23 for wLib 2.0.0 and F95zone Library 1.11.20. If something h
 | Multiple executables per game | ✅ | ✅ "More ways to play" |
 | Games from other sites | ✅ details from 8 sites; a game with no site needs only a title | ⚠️ games that are not linked to F95 stay in the library with no updates |
 | Bulk folder import | ✅ (+ matches the games with the catalog, offline) | ✅ (+ watches your games folders for new games) |
-| Games in parts | ⚠️ series: the games of one series in order, each its own game | ✅ parts of one game as one card |
+| Games in parts | ✅ seasons, episodes and other parts in one game, plus series for separate games | ✅ parts of one game as one card |
 | Hide games | ⚠️ tag filters | ✅ hide single games, or games with chosen F95 tags or prefixes |
 | Home page | ❌ (the Library opens) | ✅ rows on the Library page that you arrange: continue playing, Play next, news, shelves |
 | Thread screenshots | ✅ (+ your own screenshot links; optional screenshots from Steam, DLsite, VNDB and itch.io) | ✅ up to 16 pictures from the thread |

@@ -19,7 +19,7 @@ Checked on 2026-12-23 for wLib 2.0.0 and XLibrary 3.25.2. If something here is o
 - xdelta patches and patch programs, with one-click undo
 - Game locale for Chinese and Korean games, not only Japanese
 - Install game updates with no click, and restore your saves when you roll back to an older version
-- Game parts (seasons, books, patched builds), each with its own versions
+- Several versions of each part of a game (wLib keeps previous versions of the part that **Play** starts)
 - More file hosts: Mediafire and Google Drive in the app, about 17 others in an app window, itch.io purchases and a JDownloader hand-off
 - Quick hide: one shortcut hides the app and the running game. Also a PIN lock, hidden games and blurred 18+ covers
 - Plugins and a plugin catalog
@@ -75,7 +75,7 @@ Checked on 2026-12-23 for wLib 2.0.0 and XLibrary 3.25.2. If something here is o
 | Playtime tracking | ✅ | ✅ |
 | Per-version play journal | ✅ (+ when each version was installed, kept or removed) | ✅ |
 | Multiple executables per game | ✅ | ✅ |
-| Game parts (seasons, books) | ⚠️ series: the games of one series in order, each its own game | ✅ each part has its own versions |
+| Game parts (seasons, books) | ✅ each part has its own folder and version, plus series for separate games | ✅ each part has its own versions |
 | Bulk folder import | ✅ (+ matches the games with the catalog, offline) | ✅ (with undo) |
 | Thread screenshots | ✅ (+ your own screenshot links; optional screenshots from Steam, DLsite, VNDB and itch.io) | ✅ (+ custom screenshots) |
 | Browse full catalog (not just library) | ✅ Discover: search, filters (site, status, F95 rating, engine, tags), sort, hide games you have; one card per game across sites | ✅ Showcase, similar games, community reviews |

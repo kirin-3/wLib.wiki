@@ -38,6 +38,41 @@ To install a second build next to your default version:
 
 See [[Updates and Downloads]] for folder naming details.
 
+## Seasons, episodes and other parts
+
+Some threads offer a game in parts, for example **Season 1**, **Season 2** and **Season 3**. You can install several parts in one library game. They share the card, play status, play time, cover and details.
+
+### Install another part
+
+1. Download the part you want, as described in [[Updates and Downloads]], and open the install window.
+2. wLib chooses for you when it can:
+   - **Update this game**, when you already have that part. Only that part's folder is replaced.
+   - **Add as another part**, when you do not have it yet.
+   - Nothing, when it cannot tell which part the file or your installed game is. Choose one yourself. **Install** stays off until you do.
+3. Check **Name of this part**. If the installed part has no name yet, enter that name too, for example `Season 2`.
+4. **Start this part with Play** is on for the newest part and off for older parts. Change it if you like.
+5. Check **Installs to** and choose **Install part**.
+
+Each part has its own folder. Installing, updating or uninstalling one part does not change the files, saves inside the folder, or mods of the others.
+
+### Play and manage parts
+
+- The launch selector in the library lists the part that **Play** starts first, then the other parts in order.
+- In **Game Detail > Launch**, each part has **Play**, **Make default** (with **Undo**) and **Uninstall this part…**.
+- **Make default** only changes what **Play** starts. The installed version and the update mark of the game stay the same.
+- The installed version shown in the library belongs to the newest part you have. An older part shows its own version in the **Launch** tab. Enter it when you install the part, or leave it empty.
+- **Previous versions to keep per game** never removes a part.
+
+### Use parts you already have on disk
+
+- **From Add game**: paste the thread's link and choose the file. When the thread is in your library already, choose **Add this file to it as a part…** and enter the names.
+- **From a separate library entry**: open that entry and paste the thread's link in **Info**. wLib says which game has the thread and offers to add this entry's file to it. You can then remove the separate entry.
+- **From a launch target**: in **Game Detail > Launch**, choose **Edit** and then **Mark as part**. **Not a part** turns it back.
+
+None of these move or change files.
+
+Parts stay on this computer. JSON backups include them, [[sync|Sync and Backup]] does not.
+
 ## Launch a version and roll back
 
 When a game has extra versions:
@@ -60,7 +95,7 @@ See [[Saves and Game Tools]].
 
 ## Files, storage and mods per version
 
-- **Uninstall one version**: click **Uninstall this version…** beside a version target in **Game Detail > Launch** or under **Other versions** in [[Storage]]. Only that version's folder is removed (with an Undo offer); the default version stays installed.
+- **Uninstall one version**: click **Uninstall this version…** (or **Uninstall this part…**) beside it in **Game Detail > Launch** or under **Other versions** in [[Storage]]. In games with parts, that group is named **Other parts and versions**. Only that version's folder is removed (with an Undo offer); the default version stays installed.
 - **Forget one version, but keep its files**: click **Remove from list** beside the version in **Game Detail > Launch**. wLib tells you where the files stay. It does not delete them.
 - **Uninstall or Move the whole game**: **Uninstall…** lists and removes every version folder of the game; **Move…** moves every version folder together.
 - **Storage**: expand **Other versions** under a game row on the [[Storage]] page to see each extra version's disk size.
