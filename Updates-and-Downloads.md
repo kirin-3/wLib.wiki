@@ -65,12 +65,24 @@ By default wLib uses the rules above. You can choose a different site for the ve
 
 ### Automatic checks and notifications
 
-Click **Settings** on the **Updates** page.
+Click **Update settings** on the **Updates** page.
 
-- **Automatic checks**: Weekly, Monthly or Off.
+- **Automatic checks**: how often wLib checks your library by itself.
+  - **Every start**: each time you start wLib. If wLib stays open, it checks again every 24 hours.
+  - **Daily**, **Weekly** or **Monthly**.
+  - **Off**: wLib checks only when you ask it to.
 - **Desktop notifications**: a notification after automatic checks, or after a manual check that ends while you are away. On Windows, click the notification to open **Updates**.
 
 ![The Update settings window](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/update-settings.png)
+
+wLib also checks while it stays open, with or without its window. You do not have to start it again.
+
+- wLib never makes two automatic checks within one hour. If checks keep failing, it waits longer each time, up to a day. If you cancel an automatic check, the next one comes at its usual time.
+- After the computer wakes up, wLib waits a few minutes. Without a network, it waits until there is one.
+- **Local only** stops the automatic checks. See [Use only local data](Getting-Started#use-only-local-data).
+- The choice syncs with your other computers. wLib 2.0.0 and older do not know **Every start** and **Daily**. They check every week instead.
+
+wLib also looks once a day for a new version of itself. The sidebar and the tray menu then show it.
 
 ### When a source fails
 
@@ -326,7 +338,25 @@ To set an answer for every time, select **Remember my choice**, or go to **Setti
 
 While wLib runs without its window, its icon is in the system tray (on Windows, it can be behind the **^** arrow). Click the icon to open the window. Its menu shows what runs, and has **Pause all downloads**, **Recent games** to start a game, and **Quit wLib**.
 
+- **Check for game updates** does the same as **Check all games** on the **Updates** page. The window stays closed. A notification tells you the result.
+- **wLib** *version* **is available** opens the update card. It shows only when there is a new wLib version.
+
+After ten minutes in the tray, wLib frees most of the memory of its window. When you open the window again, it loads for a moment and shows the same page as before. wLib does not do this while something runs, or while you have a window, a selection or unsaved text open.
+
 Some desktops, such as GNOME, have no tray. See [Troubleshooting](Troubleshooting#wlib).
+
+### Start wLib when you log in
+
+1. Go to **Settings > Advanced**.
+2. Turn on **Start wLib when I log in**.
+3. Set **When I close the window** to **Always keep in the tray**. With another choice, wLib can quit when you close its window.
+
+wLib then starts in the tray, without its window, and does its automatic checks there. Click the tray icon to open it.
+
+- You can also turn the start off in the settings of your system: in the **Task Manager** under **Startup apps** (Windows), or in the autostart settings of your desktop (Linux). The switch in wLib shows the same.
+- If the desktop shows no tray within a minute, wLib opens its window.
+- If you have two copies of wLib, only one starts at login. Turn the switch on in the copy that you want.
+- The switch is not available when your desktop has no tray, when wLib runs from its source code, or when `WLIB_DATA_DIR` is set.
 
 ## Install from an archive
 

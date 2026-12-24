@@ -94,6 +94,13 @@ wLib checks each download against the `SHA256SUMS.txt` file of the release. A da
 
 More details: [Update wLib itself](Updates-and-Downloads#update-wlib-itself).
 
+## Start wLib with your computer
+
+Turn on **Settings > Advanced > Start wLib when I log in**. See [Start wLib when you log in](Updates-and-Downloads#start-wlib-when-you-log-in).
+
+- If you move the AppImage or the portable folder, start wLib once by hand. It then corrects the entry.
+- The Windows installer removes the entry when you uninstall wLib. Before you delete an AppImage, a portable folder or a Linux package, turn the switch off. An entry for a deleted wLib does nothing.
+
 ## Optional software
 
 wLib works without these. Install them only for the features you use.

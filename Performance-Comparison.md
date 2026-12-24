@@ -35,6 +35,17 @@ Tested on 2026-12-14 and 2026-12-15 on Linux, with the same method for every app
 - wLib ran from its native Linux package (`wlib-bin`). f69 and F95Checker ran from their release archives. XLibrary, Atlas, F95zone Library and LewdCorner Launcher ran as AppImages. An AppImage adds a small helper process of a few MiB.
 - These numbers are from Linux. Numbers on Windows can be different.
 
+## wLib in the tray
+
+The table is for an open window. A coming wLib version uses less while its window is closed: after ten minutes in the tray it closes the page behind the window, and opens it again when you do.
+
+| wLib with 1,000 games | RAM |
+|---|---|
+| In the tray, first ten minutes | ~376 MiB |
+| In the tray, after ten minutes | ~256 MiB |
+
+Tested on 2026-12-24 on Linux with a test AppImage that started in the tray. The library was full and the drawing ran without a graphics card, so do not compare these two numbers with the table at the top.
+
 ## How we tested
 
 - One app at a time. No other app under test was open.

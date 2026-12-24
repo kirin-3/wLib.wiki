@@ -52,7 +52,7 @@ It finishes a download, an install or another job, or it waits for your game to 
 
 **There is no tray icon (GNOME).**
 GNOME has no tray by default. wLib then shows a notification when it keeps running without its window. Start wLib again to open the window. **Always keep in the tray** is not available in this case.
-To get a tray, install the GNOME extension **AppIndicator and KStatusNotifierItem Support**. Then restart wLib.
+To get a tray, install the GNOME extension **AppIndicator and KStatusNotifierItem Support** and turn it on. wLib finds it without a restart.
 
 **wLib says "Port 42001 is in use".**
 wLib shows its window through port 42001 on your computer. An earlier wLib that did not close may still use this port, or another program uses it.
