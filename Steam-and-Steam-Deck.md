@@ -36,6 +36,7 @@ In the game window:
 | **X** | The same as the main button at the bottom: for example **Play**, **Stop**, **Download game** or **Install from archive…** |
 | **Y** | Open the **⋯** menu (update, Check for updates, Move, Uninstall and links) |
 | **LB** / **RB** | Previous or next tab |
+| **Menu** | On a tag, the developer or the engine: show more actions, for example **Search in Discover** |
 
 The button hints at the bottom of the screen tell you what **X** does now.
 

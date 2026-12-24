@@ -134,7 +134,7 @@ Hiding changes only Discover. Your Library, update checks, downloads and **Add g
 
 - **A game:** open the [card menu](#card-menu) and choose **Hide this game**. Or open the game and click **Hide…**. The game stays hidden when a later catalog finds it on more sites.
 - **A developer:** choose **Hide developer** in the same menus. This hides every game that has this name as a developer on one of its sites. Upper and lower case, accents and punctuation do not matter, but the whole name must match: "Miel" does not hide a game by "Norn/Miel/Cybele".
-- **A tag:** open a game, click one of its **Tags** and choose **Hide tag**. This hides every game with that F95Zone or LewdCorner tag. With the keyboard, press **Tab** to go to the tags and the arrow keys to move between them. A game without a forum thread has no such tags, so a hidden tag does not hide it.
+- **A tag:** open a game, right-click one of its **Tags** and choose **Hide tag**. This hides every game with that F95Zone or LewdCorner tag. With the keyboard, press **Tab** to go to the tags, the arrow keys to move between them, and **Shift+F10** or the **Menu** key to open the menu. On a controller, press **Menu**. To show the tag again, click it and choose **Unhide tag**. A game without a forum thread has no such tags, so a hidden tag does not hide it.
 
 A message tells you what is hidden and, for a developer or a tag, how many games that is. Click **Undo** to take it back.
 
@@ -162,7 +162,7 @@ Click a card to open the game.
 
 *1: Add to wishlist. 2: Download game. 3: hide the game or its developer.*
 
-The title, the buttons and the close button stay at the top of the window when you scroll. Under the title, one line shows the status, the version, the date of the last update and the engine, for example **Ongoing · v0.8.1 · Updated 2026-07-30 · Ren'Py**. For an installed game, the version is on the line under the buttons instead. Below them are the cover, the screenshots, the tags (click one to [hide it](#hide-games); and, for DLsite games, the DLsite genres under their own label), the overview and the details, such as developer, version and status. A long overview shows its first lines only. Click **Show more** to read all of it, and **Show less** to fold it again. **Found on** lists each site with the game. When a site uses a different title, for example the Japanese title on DLsite, that title shows under the site name. Click **Open** to open that page in your browser. Click the copy button next to **Open** to copy the link of that page. **Open** and the copy button are at the right side of each row.
+The title, the buttons and the close button stay at the top of the window when you scroll. Under the title, one line shows the status, the version, the date of the last update and the engine, for example **Ongoing · v0.8.1 · Updated 2026-07-30 · Ren'Py**. For an installed game, the version is on the line under the buttons instead. Below them are the cover, the screenshots, the tags (see [Find similar games](#find-similar-games); and, for DLsite games, the DLsite genres under their own label), the overview and the details, such as developer, version and status. A long overview shows its first lines only. Click **Show more** to read all of it, and **Show less** to fold it again. **Found on** lists each site with the game. When a site uses a different title, for example the Japanese title on DLsite, that title shows under the site name. Click **Open** to open that page in your browser. Click the copy button next to **Open** to copy the link of that page. **Open** and the copy button are at the right side of each row.
 
 wLib opens links in a normal browser window. Your browser does not let other apps open a link in a private (incognito) window. To read a thread in a private window, copy its link and paste it into that window.
 
@@ -171,6 +171,24 @@ A game without a cover shows its first screenshot at the top instead. A game wit
 Click a screenshot to see it large. Press **←** and **→** to go to the previous or next screenshot. Press **Esc** to close the screenshot, then **Esc** again to close the game.
 
 LewdCorner screenshots load through the [[Browser Extension]]. Without the extension, they do not show. wLib keeps a copy of each screenshot you open, so it shows again without a new download, also after a restart. Copies of games that are not in your library are deleted after 30 days without use, or the oldest first when they use more than 500 MB. While wLib stays open, a screenshot that LewdCorner no longer has is not asked for again for 24 hours. To delete all copies now, use **Cover cache** on the [[Storage]] page.
+
+### Find similar games
+
+Click a **tag** of the game, or the **Developer** or **Engine** under **Details**. The game closes, and Discover shows every game with the same value.
+
+- This replaces your search and filters. The sort and your Hidden list stay. Click **Undo** in the message to go back to your earlier search and filters.
+- The developer must match the whole name. Upper and lower case, accents and punctuation do not matter. It shows as a chip above the games: click its **×** to remove it.
+- Right-click a tag, the developer or the engine for more. With the keyboard, press **Shift+F10** or the **Menu** key. On a controller, press **Menu**.
+
+| Action | What it does |
+|---|---|
+| **Show in Library** | Shows your own games with this value. |
+| **Search in Discover** | Shows the games with this value in Discover, the same as a click. |
+| **Hide tag** / **Unhide tag** | Only for a tag. See [Hide games](#hide-games). |
+
+An action that would find nothing is off and tells you why, for example **Not in your library**.
+
+You can do the same from a game in your Library. See [Game window](Getting-Started#find-similar-games).
 
 ## Add a game
 

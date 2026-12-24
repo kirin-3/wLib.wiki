@@ -261,6 +261,24 @@ When you scroll down in a tab, the top of the window gets smaller: it shows a sm
 
 Under the title are the play status and **Open F95 thread** (or the primary page of the game). The **⋯** (**More actions**) menu has **Check for updates**, **Copy link** for each thread, **Open** for the other thread, and **Open folder** for an installed game. Then, below a line, are **Move…**, **Uninstall…** and **Remove from library** (the last two in red). The result of **Check for updates** shows under the title for a few seconds.
 
+#### Find similar games
+
+Click a **tag** on **Overview**, or the developer or the engine at the top of the window. The window closes, and the Library shows all your games with the same value.
+
+- This replaces your search and filters and goes to the **All** tab. Your sort and your collections stay as they are. Click **Undo** in the message to go back to your earlier view.
+- If you changed the rules of a smart collection and did not save them, wLib asks you first.
+- Right-click a tag, the developer or the engine for more. With the keyboard, press **Shift+F10** or the **Menu** key. On a controller, press **Menu**.
+
+| Action | What it does |
+|---|---|
+| **Show in Library** | Shows your own games with this value, the same as a click. |
+| **Search in Discover** | Opens [[Discover]] and shows every game in the catalog with this value. |
+| **Set color…** | Only for a tag. Gives the tag a color. |
+
+An action that would find nothing is off and tells you why, for example **Not in Discover** for a tag that you made yourself.
+
+While you edit the tags, a click on a tag does nothing.
+
 #### Sources and fields
 
 **Sources** is the last line on the **Overview** tab, for example **Sources: F95Zone + 2 more**. Click **Manage** to open it, and **Close** or **Done** to close it again. If something needs you, it shows under the line without opening it: a source page that was removed, a game with no source, a site you turned off, or a source you can add.
@@ -327,7 +345,7 @@ A game gets the tags of all its sources: its F95Zone thread, its LewdCorner thre
 - A DLsite, VNDB, Steam or itch.io tag without an F95Zone name keeps its English name, in lower case, for example "pure love" or "married heroine".
 - wLib reads these tags from the game catalog, from LewdCorner pages that it already reads, and from the VNDB and Steam reads of an update check. It sends no other requests for tags.
 - When a site changes its tags, the game's tags change with it. This occurs in the background, for example after a new catalog download.
-- **To change tags**, click **Edit tags** beside the **Tags** heading on **Overview**. Click **×** to remove a tag, or type a new one and press **Enter**. If you removed a tag by mistake, click **Undo** in the message: the tag comes back in its place. To give a tag a color, click the tag.
+- **To change tags**, click **Edit tags** beside the **Tags** heading on **Overview**. Click **×** to remove a tag, or type a new one and press **Enter**. If you removed a tag by mistake, click **Undo** in the message: the tag comes back in its place. To give a tag a color, right-click the tag and choose **Set color…**.
 - **Your changes stay**: a tag that you remove stays removed, also when a site gives it again. A tag that you add stays, also when no site gives it.
 - When you ignore a source or remove its link, its tags go away. Tags that another site also gives, or that you added, stay.
 
