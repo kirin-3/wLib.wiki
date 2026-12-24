@@ -70,8 +70,9 @@ Click **Update settings** on the **Updates** page.
 - **Automatic checks**: how often wLib checks your library by itself.
   - **Every start**: each time you start wLib. If wLib stays open, it checks again every 24 hours.
   - **Daily**, **Weekly** or **Monthly**.
+  - **Catalog only**: wLib finds updates in the game catalog and sends no automatic check to the sites. The game catalog must be on in Settings.
   - **Off**: wLib checks only when you ask it to.
-- **Desktop notifications**: a notification after automatic checks, or after a manual check that ends while you are away. On Windows, click the notification to open **Updates**.
+- **Desktop notifications**: a notification after automatic checks, for updates found in the game catalog, or after a manual check that ends while you are away. On Windows, click the notification to open **Updates**.
 
 ![The Update settings window](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/update-settings.png)
 
@@ -80,7 +81,15 @@ wLib also checks while it stays open, with or without its window. You do not hav
 - wLib never makes two automatic checks within one hour. If checks keep failing, it waits longer each time, up to a day. If you cancel an automatic check, the next one comes at its usual time.
 - After the computer wakes up, wLib waits a few minutes. Without a network, it waits until there is one.
 - **Local only** stops the automatic checks. See [Use only local data](Getting-Started#use-only-local-data).
-- The choice syncs with your other computers. wLib 2.0.0 and older do not know **Every start** and **Daily**. They check every week instead.
+- The choice syncs with your other computers. wLib 2.0.0 and older do not know **Every start** and **Daily**. They check every week instead. For **Catalog only** they use **Off**.
+
+#### Updates from the game catalog
+
+wLib downloads a new game catalog up to four times a day. It lists the current versions of F95Zone and LewdCorner threads. With every choice except **Off**, wLib compares it with your library and shows newer versions as updates. This happens on your computer: wLib asks no site and sends nothing.
+
+- The catalog can be some hours behind the sites, and it does not have every thread. A full check still finds those updates. With **Catalog only**, click **Check all games** from time to time.
+- Archived games, games with update checks off and sites you turned off are left out. Versions you skipped stay hidden.
+- It is not a full check: **Last check** and the time of the next automatic check do not change.
 
 wLib also looks once a day for a new version of itself. The sidebar and the tray menu then show it.
 
