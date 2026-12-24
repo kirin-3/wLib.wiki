@@ -233,6 +233,7 @@ Go to **Settings > Running games > Sandbox** to:
 
 - install the sandbox tool
 - turn on **Sandbox new games**
+- turn on **No internet for new games**
 - turn the sandbox on or off for all games at once
 
 ![Settings, Sandbox](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/settings-sandbox.png)
@@ -245,7 +246,11 @@ Notes:
 
 ## No internet
 
-**No internet** (in the **Isolation** group of the **Compatibility** tab) blocks the network for one game. It works on Linux and Windows. On Windows, it needs **Run in sandbox**.
+**No internet** (in the **Isolation** group of the **Compatibility** tab) blocks the network for one game. It works on Linux and Windows.
+
+- On Windows, **No internet** needs **Run in sandbox**. While **Run in sandbox** is off, you cannot turn **No internet** on, but if **No internet** is already on (for example, synced from Linux), you can turn it off without turning the sandbox on first. A Windows game with **No internet** on and **Run in sandbox** off refuses to start until you change one of them.
+- To block the network for every game you add from now on, turn on **No internet for new games** in **Settings > Running games > Sandbox**. On Linux, it works with or without the sandbox (Proton games need an installed Proton build). On Windows, it needs **Sandbox new games** and applies only to new games that start sandboxed. Changing the default leaves existing games unchanged, and older backups or sync files without a stored value still import with **No internet** off.
+- To change many games at once, select them in the Library and use **Runtime > No internet on** or **No internet off** (next to **Sandbox on** and **Sandbox off**). On Windows, **No internet on** skips games without **Run in sandbox**, and **Sandbox off** warns how many affected games have **No internet** on and will not start.
 
 ## HTML and Flash games
 
