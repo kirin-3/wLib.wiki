@@ -67,6 +67,35 @@ If no game matches, Discover tells you the search text and the filters that are 
 
 While Discover loads new results, the games that you see dim and a small spinner shows next to the number of games. If Discover cannot search the catalog, it shows a message instead of the games. Click **Try again**. Your search and filters stay.
 
+### Save a search
+
+Do you switch between the same filters often? Save them under a name.
+
+1. Set your search text, filters and sort.
+2. Click **Save search** next to the filter chips.
+3. Type a name and click **Save**.
+
+Your saved searches show as a row of buttons above the games. A saved search keeps the search text, all filters, **Hide library games** and the sort.
+
+- **Load:** click a saved search. It replaces your current search, filters and sort.
+- **Turn off:** click it again. This clears the search and the filters and keeps the sort.
+- **Go back:** a dot on the button means that you changed something since you loaded it. Click the button to go back to the saved version.
+
+Click **…** on the active saved search, or right-click any saved search, to see its actions. With the keyboard, press **Shift+F10** or the **Menu** key. On a controller, press **Menu**.
+
+| Item | What it does |
+|---|---|
+| **Update** | Stores your current search and filters under the same name. Works only for the active saved search with changes. |
+| **Rename** | Gives it another name. |
+| **Set as default** / **Remove as default** | The default has a star. It loads the first time you open Discover after you start wLib. After that, Discover keeps what you change until you close wLib. Without a default, Discover starts with your last filters. |
+| **Delete** | Removes the saved search. Your current search stays. Click **Undo** to bring it back. |
+
+- You can keep up to 50 saved searches. A name can have up to 40 characters.
+- If you save under a name that you already use, wLib asks before it replaces the old one.
+- A tag on your [Hidden list](#hide-games) is left out when you load a saved search. It comes back when you unhide the tag and load the search again.
+
+Saved searches and the default are part of your general settings, so exports, backups and [sync](Sync-and-Backup#what-syncs) include them.
+
 ### Game cards
 
 One card is one game, also when the game is on more than one site. Under the title, the card shows the developer, the engine and the version. The title, developer, cover and engine follow your [field orders](Getting-Started#field-sources). A choice you made for one game in your library does not change its card.
