@@ -46,7 +46,7 @@ Press **Down** from a tab to move through its controls. When you reach the butto
 
 In the filters of the Library and of **Discover**, press **X** on a source, engine or tag to exclude it (hide its games). Press **X** again to stop excluding it. On the **Discover** page, **X** shows or hides the filters. See [[Discover]].
 
-In the **Add game** window, focus starts in the F95Zone thread field. Press **Menu** to save the game. If something is missing, wLib moves to that field and a note above **Save to library** tells you what.
+In the **Add game** window, focus starts in **Title, game link or code**. Press **Menu** to save the game. If something is missing, wLib moves to that field and a note above **Save to library** tells you what.
 
 ## TV mode
 

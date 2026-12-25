@@ -23,7 +23,7 @@ Choose **Month**, **Year** or **All time**. With Month and Year, the arrows go b
 
 | Part | What it shows |
 |---|---|
-| **Your year** | Only with Year: your playtime and the difference to the year before, your 5 most played games, the tags that stand out, games you played for the first time, games you completed, the most days in a row and the busiest month. |
+| **Your 2026** (the year you chose) | Only with Year: your playtime and the difference to the year before, your 5 most played games, the tags that stand out, games you played for the first time, games you completed, the most days in a row and the busiest month. |
 | **Totals** | Playtime, sessions, games played and games completed. A month or a year counts the games with a completion date in it. All time also counts completed games without a date. |
 | **Days played** | A calendar. A stronger color means more playtime. Point at a day, or move to it with the arrow keys, to see its date and time. All time shows the last 12 months. **Show as list** gives the same numbers as a table. |
 | **Tags that stand out** | Up to 8 tags that you play more than your library would suggest: their share of your playtime is at least 10 points above their share of your games. A tag needs 3 played games, and the period needs 5 played games with tags. Games without tags do not count here. |

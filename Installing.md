@@ -75,7 +75,7 @@ nix run github:kirin-3/wLib
 To install it, add the flake as an input. Then put `inputs.wlib.packages.x86_64-linux.default` in `environment.systemPackages` or `home.packages`. You can also apply `inputs.wlib.overlays.default` and use `pkgs.wlib`.
 
 - The package includes Wine, winetricks, 7-Zip, bsdtar and bubblewrap. If you install your own Wine or winetricks, wLib uses yours. To leave them out, use `wlib.override { withWine = false; }`.
-- Proton-GE, native Linux games and the RPG Maker runner need `programs.nix-ld.enable = true;` (or `steam-run`).
+- GE-Proton, native Linux games and the RPG Maker runner need `programs.nix-ld.enable = true;` (or `steam-run`).
 - The Nix build has no signed Firefox add-on. Install `wlib-firefox-<version>.xpi` from the [releases page](https://github.com/kirin-3/wLib/releases).
 
 ## Update wLib
@@ -107,7 +107,7 @@ wLib works without these. Install them only for the features you use.
 
 | For this | Install this |
 |---|---|
-| Windows games on Linux | Wine, or Proton (wLib can download Proton-GE) |
+| Windows games on Linux | Wine, or Proton (wLib can download GE-Proton) |
 | Runtime installers on Linux | Winetricks |
 | `.jar` games | Java |
 | `.7z` archives | Windows: 7-Zip. Linux: `7z` or `bsdtar` (the Flatpak and Nix builds include one) |

@@ -26,7 +26,7 @@ Good to know:
 
 When you choose **Keep until I've tried the new version**:
 
-- **Answer any time in Game Detail**: the top of the **Overview** tab shows the question right after the update finishes (even if the new version crashes at start) with three answers:
+- **Answer any time in the game window**: the top of the **Overview** tab shows the question right after the update finishes (even if the new version crashes at start) with three answers:
   - **Remove \<old version\>…**: opens the normal Uninstall window for the kept version (with save backup, safety checks, and Undo).
   - **Go back to \<old version\>**: makes the kept version the default again (with Undo). When the version you left is the game's latest version, is not skipped yet, and update checks are on, the confirmation message also offers **Skip v\<version\>**. Saves created inside the new version's folder stay in that folder and do not move back.
   - **Keep both**: closes the question and leaves the old version as a normal kept version.
@@ -63,7 +63,7 @@ Each part has its own folder. Installing, updating or uninstalling one part does
 ### Play and manage parts
 
 - The launch selector in the library lists the part that **Play** starts first, then the other parts in order.
-- In **Game Detail > Launch**, each part has **Play**, **Make default** (with **Undo**) and **Uninstall this part…**.
+- On the **Launch** tab of the game window, each part has **Play**, **Make default** (with **Undo**) and **Uninstall this part…**.
 - **Make default** only changes what **Play** starts. The installed version and the update mark of the game stay the same.
 - The installed version shown in the library belongs to the newest part you have. An older part shows its own version in the **Launch** tab. Enter it when you install the part, or leave it empty.
 - **Previous versions to keep per game** never removes a part.
@@ -72,7 +72,7 @@ Each part has its own folder. Installing, updating or uninstalling one part does
 
 - **From Add game**: paste the thread's link and choose the file. When the thread is in your library already, choose **Add this file to it as a part…** and enter the names.
 - **From a separate library entry**: open that entry and paste the thread's link in **Info**. wLib says which game has the thread and offers to add this entry's file to it. You can then remove the separate entry.
-- **From a launch target**: in **Game Detail > Launch**, choose **Edit** and then **Mark as part**. **Not a part** turns it back.
+- **From a launch target**: on the **Launch** tab of the game window, choose **Edit** and then **Mark as part**. **Not a part** turns it back.
 
 None of these move or change files.
 
@@ -83,8 +83,8 @@ Parts stay on this computer. JSON backups include them, [[sync|Sync and Backup]]
 When a game has extra versions:
 
 - **Library launch selector**: lists the default version first, then other installed versions (newest first), then a separator and any ordinary launch targets. Each version launches with the game's launch settings, adds to total playtime, and records its own version in the **Journal** tab without changing the game's **Last played version**.
-- **Make default**: open **Game Detail > Launch** and click **Make default** on any version target. wLib swaps the default executable, installed version and build name with that version, without moving or deleting files, and offers **Undo**. Because the game's installed version changes, the update indicator returns if a newer release exists.
-- **Mark or unmark a target by hand**: in **Game Detail > Launch**, enter a **Version** on a launch target to mark it as a version (wLib detects its folder before you save), or click **Not a version** to turn it back into an ordinary target.
+- **Make default**: open the game, go to the **Launch** tab and click **Make default** on any version target. wLib swaps the default executable, installed version and build name with that version, without moving or deleting files, and offers **Undo**. Because the game's installed version changes, the update indicator returns if a newer release exists.
+- **Mark or unmark a target by hand**: on the **Launch** tab of the game window, enter a **Version** on a launch target to mark it as a version (wLib detects its folder before you save), or click **Not a version** to turn it back into an ordinary target.
 
 Version targets are never chosen as update destinations (make a version the default first to update it), and Play never falls back to another version if the default executable is missing. See [[Launching Games]].
 
@@ -100,8 +100,8 @@ See [[Saves and Game Tools]].
 
 ## Files, storage and mods per version
 
-- **Uninstall one version**: click **Uninstall this version…** (or **Uninstall this part…**) beside it in **Game Detail > Launch** or under **Other versions** in [[Storage]]. In games with parts, that group is named **Other parts and versions**. Only that version's folder is removed (with an Undo offer); the default version stays installed.
-- **Forget one version, but keep its files**: click **Remove from list** beside the version in **Game Detail > Launch**. wLib tells you where the files stay. It does not delete them.
+- **Uninstall one version**: click **Uninstall this version…** (or **Uninstall this part…**) beside it on the **Launch** tab or under **Other versions** in [[Storage]]. In games with parts, that group is named **Other parts and versions**. Only that version's folder is removed (with an Undo offer); the default version stays installed.
+- **Forget one version, but keep its files**: click **Remove from list** beside the version on the **Launch** tab. wLib tells you where the files stay. It does not delete them.
 - **Uninstall or Move the whole game**: **Uninstall…** lists and removes every version folder of the game; **Move…** moves every version folder together.
 - **Storage**: expand **Other versions** under a game row on the [[Storage]] page to see each extra version's disk size.
 - **Mods**: when a game has more than one version, the **Mods** tab shows a **Version** selector (starting on the default each time you open the game). Each version has its own mod list, and **Made for** checks follow the shown version. Before an update, the install window also lists the mods that are on and were made for another version so you can choose **Keep as previous version** if you want to keep playing with them. See [[Game Mods]].

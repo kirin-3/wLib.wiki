@@ -116,7 +116,7 @@ A game row can show these flags. The line under the path tells you what to do.
 
 ## Optional recount after game changes
 
-In **Settings → Library**, you can turn on **Count a game's size again after install, update or move** (off by default, stored on this device only). When enabled, wLib recounts only that changed game in the background at low priority when on mains power (never on battery or while a game runs).
+In **Settings > Library**, you can turn on **Count a game's size again after install, update or move** (off by default, stored on this device only). When enabled, wLib recounts only that changed game in the background at low priority when on mains power (never on battery or while a game runs).
 
 ## Change the data folder
 
