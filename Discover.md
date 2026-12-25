@@ -35,8 +35,8 @@ Click **Discover** in the sidebar.
 *1: search. 2: the site filter. 3: Hide library games. 4: a game card.*
 
 - **Search** finds titles, original titles (for example Japanese titles) and developers. Press **Ctrl+F** or **/** to go to the search field. **/** does not work while you type in a text field.
-- **Sort** puts the games with the latest update first (**Latest update**). You can also choose **Highest rated**, **Latest release** or **Title A–Z**.
-- **Hide library games** hides every game already in your library, including wishlist games and games you own without a local installation.
+- **Sort** puts the games with the latest update first (**Latest update**). You can also choose **Highest rated**, **Latest release**, **Title A–Z** or **[For you](#for-you)**.
+- **Hide library games** hides every game already in your library, including wishlist games and games you own without a local installation. With the sort **For you** it is always on.
 - **Filters** shows or hides the filter pane. In a narrow window, the filters open over the games instead. The bottom of the filters then shows **Show N games** (the number of games that match) and **Clear all**. Click **Show N games** to close the filters and go to the games. You can also click **×**, click outside the filters, or press **Esc** to close them.
 - **Keyboard:** when the filter pane is open, the first **Tab** stops on the Discover page are **Skip to search** and **Skip to games**. Press **Enter** on one of them to go past the filters.
 - **Controller:** press **X** to show or hide the filters. When the filters open over the games, **X** closes them and goes to the games, and **B** closes them. **Y** goes to the search. The button hints at the bottom of the screen tell you what each button does now.
@@ -66,6 +66,39 @@ The active filters show as chips below the number of games. An excluded filter s
 If no game matches, Discover tells you the search text and the filters that are on. Click **Clear search** to remove the search text, or **Clear filters** to remove the filters. If hidden games match, it also tells you how many. Click **Show hidden** to see them.
 
 While Discover loads new results, the games that you see dim and a small spinner shows next to the number of games. If Discover cannot search the catalog, it shows a message instead of the games. Click **Try again**. Your search and filters stay.
+
+### For you
+
+Choose **For you** under **Sort** to see the games first that fit your taste. Your search, your filters and your Hidden list work as with any other sort.
+
+wLib works this out from the games in your library: which tags they have and who made them. These games count more than the rest:
+
+- favorites
+- games with a high rating of your own
+- games you finished
+- games you played for a long time, more so when you played them recently
+
+A game that you rated low hardly counts, and neither does an **Archived** game, unless it is a favorite or has a high rating of yours. A rare tag counts more than one that most games have.
+
+- **Your own games** never show here, wishlist games included. The number of games says **without your games**.
+- **Why a game is there:** each card has a short reason, for example **Because you liked …**, **Because you played …**, **By the developer of …** or the tags that fit best. Hover over a long one to read all of it.
+- Games that wLib cannot match come last, highest rated first. They have no reason.
+- The order stays the same while you scroll, hide games or add them to your wishlist. A new search or filter uses your taste of that moment.
+- While [Stats](Stats) is on, games that you played and removed still count, and Discover does not suggest them again. With Stats off, or after **Forget**, they do not count.
+
+wLib needs at least 5 games with tags in your library. With fewer, it tells you so and shows the highest rated games first. You can also pick tags yourself in **Your taste**.
+
+All of this happens on your computer. wLib sends nothing about your games or your taste to anyone, and it works offline.
+
+**Change your taste.** Click **Your taste** above the games. The window shows the tags that count most. The bar shows how much each one counts.
+
+- **Boost** makes a tag count as much as your strongest tag.
+- **Ignore** makes wLib act as if the tag is not there. Games with the tag can still show. To leave them out, [hide the tag](#hide-games).
+- Click the same button again to set the tag back to normal.
+- To find a tag that is not shown, type in the search.
+- **Reset** sets every tag back to normal. Click **Undo** in the message to take that back. On a controller, press **X**.
+
+The new order shows when you close the window. Your choices are part of your general settings, so exports, backups and [sync](Sync-and-Backup#what-syncs) include them.
 
 ### Save a search
 
