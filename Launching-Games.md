@@ -198,6 +198,8 @@ Set the **Runtime mode** on the **Compatibility** tab. **Auto detect** is right 
 | **RPG Maker Linux runner** | RPG Maker XP, VX, VX Ace, MV and MZ games, without Wine |
 | **Custom command** | Your own command. `%command%` is the path of the game file. |
 
+This mode is for the whole game. A version, part or other launch target can have its own: on the **Launch** tab, click **Edit** beside it. See [Give a version its own runtime mode](Game-Versions#give-a-version-its-own-runtime-mode-linux).
+
 ### Wine and Proton (Linux)
 
 Windows games run in **Wine** or in **Proton**.

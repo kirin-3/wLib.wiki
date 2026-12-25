@@ -86,6 +86,23 @@ When a game has extra versions:
 - **Make default**: open the game, go to the **Launch** tab and click **Make default** on any version target. wLib swaps the default executable, installed version and build name with that version, without moving or deleting files, and offers **Undo**. Because the game's installed version changes, the update indicator returns if a newer release exists.
 - **Mark or unmark a target by hand**: on the **Launch** tab of the game window, enter a **Version** on a launch target to mark it as a version (wLib detects its folder before you save), or click **Not a version** to turn it back into an ordinary target.
 
+### Give a version its own runtime mode (Linux)
+
+One version can be a Linux build and another one a Windows build. Each can then run in its own way:
+
+1. Open the game and go to the **Launch** tab.
+2. Click **Edit** beside the version, the default one included.
+3. Choose a **Runtime mode**, for example **Wine / Proton**, and click **Save target**.
+
+The version then shows the mode beside its name.
+
+- **Same as game** follows the **Runtime mode** on the **Compatibility** tab. New versions start with this.
+- This also works for parts and other launch targets.
+- **Make default** and **Undo** keep each version's own mode.
+- **An update resets it.** The new version follows the game again. If you keep the old version, it keeps its mode.
+- **Custom command** is only for the whole game. A version with its own mode does not use that command.
+- The Wine or Proton runner and the prefix are the same for all versions of the game.
+
 Version targets are never chosen as update destinations (make a version the default first to update it), and Play never falls back to another version if the default executable is missing. See [[Launching Games]].
 
 ## Automatic save backup before a version switch
@@ -113,7 +130,7 @@ The **Journal** tab groups play sessions and this computer's version history (**
 ## Backups, sync and older wLib versions
 
 - **JSON backups**: version targets travel in the launch targets section; **Back up saves before a version switch** travels in general settings. **Old version after an update**, **Previous versions to keep per game**, open update-trial questions, and Journal version events stay on this computer. Importing a backup on the same computer preserves open trial questions whose executables match.
-- **Library sync**: launch targets stay local to each computer. Because a game's installed version syncs, rolling back with **Make default** on one computer updates the installed version shown on your other synced computers.
+- **Library sync**: launch targets and their runtime modes stay local to each computer. JSON backups include them. Because a game's installed version syncs, rolling back with **Make default** on one computer updates the installed version shown on your other synced computers.
 - **Older wLib versions**: an older wLib opens the database or imports a backup normally and treats version targets as ordinary launch targets. When this version opens the database again, it keeps the version data of every target the older release did not delete. If an older wLib updates or uninstalls the game, it may leave an extra version folder on disk without a record; this version still reads what is left.
 
 See [[Sync and Backup]] and [[Launching Games]].

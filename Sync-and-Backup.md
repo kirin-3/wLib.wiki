@@ -29,6 +29,8 @@ A backup is one JSON file. It works between Linux and Windows.
 
 > **Warning:** If you forget the passphrase, nobody can open the file, not even wLib.
 
+With **Extra launch targets** on, a backup also has the runtime mode of each launch target. Sync never carries it.
+
 A backup never contains sign-ins, cookies, caches or logs.
 
 ### Import
@@ -88,7 +90,7 @@ Not sure? Choose **Merge once**, because it deletes nothing. Your play sessions 
 
 | Syncs | Stays on each computer |
 |---|---|
-| Game details, tags, links and bookmarks | Game files, executables and launch options |
+| Game details, tags, links and bookmarks | Game files, executables and launch options, with the runtime mode of each [version](Game-Versions#give-a-version-its-own-runtime-mode-linux) |
 | Ownership, play status, favorites, ratings and notes | Save backups, attached files and local covers |
 | Playtime and play sessions | Version history in the **Journal** |
 | Collections and series | Sign-ins, file host accounts and your DLsite purchase list |
