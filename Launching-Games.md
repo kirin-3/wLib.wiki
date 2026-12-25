@@ -181,6 +181,8 @@ Then start the game from wLib as usual. The command is the same for every game, 
 - **Turn off Run in sandbox for the game.** GOverlay's files are not available in the sandbox, so the game does not start.
 - **Display server:** the **Tweaks** switch in GOverlay can make the game use Wayland, whatever you chose in wLib. Turn it off if the game has display problems.
 
+<a id="easyrpg-player"></a>
+
 ## EasyRPG Player (RPG Maker 2000 and 2003)
 
 [EasyRPG Player](https://easyrpg.org) plays RPG Maker 2000 and 2003 games (the games with `RPG_RT.exe`) without Wine.

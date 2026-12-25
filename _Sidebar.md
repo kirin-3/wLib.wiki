@@ -3,21 +3,36 @@
 **Start here**
 - [[Installing]]
 - [[Getting Started]]
+- [[Adding Games]]
 - [[Browser Extension]]
 
-**Guides**
+**Your library**
+- [[Using the Library]]
+- [[Game Window]]
+- [[Sources and Metadata]]
+- [[Tags and Covers]]
 - [[Discover]]
+- [[Stats]]
+
+**Updates**
 - [[Updates and Downloads]]
 - [[Game Versions]]
-- [[What's new]]
+
+**Playing**
 - [[Launching Games]]
 - [[Saves and Game Tools]]
 - [[Game Mods]]
-- [[Stats]]
-- [[Storage]]
 - [[Steam and Steam Deck]]
+
+**Your data**
 - [[Sync and Backup]]
+- [[Storage]]
+
+**Help**
 - [[Troubleshooting]]
+- [[What's new]]
+- [Report a bug](https://github.com/kirin-3/wLib/issues/new?template=bug_report.yml)
+- [Discord](https://thekirin.net/discord)
 
 **Comparisons**
 - [[Overview|Comparison]]
@@ -32,5 +47,3 @@
 **Links**
 - [Download](https://github.com/kirin-3/wLib/releases)
 - [Roadmap](https://github.com/users/kirin-3/projects/2)
-- [Report a bug](https://github.com/kirin-3/wLib/issues/new?template=bug_report.yml)
-- [Discord](https://thekirin.net/discord)

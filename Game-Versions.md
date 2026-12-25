@@ -103,7 +103,7 @@ See [[Saves and Game Tools]].
 
 ## Release history
 
-The **Journal** tab groups play sessions and this computer's version history (**Installed**, **Kept**, **Added**, **Made default**, **Removed**) by version, with **Default**, **On disk** and **Not played** marks. Version history events stay on this computer and do not sync. See [[Getting Started]].
+The **Journal** tab groups play sessions and this computer's version history (**Installed**, **Kept**, **Added**, **Made default**, **Removed**) by version, with **Default**, **On disk** and **Not played** marks. Version history events stay on this computer and do not sync. See [[Game Window]].
 
 ## Backups, sync and older wLib versions
 

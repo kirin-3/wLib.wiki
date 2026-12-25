@@ -1,38 +1,66 @@
 # wLib wiki
 
-wLib is an open-source adult game manager and launcher for Linux, Windows and Steam Deck. Organize and launch local games, track playtime and back up saves. Any game is welcome.
+wLib is an open-source adult game manager and launcher for Linux, Windows and Steam Deck. Organize and launch your games, get updates, track playtime and back up saves. You need no site account.
 
-wLib works with F95Zone and LewdCorner for game details, update checks and downloads. Ryuugames also gives update checks, DLsite lets you download your purchases, and VNDB, Steam, itch.io and Anime-Sharing give game details. All sites are optional. You can start without a site account or the browser extension.
+**New here?** [[Installing]] → [[Getting Started]] → [[Adding Games]]
 
-This wiki explains how to use wLib. To see how the code works, read the [developer docs](https://github.com/kirin-3/wLib/tree/master/docs).
+> **Looking for something?** Open **Pages** at the top of the sidebar and type in **Find a page or section…**.
 
-## Start here
+## I want to…
 
-1. [[Installing]]: download and install wLib.
-2. [[Getting Started]]: add your first games.
-3. [[Browser Extension]] (optional): add games from F95Zone, LewdCorner, DLsite, VNDB, Ryuugames and Steam pages. In-app downloads from thread links need it.
+### Add and organize games
 
-## Guides
+| Task | Where to look |
+|---|---|
+| Add a folder with many games | [Import a folder](Adding-Games#import-a-folder) |
+| Move from F95Checker, Atlas, Playnite or another app | [Import from another app](Sync-and-Backup#import-from-another-app) |
+| Find new games | [[Discover]] |
+| Filter, sort and group my library | [[Using the Library]] |
+| Fix a wrong match or a removed thread | [Sources of a game](Sources-and-Metadata#sources-of-a-game) |
+| Change a cover, tags or screenshots | [[Tags and Covers]] |
 
-- [[Discover]]: browse the game catalog and find new games.
-- [[Updates and Downloads]]: find updates, download them and install them.
-- [[Game Versions]]: keep previous versions, install builds side by side, roll back and protect saves.
-- [[Launching Games]]: launch modes, Wine, Proton, sandbox and other options.
-- [[Saves and Game Tools]]: save backups and the Ren'Py, RPG Maker and Unity tools.
-- [[Game Mods]]: add mods, turn them on and off, and keep them across game updates.
-- [[Stats]]: your playtime, tags, records and badges, and how to turn them off.
-- [[Storage]]: see where disk space goes and free caches and leftovers.
-- [[Steam and Steam Deck]]: Steam shortcuts, controller use and TV mode.
-- [[Sync and Backup]]: backup files, sync between computers and import from other apps.
-- [[Troubleshooting]]: common problems, logs and bug reports.
+### Update and download
 
-## Comparisons
+| Task | Where to look |
+|---|---|
+| Check my games for updates | [Check for updates](Updates-and-Downloads#check-for-updates) |
+| Download and install an update | [Download an update](Updates-and-Downloads#download-an-update) |
+| Install a `.zip` or `.rar` | [Install from an archive](Updates-and-Downloads#install-from-an-archive) |
+| Keep the old version, or go back to it | [[Game Versions]] |
+| Add games from my browser | [[Browser Extension]] |
 
-How wLib compares with other game managers: [[Overview|Comparison]], [[wLib vs XLibrary]], [[wLib vs Atlas]], [[wLib vs f69]], [[wLib vs F95Checker]], [[wLib vs F95zone Library]], [[wLib vs LewdCorner Launcher]].
+### Play
 
-## Links
+| Task | Where to look |
+|---|---|
+| Run Windows games on Linux | [Wine and Proton](Launching-Games#wine-and-proton-linux) |
+| Run a game in a sandbox or without internet | [Sandbox](Launching-Games#sandbox) · [No internet](Launching-Games#no-internet) |
+| Play on a Steam Deck or with a controller | [[Steam and Steam Deck]] |
+| Back up or edit saves | [[Saves and Game Tools]] |
+| Add mods or translations | [[Game Mods]] |
 
-- [Download wLib](https://github.com/kirin-3/wLib/releases)
-- [Report a bug](https://github.com/kirin-3/wLib/issues/new?template=bug_report.yml)
-- [Discord](https://thekirin.net/discord)
-- [Privacy policy](https://github.com/kirin-3/wLib/blob/master/PRIVACY.md)
+### Look after my data
+
+| Task | Where to look |
+|---|---|
+| Use one library on two computers | [Sync](Sync-and-Backup#sync) |
+| Make a backup of my library | [Backup file](Sync-and-Backup#backup-file) |
+| Free disk space | [Free up space](Storage#free-up-space) |
+| Move wLib's data to another drive | [Change the data folder](Storage#change-the-data-folder) |
+| Stop automatic requests to game sites | [Use only local data](Sources-and-Metadata#use-only-local-data) |
+
+### Get help
+
+| Task | Where to look |
+|---|---|
+| Fix a problem | [[Troubleshooting]] |
+| Report a bug | [Open an issue](https://github.com/kirin-3/wLib/issues/new?template=bug_report.yml) |
+| Ask a question | [Discord](https://thekirin.net/discord) |
+
+## Compare wLib
+
+See the [[overview|Comparison]], or compare wLib with [[XLibrary|wLib vs XLibrary]], [[Atlas|wLib vs Atlas]], [[f69|wLib vs f69]], [[F95Checker|wLib vs F95Checker]], [[F95zone Library|wLib vs F95zone Library]] or [[LewdCorner Launcher|wLib vs LewdCorner Launcher]].
+
+## More
+
+[Download wLib](https://github.com/kirin-3/wLib/releases) · [Privacy policy](https://github.com/kirin-3/wLib/blob/master/PRIVACY.md) · [Developer docs](https://github.com/kirin-3/wLib/tree/master/docs)

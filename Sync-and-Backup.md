@@ -75,7 +75,7 @@ Sync carries the following information between computers.
 - the [Hidden list](Discover#hide-games) of Discover. A restore, an import or **Merge once** adds the entries of the file and removes none of yours. A sync that uses a newer file makes your list the same as the file, so an entry you removed on one computer is removed on the others too. A file from wLib 2.0 or older has no Hidden list, so your list stays as it is
 - the [saved searches](Discover#save-a-search) of Discover, with their search text, and which one is the default. A restore, an import or **Merge once** adds the saved searches of the file whose names you do not use yet, and changes none of yours. It takes the default of the file only when you have none. A sync that uses a newer file makes your saved searches the same as the file
 - the tags that you boosted or ignored for [For you](Discover#for-you) in Discover. A restore, an import or **Merge once** adds the choices of the file, and yours win for a tag that is in both. A sync that uses a newer file makes your choices the same as the file. A file from wLib 2.0 or older has no such choices, so yours stay as they are
-- your field orders, and for each game the sites it follows per field and the values you copied (see [Field sources](Getting-Started#field-sources))
+- your field orders, and for each game the sites it follows per field and the values you copied (see [Field sources](Sources-and-Metadata#field-sources))
 - where versions and status come from, for all games and per game (see [Choose where updates and status come from](Updates-and-Downloads#choose-where-updates-and-status-come-from)). Each computer keeps its own check history. Forum versions and status flags still sync for compatibility.
 
 An **Owned** game installed on one computer appears as **Owned** and **Not installed** on a new computer. Your manual details, personal bookmarks (including labels, query strings and URL fragments), play status, journal and notes come with it. Avoid saving signed download URLs as personal bookmarks. An older backup or sync file without personal bookmarks keeps the bookmarks already saved on this computer. Choose **Set up** when you want to install it there. Games with the same title keep separate records and histories.
@@ -88,7 +88,7 @@ The following items stay on each computer.
 - the one-time legacy ownership review state (each upgraded computer tracks its own review dismissal locally)
 - save backups and the **Save backup folder** setting (see [how to copy save backups yourself](Saves-and-Game-Tools#choose-the-save-backup-folder)), local cover files, cached covers and attached files
 - logins, passwords and file host accounts, including your DLsite sign-in and DLsite purchase list
-- **Local only** and **Use different sites on this device** (see [Choose your sites](Getting-Started#choose-your-sites)). Sync changes the shared **Sites** list, but a computer with its own list keeps using it until you click **Use shared sites**.
+- **Local only** and **Use different sites on this device** (see [Choose your sites](Sources-and-Metadata#choose-your-sites)). Sync changes the shared **Sites** list, but a computer with its own list keeps using it until you click **Use shared sites**.
 
 The [privacy policy](https://github.com/kirin-3/wLib/blob/master/PRIVACY.md) lists all of it.
 

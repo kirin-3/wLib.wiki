@@ -59,7 +59,7 @@ By default wLib uses the rules above. You can choose a different site for the ve
 - A release on a site you did not choose is not an update. You still see what each site reported in **Info > Where updates and status come from**.
 - Some versions cannot be compared, for example a Ryuugames build and an F95Zone version, or a chapter name and a number. wLib shows both under **Also reported** and avoids announcing an update just because the source changed.
 - A status alert (for example **1 wishlist game completed**) comes only from the site you chose for the status.
-- These choices are separate from [Field sources](Getting-Started#field-sources). Changing a field source does not change them.
+- These choices are separate from [Field sources](Sources-and-Metadata#field-sources). Changing a field source does not change them.
 - A site you turned off on this computer is skipped here and named in Settings.
 - The choices sync with your library and are part of backups. Each computer keeps its own check history. Forum versions and status flags still sync for compatibility. An older wLib uses the automatic rules.
 
@@ -80,7 +80,7 @@ wLib also checks while it stays open, with or without its window. You do not hav
 
 - wLib never makes two automatic checks within one hour. If checks keep failing, it waits longer each time, up to a day. If you cancel an automatic check, the next one comes at its usual time.
 - After the computer wakes up, wLib waits a few minutes. Without a network, it waits until there is one.
-- **Local only** stops the automatic checks. See [Use only local data](Getting-Started#use-only-local-data).
+- **Local only** stops the automatic checks. See [Use only local data](Sources-and-Metadata#use-only-local-data).
 - The choice syncs with your other computers. wLib 2.0.0 and older do not know **Every start** and **Daily**. They check every week instead. For **Catalog only** they use **Off**.
 
 #### Updates from the game catalog
@@ -252,7 +252,7 @@ When a connected [[Browser Extension]] supports it (extension 1.3.4 and later fo
 
 If wLib needs to confirm a file, the row moves to **Needs you** and asks whether the file is for your game. Choose **Use this file** or **Not this one**. If you saved it elsewhere or turned off detection, use **Choose file…** to select it.
 
-After seven days without a file, the row says **No file found** under **Needs you**. You can still choose a file, use **Open in browser again** to restart the wait, or use **Choose another** to pick a different build or mirror. Removing the row keeps your archive. See [[Getting Started]] for more ways to add games.
+After seven days without a file, the row says **No file found** under **Needs you**. You can still choose a file, use **Open in browser again** to restart the wait, or use **Choose another** to pick a different build or mirror. Removing the row keeps your archive. See [[Adding Games]] for more ways to add games.
 
 ### File host accounts
 
@@ -321,7 +321,7 @@ Click **Settings** on the page, or go to **Settings > Downloads**, to set:
 
 If a game is running, wLib waits. It tells you to close the game before it installs the update.
 
-With **Local only** on (see [Use only local data](Getting-Started#use-only-local-data)), downloads wait and keep their partial files. The page says **Downloads wait because Local only is on**. Choose **Download now**, **Resume** or **Retry** on a download and then **Allow once** to run that one download. It does not retry by itself, and a finished torrent does not seed: you can install it at once. Torrents that were seeding stop until you turn **Local only** off.
+With **Local only** on (see [Use only local data](Sources-and-Metadata#use-only-local-data)), downloads wait and keep their partial files. The page says **Downloads wait because Local only is on**. Choose **Download now**, **Resume** or **Retry** on a download and then **Allow once** to run that one download. It does not retry by itself, and a finished torrent does not seed: you can install it at once. Torrents that were seeding stop until you turn **Local only** off.
 
 ### Close wLib during a download
 
