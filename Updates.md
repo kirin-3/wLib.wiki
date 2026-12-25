@@ -168,7 +168,7 @@ If a site does not answer, the **Updates** page shows one line for that site, no
 
 A red dot on **Updates** in the sidebar means that a check in the background found a new problem. Open the page to clear it.
 
-If a site keeps failing, see [[Troubleshooting]].
+If it does not stop, see [A site keeps failing during update checks](Troubleshooting#a-site-keeps-failing-during-update-checks).
 
 ## Update wLib itself
 

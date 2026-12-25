@@ -142,4 +142,4 @@ Good to know:
 - **Keep the default folder, also when it looks almost empty.** It holds the small file `data-location.json`, which tells wLib where your data is.
 - If you start wLib with the variable `WLIB_DATA_DIR`, wLib uses that folder and you cannot change it in Settings.
 
-If the drive is not connected when you start wLib, see [Troubleshooting](Troubleshooting#wlib).
+If the drive is not connected when you start wLib, see [The data folder is missing](Troubleshooting#the-data-folder-is-missing).

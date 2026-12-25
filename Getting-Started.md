@@ -103,7 +103,7 @@ Both settings stay on this computer.
 <details>
 <summary><b>The window is blank or flickers</b></summary>
 
-Go to **Settings > Advanced > Graphics rendering**, choose **Software**, and restart wLib. See [[Troubleshooting]].
+Go to **Settings > Advanced > Graphics rendering**, choose **Software**, and restart wLib. See [Troubleshooting](Troubleshooting#the-window-is-blank-flickers-or-crashes).
 
 </details>
 

@@ -78,10 +78,9 @@ On Steam, the buttons show only on a game's store page (`store.steampowered.com/
 
 ## Problems
 
-**The buttons do not show on F95Zone.** Make sure that wLib is running. Go to **Extension** in wLib and look at **Local Service Status**. Click **Refresh**.
-
-**The extension says that wLib is out of date.** Update wLib. Extension 1.3.4 needs wLib 2.0.0 or later. See [[Installing]].
-
-**Downloads or LewdCorner Plus games do not work.** Sign in to F95Zone or LewdCorner in the same browser as the extension.
+- [The buttons do not show on F95Zone](Troubleshooting#the-buttons-do-not-show-on-f95zone)
+- [The extension says that wLib is out of date](Troubleshooting#the-extension-says-that-wlib-is-out-of-date)
+- [Downloads or LewdCorner Plus games do not work](Troubleshooting#downloads-or-lewdcorner-plus-games-do-not-work)
+- [An F95Zone challenge blocks update checks](Troubleshooting#an-f95zone-challenge-blocks-update-checks)
 
 More help: [[Troubleshooting]].

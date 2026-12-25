@@ -280,4 +280,4 @@ Add your own tools in **Settings > Running games > Custom tools**. You can then 
 
 ## Debug logging
 
-Turn on **Enable debug logging** in **Settings > Advanced**. wLib then saves the launch output of a game next to its executable. This helps when a game does not start. See [[Troubleshooting]].
+Turn on **Enable debug logging** in **Settings > Advanced**. wLib then saves the launch output of a game next to its executable. This helps when a game does not start. See [Games](Troubleshooting#games) and [Logs](Troubleshooting#logs) in Troubleshooting.

@@ -247,7 +247,7 @@ While wLib runs without its window, its icon is in the system tray. On Windows, 
 - **Click** it to open the window.
 - **Right-click** it to pause downloads, check for updates, start a recent game or quit.
 
-Some desktops, such as GNOME, have no tray. See [Troubleshooting](Troubleshooting#wlib).
+Some desktops, such as GNOME, have no tray. See [There is no tray icon](Troubleshooting#there-is-no-tray-icon).
 
 ### Start wLib when you log in
 
