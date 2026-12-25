@@ -38,7 +38,7 @@ After you add the mod, the download leaves the **Downloads** page. wLib deletes 
 
 ### Extras in the Download update window
 
-For an installed game, **Download update** also lists the thread's extras under **Additional files**. Each extra has its own **Download** button. The download is the same as with **Get mod from thread**, and the window stays open for the game download. See [Builds in the download window](Updates-and-Downloads#builds-in-the-download-window).
+For an installed game, **Download update** also lists the thread's extras under **Additional files**. Each extra has its own **Download** button. The download is the same as with **Get mod from thread**, and the window stays open for the game download. See [Builds in the download window](Downloads#builds-in-the-download-window).
 
 ## Turn mods on and off
 
@@ -61,7 +61,7 @@ When two mods that are on give the same file, the mod **lower in the list** wins
 
 ## When the game updates
 
-Before you confirm an update, the install window lists the mods that are on and whose **Made for** version differs from the new version. The list shows next to the choice to remove or keep the old version. It does not stop the update. To keep playing with those mods, choose **Keep as previous version** (see [[Updates and Downloads]]).
+Before you confirm an update, the install window lists the mods that are on and whose **Made for** version differs from the new version. The list shows next to the choice to remove or keep the old version. It does not stop the update. To keep playing with those mods, choose **Keep as previous version** (see [Keep the previous version on update](Game-Versions#keep-the-previous-version-on-update)).
 
 The game window and the **Download update** window show how many mods the update turns off.
 

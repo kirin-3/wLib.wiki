@@ -6,7 +6,7 @@ All ways to add games start on the **Library** page. Click **Add game**, or clic
 |---|---|
 | A folder with many games | [Import a folder](#import-a-folder) |
 | One game, or only its title or link | [Add one game](#add-one-game) |
-| A `.zip`, `.rar` or other archive | [Install from an archive](Updates-and-Downloads#install-from-an-archive) |
+| A `.zip`, `.rar` or other archive | [Install from an archive](Downloads#install-from-an-archive) |
 | A list of links | [Add several links](#add-several-links-at-once) |
 | A library in another app | [Import from another app](#import-from-another-app) |
 | A game page open in your browser | [Browser extension](#add-from-your-browser) |

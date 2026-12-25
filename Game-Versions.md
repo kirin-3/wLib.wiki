@@ -15,7 +15,12 @@ When you update a game's default executable into a new folder, the **Install upd
 In **Settings > Library**:
 
 - **Old version after an update** chooses which option is preselected (**Remove it**, **Keep it until I've tried the new version**, or **Keep it as a previous version**). You can still pick another choice for any individual update. This setting stays on this computer.
-- **Previous versions to keep per game** defaults to `1` (**Keep all** or `1`–`99`). This limit applies only to versions kept by updates and stays on this computer. When keeping a new previous version goes over the limit, wLib names the oldest kept folder that will be removed before you confirm. If that folder is the version an open trial question refers to, the window warns that the installed version is not confirmed yet and notes that **Remove old version** keeps the older version instead. Versions you installed or marked on purpose are never removed by the limit. See [[Updates and Downloads]].
+- **Previous versions to keep per game** defaults to `1` (**Keep all** or `1`–`99`). This limit applies only to versions kept by updates and stays on this computer. When keeping a new previous version goes over the limit, wLib names the oldest kept folder that will be removed before you confirm. If that folder is the version an open trial question refers to, the window warns that the installed version is not confirmed yet and notes that **Remove old version** keeps the older version instead. Versions you installed or marked on purpose are never removed by the limit.
+
+Good to know:
+
+- **Files you added by hand** to the game folder are listed in the window. wLib keeps them as a mod that is off in the new version. Untick **Keep the added files** if you do not want them. See [[Game Mods]].
+- If the new version goes into the same folder, or you update an ordinary extra launch target, the window shows only the **Remove old version** checkbox.
 
 ## Try an update before removing the old version
 
@@ -36,7 +41,7 @@ To install a second build next to your default version:
 2. Check **Version** and enter a **Version name** (for example `Japanese` or `Supporter`).
 3. Choose **Install version**. wLib extracts it into its own folder without changing your default version, update tracking, saves or mods.
 
-See [[Updates and Downloads]] for folder naming details.
+**Installs to** shows the folder. If a folder such as `1.0` already exists, wLib suggests `1.0 (Japanese)`. Builds can still share saves that are outside the game folder.
 
 ## Seasons, episodes and other parts
 
@@ -44,7 +49,7 @@ Some threads offer a game in parts, for example **Season 1**, **Season 2** and *
 
 ### Install another part
 
-1. Download the part you want, as described in [[Updates and Downloads]], and open the install window.
+1. Download the part you want, as described in [Download an update](Downloads#download-an-update), and open the install window.
 2. wLib chooses for you when it can:
    - **Update this game**, when you already have that part. Only that part's folder is replaced.
    - **Add as another part**, when you do not have it yet.

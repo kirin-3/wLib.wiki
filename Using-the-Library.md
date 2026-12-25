@@ -13,7 +13,7 @@ The **Library** page shows all your games. This page explains how to find, sort 
 Point to a game and click **Play** on its cover. If the game has more than one way to start, click the arrow next to **Play**. While the game runs, the button is **Stop**.
 
 - **Set up** in place of **Play** means the game is not installed here. Click it to download the game, install it from an archive or choose its executable.
-- A green **Update** tag means there is a new version. Click it to download the update. See [[Updates and Downloads]].
+- A green **Update** tag means there is a new version. Click it to download the update. See [[Downloads]].
 - Right-click a game, or press **Menu** on a controller, for more actions, such as **Move…** and **Uninstall…**.
 - Click the game to open the [[Game Window]].
 
@@ -61,7 +61,7 @@ The active filters show as chips above your games.
 | **Updates available** | Games with a new version |
 | **New since finished** | Games with a newer version than the one you finished |
 | **Unplayed update** | Games you updated but did not play since |
-| **Update checks off** | Games you chose to [stop checking](Updates-and-Downloads#stop-checking-one-game) |
+| **Update checks off** | Games you chose to [stop checking](Updates#stop-checking-one-game) |
 | **Owned** and **Not installed** | Games you own that are not on this computer |
 | **No site** | Games with no link to a supported site |
 | **Source issues** | Games whose [source is gone or turned off](Sources-and-Metadata#fix-source-problems), or that can get another source |

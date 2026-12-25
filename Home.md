@@ -23,9 +23,10 @@ wLib is an open-source adult game manager and launcher for Linux, Windows and St
 
 | Task | Where to look |
 |---|---|
-| Check my games for updates | [Check for updates](Updates-and-Downloads#check-for-updates) |
-| Download and install an update | [Download an update](Updates-and-Downloads#download-an-update) |
-| Install a `.zip` or `.rar` | [Install from an archive](Updates-and-Downloads#install-from-an-archive) |
+| Check my games for updates | [Check for updates](Updates#check-for-updates) |
+| Download and install an update | [Download an update](Downloads#download-an-update) |
+| Install a `.zip` or `.rar` | [Install from an archive](Downloads#install-from-an-archive) |
+| Update wLib itself | [Update wLib itself](Updates#update-wlib-itself) |
 | Keep the old version, or go back to it | [[Game Versions]] |
 | Add games from my browser | [[Browser Extension]] |
 

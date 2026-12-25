@@ -14,8 +14,9 @@
 - [[Discover]]
 - [[Stats]]
 
-**Updates**
-- [[Updates and Downloads]]
+**Updates and downloads**
+- [[Updates]]
+- [[Downloads]]
 - [[Game Versions]]
 
 **Playing**

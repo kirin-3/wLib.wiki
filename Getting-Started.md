@@ -66,7 +66,7 @@ The extension adds **Add to wLib** buttons to game pages in your browser. In-app
 
 ## 4. Check for updates
 
-Go to **Updates** and click **Check all games**. This works for games with a link to F95Zone, LewdCorner or Ryuugames. See [[Updates and Downloads]].
+Go to **Updates** and click **Check all games**. This works for games with a link to F95Zone, LewdCorner or Ryuugames. See [[Updates]].
 
 ## The main pages
 
@@ -78,8 +78,8 @@ Go to **Updates** and click **Check all games**. This works for games with a lin
 |---|---|---|
 | **Library** | All your games. Open a game to play it, edit it or use its tools. | [[Using the Library]] |
 | **Discover** | Finds new games in the catalog. | [[Discover]] |
-| **Updates** | Checks your games for new versions. | [[Updates and Downloads]] |
-| **Downloads** | All downloads in one queue. | [[Updates and Downloads]] |
+| **Updates** | Checks your games for new versions. | [[Updates]] |
+| **Downloads** | All downloads in one queue. | [[Downloads]] |
 | **Stats** | Your playtime, records and badges. You can turn it off. | [[Stats]] |
 | **Storage** | Shows where disk space goes and frees it. | [[Storage]] |
 | **Import / Export** | Backup files and import from other apps. | [[Sync and Backup]] |

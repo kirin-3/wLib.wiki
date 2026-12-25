@@ -14,7 +14,7 @@ You do not have to set anything here. By default, wLib uses the first site that 
 | Stop a field from changing | [Lock a field](#lock-a-field) |
 | Prefer one site in every game | [Field sources](#field-sources) |
 | Change tags, covers or screenshots | [[Tags and Covers]] |
-| Choose which site gives updates | [Updates and Downloads](Updates-and-Downloads#choose-where-updates-and-status-come-from) |
+| Choose which site gives updates | [Choose where updates and status come from](Updates#choose-where-updates-and-status-come-from) |
 
 ## Choose your sites
 
@@ -169,7 +169,7 @@ wLib checks these in order:
 4. Your field order
 5. The automatic order: F95Zone, LewdCorner, DLsite, VNDB, Ryuugames, Steam, itch.io, Anime-Sharing
 
-Discover and the **Add game** window use your field orders too. Field orders do not change where versions and the development status come from. See [Choose where updates and status come from](Updates-and-Downloads#choose-where-updates-and-status-come-from).
+Discover and the **Add game** window use your field orders too. Field orders do not change where versions and the development status come from. See [Choose where updates and status come from](Updates#choose-where-updates-and-status-come-from).
 
 Your field orders sync and are part of backups. An older wLib keeps using the automatic order.
 
