@@ -34,7 +34,7 @@ A backup file never contains browser sessions, cookies, downloaded runtimes, cac
 2. Choose the **Backup JSON file**. If the file is encrypted, enter the passphrase.
 3. Choose the sections to import.
 
-For the sections that you choose, the values in the backup replace your values. For the other sections, your values stay.
+For the sections that you choose, the values in the backup replace your values. For the other sections, your values stay. Play history of [removed games](Stats#removed-games) in the backup is added to yours.
 
 wLib first checks the game’s unique library ID when available. It can also match an F95 or LewdCorner thread or a store link (DLsite, Steam, itch.io, Fanza, VNDB, Ryuugames, Anime-Sharing). When these identifiers give no match, wLib can use the title and developer. Personal bookmarks never match or merge games. If a game's thread and store link point at two different games in your library, wLib does not import that game and lists it as **ambiguous** in the preview.
 
@@ -70,7 +70,8 @@ Sync carries the following information between computers.
 - ownership (**Owned**, **Wishlist**, **Unknown**), play status, favorites, personal ratings, site ratings and notes
 - series and positions
 - collections, playtime and journal sessions
-- general settings (including whether first-run setup is finished, so other computers skip the setup guide once you finish it; sync and imports never reset a finished setup state)
+- the play history of [removed games](Stats#removed-games), and which ones you forgot
+- general settings (including the [Stats](Stats#turn-off-stats) switch, and whether first-run setup is finished, so other computers skip the setup guide once you finish it; sync and imports never reset a finished setup state)
 - the [Hidden list](Discover#hide-games) of Discover. A restore, an import or **Merge once** adds the entries of the file and removes none of yours. A sync that uses a newer file makes your list the same as the file, so an entry you removed on one computer is removed on the others too. A file from wLib 2.0 or older has no Hidden list, so your list stays as it is
 - the [saved searches](Discover#save-a-search) of Discover, with their search text, and which one is the default. A restore, an import or **Merge once** adds the saved searches of the file whose names you do not use yet, and changes none of yours. It takes the default of the file only when you have none. A sync that uses a newer file makes your saved searches the same as the file
 - your field orders, and for each game the sites it follows per field and the values you copied (see [Field sources](Getting-Started#field-sources))
@@ -108,19 +109,29 @@ If an older version writes a file without these fields, importing or syncing tha
 
 ### Use one computer at a time
 
-The newer library replaces the older library. This includes deletions. If both computers changed the library, wLib asks you what to do:
+The newer library replaces the older library. This includes deletions. Play sessions are different: they [always combine](#play-sessions-always-combine). If both computers changed the library, wLib asks you what to do:
 
 | Choice | What it does |
 |---|---|
-| **Use sync file** | This computer gets the library from the sync file. Games that are not in the sync file are removed from this computer. Your local launch options stay. |
-| **Use this machine** | The sync file gets this computer's library. Changes from other computers are lost. |
-| **Merge once** | Combines both libraries and uploads the result. Nothing is deleted. For games in both, the sync file values win. |
+| **Use sync file** | This computer gets the library from the sync file. Games that are not in the sync file are removed from this computer. Your local launch options stay. Play sessions of both stay. |
+| **Use this machine** | The sync file gets this computer's library. Other changes from other computers are lost, but their play sessions stay. |
+| **Merge once** | Combines both libraries and uploads the result. Nothing is deleted. For games in both, the sync file values win. Play sessions of both stay. |
 
 ![The Choose which library to use window](https://raw.githubusercontent.com/wiki/kirin-3/wLib/images/sync-choice.png)
+
+### Play sessions always combine
+
+When you play on two computers, sync keeps the sessions of both, whichever choice you make above. The playtime is the time of all of them.
+
+- When a sync removes a game that you played, its play history stays and shows on the [[Stats]] page.
+- **Forget** on the Stats page works on all your synced computers. The history of that game is deleted there at the next sync, and an old sync file cannot bring it back.
+- wLib 2.0 and older do not combine sessions and do not know the history of removed games.
 
 ### Go back to an earlier library
 
 wLib saves this computer's library before each sync changes it. It keeps the last five copies. Click **Restore an earlier library** to use one of them.
+
+The restore also takes the play sessions of that copy. If you use sync, the sessions that you played since then come back from the sync file at the next sync. Games that you forgot stay forgotten.
 
 ### Pause sync
 

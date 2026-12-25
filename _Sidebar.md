@@ -13,6 +13,7 @@
 - [[Launching Games]]
 - [[Saves and Game Tools]]
 - [[Game Mods]]
+- [[Stats]]
 - [[Storage]]
 - [[Steam and Steam Deck]]
 - [[Sync and Backup]]
