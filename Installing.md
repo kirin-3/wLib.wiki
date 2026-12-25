@@ -110,14 +110,20 @@ wLib works without these. Install them only for the features you use.
 | Windows games on Linux | Wine, or Proton (wLib can download Proton-GE) |
 | Runtime installers on Linux | Winetricks |
 | `.jar` games | Java |
-| `.7z` and `.rar` archives | Windows: 7-Zip. Linux: `7z`, `bsdtar` or `unrar` (the Flatpak and Nix builds include them) |
-| Password-protected archives | `.7z`: `7z`. `.rar`: `7z` or `unrar` |
+| `.7z` archives | Windows: 7-Zip. Linux: `7z` or `bsdtar` (the Flatpak and Nix builds include one) |
+| `.rar` archives | Windows: 7-Zip. Linux: `unrar`, `bsdtar`, or a `7z` with RAR support (the Flatpak and Nix builds include one). See the note below |
+| Password-protected archives | `.7z`: `7z`. `.rar`: `unrar`, or a `7z` with RAR support |
 | `.zip` and tar archives | Nothing. wLib extracts them itself |
-
-On Windows, and on Linux drives that do not allow characters such as `<>:"|?*` (for example exFAT or FAT), wLib replaces those characters in `.zip` and tar archives with `_`, strips trailing dots and spaces, and prefixes reserved names (`CON`, `NUL`, `COM1`–`COM9`, `LPT1`–`LPT9`) with `_`. When two files end up with the same name, the later file gets ` (2)`, ` (3)`, and so on. On Linux, if a `.7z` or `.rar` archive holds such a name and the library drive does not allow it, wLib stops before extracting and asks you to install to a folder on a different drive (on Windows, 7-Zip renames those files itself).
 | Sandbox | Linux: bubblewrap. Windows: Sandboxie-Plus. wLib can install them from **Settings > Running games > Sandbox** |
 | GameMode, MangoHud, gamescope | `gamemode`, `mangohud`, `gamescope` |
 | Video conversion for HTML games | `ffmpeg` |
+
+On some Linux distributions, the `7zip` package cannot unpack `.rar` files. Install one more package:
+
+- **Debian and Ubuntu:** `7zip-rar`, `unrar` or `libarchive-tools` (this one contains `bsdtar`). `unrar-free` does not work.
+- **Fedora:** `bsdtar`, or `unrar` from RPM Fusion. The `unrar` package from Fedora itself is `unrar-free`, which does not work.
+
+On Windows, and on Linux drives that do not allow characters such as `<>:"|?*` (for example exFAT or FAT), wLib replaces those characters in `.zip` and tar archives with `_`, strips trailing dots and spaces, and prefixes reserved names (`CON`, `NUL`, `COM1`–`COM9`, `LPT1`–`LPT9`) with `_`. When two files end up with the same name, the later file gets ` (2)`, ` (3)`, and so on. On Linux, if a `.7z` or `.rar` archive holds such a name and the library drive does not allow it, wLib stops before extracting and asks you to install to a folder on a different drive (on Windows, 7-Zip renames those files itself).
 
 ## Where wLib keeps your data
 
