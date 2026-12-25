@@ -24,17 +24,17 @@ Go to **Settings > Sources > Sites** to turn a site off for your whole library. 
 
 The **Sites** list syncs to all your computers. To use another list on one computer:
 
-1. Go to **Settings > Sources > Network on this device**.
+1. Go to **Settings > Sources > Network**.
 2. Turn on **Use different sites on this device**. All eight sites start on.
 3. Turn sites on or off in the list that opens.
 
-To go back, click **Use shared sites**.
+To go back, turn the switch off.
 
 An older wLib that syncs the same library still uses every site.
 
 ### Use only local data
 
-Turn on **Local only** in **Settings > Sources > Network on this device**. wLib then contacts no game site by itself on this computer.
+Turn on **Local only** in **Settings > Sources > Network**. wLib then contacts no game site by itself on this computer.
 
 - **Still works:** your games, saved covers, the installed catalog and file imports.
 - **Stops:** update checks, catalog downloads, new covers and screenshots, and downloads or torrents that start by themselves.

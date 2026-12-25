@@ -204,7 +204,7 @@ Try these in order:
 
 1. Use Proton in place of Wine. See [Wine and Proton](Launching-Games#wine-and-proton-linux).
 2. Install the game's runtimes in **Settings > Running games > Game engine tools**, or with **Winetricks** on the **Compatibility** tab.
-3. For RPG Maker and Unity games, install **RPGMaker / Unity Fix (Winetricks)**.
+3. For RPG Maker and Unity games, install **RPG Maker and Unity fix (Winetricks)**.
 
 ### A game crashes or freezes on Wayland
 
