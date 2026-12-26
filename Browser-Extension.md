@@ -3,6 +3,7 @@
 The wLib extension works in Chrome, Firefox and other Chromium browsers (Brave, Edge and more). It does these things:
 
 - Adds **Add to wLib**, **Wishlist** and **Open in wLib** buttons to F95Zone game threads, and to the game pages of the other sites that you turn on (see below).
+- Marks links to games that you have or hide, and shows your tag colors, on F95Zone and LewdCorner. See [Icons and tag colors](#icons-and-tag-colors).
 - Reads the download links in a thread for in-app update downloads.
 - Opens browser-download mirrors in a focused window in the extension's browser (extension 1.3.4 and later open any `http`/`https` download mirror; older extensions open F95Zone `/dl/` links) and closes the window when wLib finds the archive or after 30 minutes. See [Download a wishlisted game in your browser](Downloads#download-a-wishlisted-game-in-your-browser).
 - Retries a request with your browser's sign-in when F95Zone blocks wLib with a challenge.
@@ -75,6 +76,54 @@ F95Zone works immediately. These sites are off until you turn them on:
 3. Click **Allow** when the browser asks for permission. It asks once for each site.
 
 On Steam, the buttons show only on a game's store page (`store.steampowered.com/app/...`), after the age check. Steam shows games with adult-only content only when you are signed in to Steam with mature content turned on. When the game catalog has the Steam game, wLib fills in **Add to wLib** from the catalog. Otherwise it uses the title, developer and cover of the page.
+
+## Icons and tag colors
+
+With extension 1.4.0 and later, F95Zone and LewdCorner pages show what you have in wLib. LewdCorner must be [turned on](#turn-on-more-sites) first. wLib must be running.
+
+A small icon shows next to a link to a game. Point to it to read what it means.
+
+| Icon | Meaning |
+|---|---|
+| Bookmark | The game is on your wishlist. |
+| Play status icon | The game is in your library with this play status, for example **Playing** or **Finished**. wLib uses the same icons. |
+| wLib logo | The game is in your library, and you have not started it. |
+| Red crossed eye | The game, its developer or one of its tags is on your [Hidden list](Discover#hide-games). |
+
+You see the icons in posts, signatures, forum lists and search results, and on the covers of **Latest Updates**.
+
+**Tags** on these pages have the [colors that you gave them in wLib](Tags-and-Covers). A tag on your Hidden list is bright red with a crossed eye.
+
+After you change something in wLib, go back to the browser tab. The icons and colors update by themselves.
+
+### Turn a part off
+
+Click the wLib icon in the toolbar to open the extension settings. Everything is on at first.
+
+| Switch | What it turns off |
+|---|---|
+| **wLib widget** | The box with **Add to wLib**, **Wishlist** and **Open in wLib** |
+| **Show icons** | All icons |
+| **Show icons for** | Icons for **Wishlisted games**, **Games with a play status**, **Other library games** or **Hidden games** |
+| **Show icons in** | Icons in **Posts**, **Signatures**, **Forum lists and search** or **Latest Updates covers** |
+| **My tag colors** | The colors of your tags |
+| **Hidden tags in red** | The red mark on hidden tags |
+
+These switches belong to this browser. wLib does not sync them.
+
+<details>
+<summary><b>Can the site see my icons?</b></summary>
+
+The extension sends nothing to F95Zone or LewdCorner. But the icons are part of the open page, so a script of the site could read them there, for example that a game is in your library. Turn off the parts that you do not want on the page.
+
+</details>
+
+<details>
+<summary><b>I see "In wLib" on covers and no icons</b></summary>
+
+Your wLib is version 2.0.0 or older. Update wLib to get the icons and tag colors.
+
+</details>
 
 ## Problems
 

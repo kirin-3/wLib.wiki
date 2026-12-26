@@ -44,6 +44,8 @@ Click **Filters** to show or hide the filter pane.
 
 **Tags** shows the 12 most common tags. Use **Search all tags** or **Show all** for the rest.
 
+Tags have the [colors that you gave them](Tags-and-Covers). To set a color here, right-click a tag in the filter pane (or press **Shift+F10**, or **Menu** on a controller) and pick one.
+
 An excluded tag is a filter, so **Clear all** removes it. To leave a tag out for good, [hide it](#hide-games).
 
 If no game matches, Discover shows which search and filters are on, with **Clear search**, **Clear filters** and **Show hidden**.
@@ -123,6 +125,8 @@ You can keep up to 50 saved searches. A [hidden](#hide-games) tag is left out wh
 
 Discover leaves out what you hide in every search, also after a restart. Your Library, updates and downloads do not change.
 
+The [browser extension](Browser-Extension#icons-and-tag-colors) marks links to hidden games and hidden tags in red on F95Zone and LewdCorner. It does not remove them from the page.
+
 | Hide | How |
 |---|---|
 | **A game** | Right-click its card and choose **Hide this game**. |
@@ -195,6 +199,7 @@ Right-click it for more. On a controller, press **Menu**.
 |---|---|
 | **Search in Discover** | The same as a click |
 | **Show in Library** | Shows your own games with this value. |
+| **Set color…** | Gives a tag a color, here and in your Library. |
 | **Hide tag** | [Hides](#hide-games) every game with this tag. |
 
 This also works [from a game in your Library](Game-Window#find-similar-games).
