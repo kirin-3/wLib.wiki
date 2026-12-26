@@ -36,6 +36,7 @@ Find your problem in the list and click it. If it is not here, see [Report a bug
 - [A Japanese game shows broken text](#a-japanese-game-shows-broken-text)
 - [An HTML game does not play its videos](#an-html-game-does-not-play-its-videos)
 - [Not enough memory to unpack an archive](#not-enough-memory-to-unpack-an-archive)
+- [Play opens an installer, not the game](#play-opens-an-installer-not-the-game)
 
 <a id="wlib"></a>
 
@@ -229,6 +230,13 @@ The built-in player cannot play H.264, H.265 or AAC. Install `ffmpeg` and let wL
 ### Not enough memory to unpack an archive
 
 This can happen on Linux. The archive needs more memory than your computer has free. Close other programs and games, then install again. More swap space also helps.
+
+### Play opens an installer, not the game
+
+The file that you installed is an installer or a self-extracting archive.
+
+1. Run it once and let it unpack the game into a folder.
+2. Open the game in wLib. On the [Launch tab](Launching-Games#executables), set **Executable path** to the file that starts the game.
 
 ## Logs
 

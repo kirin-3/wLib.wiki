@@ -7,6 +7,7 @@ All ways to add games start on the **Library** page. Click **Add game**, or clic
 | A folder with many games | [Import a folder](#import-a-folder) |
 | One game, or only its title or link | [Add one game](#add-one-game) |
 | A `.zip`, `.rar` or other archive | [Install from an archive](Downloads#install-from-an-archive) |
+| A downloaded game that is one file, for example an `.exe` | [Install a game that is one file](Downloads#install-a-game-that-is-one-file) |
 | A list of links | [Add several links](#add-several-links-at-once) |
 | A library in another app | [Import from another app](#import-from-another-app) |
 | A game page open in your browser | [Browser extension](#add-from-your-browser) |
@@ -115,6 +116,7 @@ Drop an item from your file manager onto the wLib window. wLib opens the matchin
 | A game file (`.exe`, `.html`, `.sh`, `.AppImage`, a Linux game file) | **Add game** with the file filled in |
 | A folder | **Import folder** with that folder scanned |
 | An archive, or all parts of one archive | **Install from archive** |
+| An archive or a [game that is one file](Downloads#install-a-game-that-is-one-file), onto the open **Install from archive** window | The same window with the file filled in |
 | An image, onto **Add game** or an open game | A preview of the new [cover](Tags-and-Covers#choose-a-cover) |
 
 Drop one item at a time, except for the parts of one archive. If wLib cannot read a file, check its permissions. With the Flatpak, also check that it can access the folder.

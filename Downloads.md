@@ -112,7 +112,9 @@ Without the extension, wLib uses the browser you chose in **Settings > Advanced 
 
 **Formats:** `.zip`, `.7z` and `.rar` (also in several parts), `.tar`, `.tar.gz`, `.tar.bz2` and `.tar.xz`. For `.7z` and `.rar` you need [extra software](Installing#optional-software).
 
-In the window, choose what to do with the archive:
+**Single game files:** some games are only one file. You can install an `.exe`, `.swf`, `.jar` or `.html` file the same way, and an `.AppImage` file on Linux. See [Install a game that is one file](#install-a-game-that-is-one-file).
+
+In the window, choose what to do with the file:
 
 | Choice | What it does |
 |---|---|
@@ -121,6 +123,20 @@ In the window, choose what to do with the archive:
 | **Add as another part** | Adds a season or episode. See [Install another part](Game-Versions#install-another-part). |
 
 An update removes the old version unless you choose to keep it. See [Keep the previous version on update](Game-Versions#keep-the-previous-version-on-update).
+
+### Install a game that is one file
+
+Choose the file in place of an archive. wLib copies only this one file into your library and starts the game with it. An update moves your saves, as with an archive.
+
+wLib shows a warning if the file is probably not the whole game. You can still install it.
+
+| wLib says that the file | What to do |
+|---|---|
+| Looks like an installer | Run it once. Then choose the game's real file. |
+| Looks like a self-extracting archive | Run it once to unpack the game. Then choose the game's real file. |
+| Needs the other files in its folder | For a new game, use [Import folder](Adding-Games#import-a-folder). For an update, use the archive of the new version. |
+
+wLib can also download these files and find them in your **Browser downloads folder**, but not `.html` files. Download an `.html` game in your browser and choose the file yourself.
 
 ### Password-protected archives
 
