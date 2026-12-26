@@ -117,9 +117,11 @@ Each game has three separate things:
 |---|---|
 | **Ownership** | **Owned**, **Wishlist** or **Unknown** |
 | **Installed** | If the game is on this computer |
-| **Play status** | **Not started**, **Plan to play**, **Playing**, **Waiting for update**, **On hold**, **Completed** or **Archived** |
+| **Play status** | **Not started**, **Plan to play**, **Playing**, **Waiting for update**, **On hold**, **Finished** or **Archived** |
 
 Change the ownership and the play status in the game window. This never deletes files.
+
+**Finished** means that you finished the game. **Completed** on a card means that the developer finished it, as on F95Zone and LewdCorner.
 
 - A **Wishlist** game becomes **Owned** when you install it.
 - **Uninstall…** deletes the game's folder. The library keeps the entry with its playtime and notes, unless you choose **Also remove from library**.

@@ -23,8 +23,8 @@ Choose **Month**, **Year** or **All time**. With Month and Year, the arrows go b
 
 | Part | What it shows |
 |---|---|
-| **Your 2026** (the year you chose) | Only with Year: your playtime and the difference to the year before, your 5 most played games, the tags that stand out, games you played for the first time, games you completed, the most days in a row and the busiest month. |
-| **Totals** | Playtime, sessions, games played and games completed. A month or a year counts the games with a completion date in it. All time also counts completed games without a date. |
+| **Your 2026** (the year you chose) | Only with Year: your playtime and the difference to the year before, your 5 most played games, the tags that stand out, games you played for the first time, games you finished, the most days in a row and the busiest month. |
+| **Totals** | Playtime, sessions, games played and games finished. A month or a year counts the games that you finished in it. All time also counts finished games without a date. |
 | **Days played** | A calendar. A stronger color means more playtime. Point at a day, or move to it with the arrow keys, to see its date and time. All time shows the last 12 months. **Show as list** gives the same numbers as a table. |
 | **Tags that stand out** | Up to 8 tags that you play more than your library would suggest: their share of your playtime is at least 10 points above their share of your games. A tag needs 3 played games, and the period needs 5 played games with tags. Games without tags do not count here. |
 | **Most hours** | The 10 tags with the most playtime. The full time of a game counts for each of its tags, so the shares do not add up to 100 %. |
@@ -46,14 +46,14 @@ Badges count your play of all time. There are no points, and wLib shows no messa
 | **Regular** | Play on 3, 7 and 30 days in a row. |
 | **One more scene** | Play for 2, 4 and 8 hours in one session. |
 | **Night owl** | Start 10 sessions between midnight and 5:00. |
-| **Happy ending** | Complete 1, 10 and 25 games. |
+| **Happy ending** | Finish 1, 10 and 25 games. |
 | **Patch notes fan** | Play 3, 5 and 10 versions of one game. |
 | **Old flame** | Return to a game after 180 days or more. |
 | **Backlog buster** | Play a game for the first time more than a year after you added it. A game with playtime without a date does not count. |
 
 ## Removed games
 
-When you remove a game that you played or completed, wLib keeps its play history, so your numbers stay right. The game shows with the mark **Removed**. When you add the game again, it gets its history back.
+When you remove a game that you played or finished, wLib keeps its play history, so your numbers stay right. The game shows with the mark **Removed**. When you add the game again, it gets its history back.
 
 The list **Removed games** at the end of the page has all of them:
 
